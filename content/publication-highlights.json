@@ -40,9 +40,9 @@
     "title": "Comparative analysis of object-wise recognition characteristics and efficiency of deep learning models with different feature extraction mechanisms for 3D semantic segmentation in shipyard environments",
     "source": "https://doi.org/10.1016/j.ijnaoe.2026.100809",
     "doi": "10.1016/j.ijnaoe.2026.100809",
-    "image": "model-comparison-2026-concept-v1.webp",
-    "image_kind": "ai-generated-concept",
-    "figure": "",
+    "image": "model-comparison-2026.svg",
+    "image_kind": "author-manuscript-figure",
+    "figure": "Jung and Lee (2026), author manuscript, Fig. 4(b), training panels R and F. Not test predictions.",
     "headline": {
       "ko": "조선소 객체에 맞는 3D AI 모델 비교",
       "en": "Comparing 3D AI models for shipyard objects"
@@ -52,8 +52,8 @@
       "en": "The study compared PointVector-XL and Point Transformer v3 on shipyard scans containing large structures and slender objects such as ladders. Reducing the density of training data affected the models differently, so the choice of model and sampling method matters for each task."
     },
     "caption": {
-      "ko": "조선소 객체의 의미론적 구분을 표현한 AI 생성 개념 이미지",
-      "en": "AI-generated concept of semantic grouping in a shipyard point cloud"
+      "ko": "사다리와 비계의 학습용 점군입니다. 왼쪽은 정제본, 오른쪽은 형상 특징을 중심으로 점을 고른 결과입니다.",
+      "en": "Ladder and scaffold training data from the authors’ manuscript. Left, refined scan. Right, points selected using geometric features."
     },
     "authors": [
       "Ki-Seok Jung",
@@ -270,8 +270,8 @@
   {
     "id": "paper-pointnet-2022",
     "doi": "10.3744/SNAK.2022.59.5.330",
-    "image": "pointnet-2022-concept-v1.webp",
-    "figure": "",
+    "image": "pointnet-review-2022.jpg",
+    "figure": "Lee, Ji and Park (2022), Table 3 on p. 333, qualitative example credited to Qi et al. (2017).",
     "headline": {
       "ko": "점군을 직접 학습하는 객체 탐지의 기초",
       "en": "Foundations of learning directly from point clouds"
@@ -281,9 +281,9 @@
       "en": "This review explains PointNet and RandLA-Net, providing technical foundations for feature extraction from unordered point sets and large-scale point-cloud segmentation."
     },
     "caption": {
-      "ko": "왼쪽: 입력 점군 · 오른쪽: 객체별 구분 — AI 생성 개념 이미지",
-      "en": "Left: input point cloud · Right: object grouping — AI-generated concept"
+      "ko": "리뷰 논문에 수록된 Qi 외(2017)의 실내 점군 분할 예시입니다. 위는 입력, 아래는 분할 결과입니다.",
+      "en": "Indoor point clouds and segmentation results from Qi et al. (2017), reproduced in the review. Inputs above, predictions below."
     },
-    "image_kind": "ai-generated-concept"
+    "image_kind": "published-review-example"
   }
 ]
