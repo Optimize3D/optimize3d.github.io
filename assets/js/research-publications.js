@@ -2,16 +2,16 @@ const optimize3dPapers = [
   {
     year: "2026.11",
     journal: "Journal of Mechanical Science and Technology",
-    title: "Plane Detection and Analysis using 3D Point Clouds for Quality Control of LNG Carrier Cargo Containment Systems",
-    url: "https://optlab.notion.site/95231c2acf844360a751f4de2417d1dd",
-    status: "accepted"
+    title: "Plane detection and analysis using 3D point clouds for quality control of LNG carrier cargo containment systems",
+    url: "https://doi.org/10.1007/s12206-026-1029-8",
+    status: "published"
   },
   {
     year: "2026.10",
     journal: "International Journal of Naval Architecture and Ocean Engineering",
-    title: "Comparative Analysis of Object-wise Recognition Characteristics and Efficiency of Deep Learning Models with Different Feature Extraction Mechanisms for 3D Semantic Segmentation in Shipyard Environments",
-    url: "https://optlab.notion.site/400fcba8a1a1806dbbd2cd1d5b1124b1",
-    status: "accepted"
+    title: "Comparative analysis of object-wise recognition characteristics and efficiency of deep learning models with different feature extraction mechanisms for 3D semantic segmentation in shipyard environments",
+    url: "https://doi.org/10.1016/j.ijnaoe.2026.100809",
+    status: "published"
   },
   {
     year: "2026.06",
@@ -157,6 +157,12 @@ const optimize3dPapers = [
     year: "2016.07",
     journal: "International Journal of Precision Engineering and Manufacturing-Green Technology",
     title: "Environmental Impact Assessment of Composite Small Craft Manufacturing Using the Generic Work Breakdown Structure"
+  },
+  {
+    year: "2016.04",
+    journal: "한국해양공학회지",
+    title: "파랑관통형 고속활주선 선형개발에 관한 연구",
+    url: "https://oak.go.kr/central/journallist/journaldetail.do?article_seq=20800"
   },
   {
     year: "2014.12",
@@ -312,6 +318,7 @@ const optimize3dTitleEn = {
   "FFF 3D 프린터를 이용한 DfAM 기반 소형선박용 스탠션 지속가능 개발 사례 연구": "Sustainable development case study of a DfAM-based small-vessel stanchion using an FFF 3D printer",
   "시스템 다이내믹스 기반 해양구조물 분리시스템의 설계검증 방법에 관한 연구": "Design verification method for offshore structure separation systems based on system dynamics",
   "비접촉식 3D 스캐너를 이용한 복합재료 소형선박의 품질관리 기법": "Quality control method for composite small vessels using a non-contact 3D scanner",
+  "파랑관통형 고속활주선 선형개발에 관한 연구": "Study of Hull Form Development of Wave-Piercing-Type High-Speed Planing Boat",
   "광폭 고속 활주선 선형개발에 관한 연구": "Hull-form development for wide high-speed planing boats",
   "제품, 공정, 설비 정보 표현 방법을 개선한 공정 중심 시뮬레이션 모델링 방법": "Process-centric simulation modeling method with improved product, process, and facility information representation",
   "탄소섬유강화복합재료(CFRP) 레저선박의 횡요저항력 평가에 의한 상부구조물 바람면적 특성": "Windage area characteristics of CFRP leisure-vessel superstructures based on roll resistance evaluation",
