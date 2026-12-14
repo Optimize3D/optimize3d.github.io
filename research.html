@@ -13,27 +13,26 @@
   <meta property="og:title" content="OPTLab 연구실적 | Optimize3D">
   <meta property="og:description" content="Optimize3D의 기술 기반인 국립목포해양대학교 OPTLab의 3D 스캐닝·점군 AI·형상 검사·역설계·피지컬 AI 연구실적입니다.">
   <meta property="og:url" content="https://optimize3d.github.io/research.html">
-  <meta property="og:image" content="https://optimize3d.github.io/assets/images/research/ai-shipyard-segmentation.jpg">
+  <meta property="og:image" content="https://optimize3d.github.io/assets/images/research/support-2026-segmentation.png">
   <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/home.css?v=20261023a">
-  <link rel="stylesheet" href="assets/css/research.css?v=20261214a">
+  <link rel="stylesheet" href="assets/css/home.css?v=20261214b">
+  <link rel="stylesheet" href="assets/css/research.css?v=20261214b">
 </head>
 <body class="research-page">
   <a class="skip" href="#main">본문으로 이동</a>
 
-  <header id="top"><nav class="nav wrap" aria-label="주요 메뉴">
-    <a class="brand" href="index.html">Optimize<span>3D</span></a>
-    <button class="menu" aria-expanded="false" aria-controls="nav-links" type="button">메뉴</button>
-    <div class="links" id="nav-links">
-      <a href="index.html#services">서비스</a>
-      <a href="index.html#cases">적용사례</a>
-      <a href="index.html#solutions">소프트웨어</a>
-      <a href="index.html#about">회사·연구</a>
-      <a href="en/research.html" lang="en">EN</a>
-      <a class="btn nav-cta" href="index.html#contact">프로젝트 문의</a>
-      <a href="research.html" aria-current="page">연구실적</a>
-    </div>
-  </nav></header>
+  <header class="wrap" id="top">
+  <a class="logo" href="./">Optimize<span>3D</span></a>
+  <nav aria-label="주요 메뉴">
+    <a href="./#software">소프트웨어</a>
+    <a href="./#applications">산업 적용</a>
+  </nav>
+  <div class="right">
+    <a id="lang" lang="en" hreflang="en" aria-label="English" href="en/research.html">EN</a>
+    <a class="action" href="./#contact">기술 협력 문의 ↗</a>
+    <a href="research.html" aria-current="page">연구실적 ↗</a>
+  </div>
+</header>
 
   <main id="main">
     <section class="research-hero wrap" aria-labelledby="research-title">
@@ -132,7 +131,7 @@
           <p>HD현대삼호 LNGC 화물창 편평도 계측 과정에서 불필요한 스캐폴딩 시스템을 탐지·분할하기 위한 딥러닝 기반 포인트클라우드 처리와 후처리 연구를 수행했습니다.</p>
           <span>object detection / segmentation / quality inspection</span>
         </article>
-        <article>
+        <article id="virtual-assembly">
           <time>2021-2022</time>
           <h3>선박블록 가상 조립 및 GD&amp;T 검증</h3>
           <p>대한조선 선박블록을 레이저 스캐닝하여 디지털 모델을 구축하고, 가상 정렬·조립부 편차·설계 대비 형상 정확도를 검토했습니다.</p>
@@ -144,13 +143,13 @@
           <p>조선소 객체의 의미론적 분할, FPFH·TDA 기반 특징 강화, 대용량 포인트클라우드 경량화, 선박 블록 지지대 설치 정확도 검사 연구로 확장했습니다.</p>
           <span>dataset / semantic segmentation / spatial post-processing</span>
         </article>
-        <article>
+        <article id="cargo-hold">
           <time>2025</time>
           <h3>딥러닝 기반 컨테이너선 카고홀드 공간인식 자동화 모듈</h3>
           <p>HD현대삼호 컨테이너선 카고홀드의 3D 포인트클라우드에서 구조물과 작업공간을 인식하고, 객체 분할·공간 관계 추론·검사 및 작업 기준 데이터를 자동화 모듈로 정리하는 적용 가능성을 검토했습니다.</p>
           <span>container cargo hold / spatial recognition / automation module</span>
         </article>
-        <article>
+        <article id="robot-workability">
           <time>2025-2026</time>
           <h3>피지컬AI 기반 협동로봇 작업성 및 용접선 추출</h3>
           <p>협소 선박블록 환경의 포인트클라우드, 3D 비전 센서, 3D 프린팅 시험편을 연결해 로봇 경로, 충돌 검토, 용접선·표면 추출 데이터를 검증했습니다.</p>
@@ -270,9 +269,13 @@
     </section>
 </main>
 
-  <footer><div class="footer-inner wrap"><div><a class="brand" href="index.html">Optimize<span>3D</span></a><p>Industrial Point Cloud Intelligence</p></div><div><p>현장 문제를 연구하고, 산업에 적용할 기술로 연결합니다.</p><a class="text-link" href="index.html#contact">프로젝트 문의&nbsp;<span aria-hidden="true">↗</span></a></div></div></footer>
+  <footer class="wrap">
+    <a class="logo" href="./">Optimize<span>3D</span></a>
+    <a href="./#applications">산업 적용 ↗</a>
+    <a href="./#contact">기술 협력 문의 ↗</a>
+    <a href="#top">맨 위로 ↑</a>
+  </footer>
 
   <script src="assets/js/research-publications.js?v=20261214a"></script>
-  <script src="assets/js/home.js?v=20261004b" defer></script>
 </body>
 </html>

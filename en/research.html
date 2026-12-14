@@ -13,27 +13,26 @@
   <meta property="og:title" content="OPTLab Research | Optimize3D">
   <meta property="og:description" content="OPTLab research on 3D scanning, point cloud AI and industrial inspection.">
   <meta property="og:url" content="https://optimize3d.github.io/en/research.html">
-  <meta property="og:image" content="https://optimize3d.github.io/assets/images/research/ai-shipyard-segmentation.jpg">
+  <meta property="og:image" content="https://optimize3d.github.io/assets/images/research/support-2026-segmentation.png">
   <link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../assets/css/home.css?v=20261023a">
-  <link rel="stylesheet" href="../assets/css/research.css?v=20261214a">
+  <link rel="stylesheet" href="../assets/css/home.css?v=20261214b">
+  <link rel="stylesheet" href="../assets/css/research.css?v=20261214b">
 </head>
 <body class="research-page">
   <a class="skip" href="#main">Skip to content</a>
 
-  <header id="top"><nav class="nav wrap" aria-label="Primary navigation">
-    <a class="brand" href="index.html">Optimize<span>3D</span></a>
-    <button class="menu" aria-expanded="false" aria-controls="nav-links" type="button">Menu</button>
-    <div class="links" id="nav-links">
-      <a href="index.html#services">Services</a>
-      <a href="index.html#cases">Cases</a>
-      <a href="index.html#solutions">Software</a>
-      <a href="index.html#about">Company &amp; Research</a>
-      <a href="../research.html" lang="ko">KO</a>
-      <a class="btn nav-cta" href="index.html#contact">Project inquiry</a>
-      <a href="research.html" aria-current="page">Research</a>
-    </div>
-  </nav></header>
+  <header class="wrap" id="top">
+  <a class="logo" href="./">Optimize<span>3D</span></a>
+  <nav aria-label="Primary navigation">
+    <a href="./#software">Software</a>
+    <a href="./#applications">Applications</a>
+  </nav>
+  <div class="right">
+    <a id="lang" lang="ko" hreflang="ko" aria-label="한국어" href="../research.html">KO</a>
+    <a class="action" href="./#contact">Get in touch ↗</a>
+    <a href="research.html" aria-current="page">Research ↗</a>
+  </div>
+</header>
 
   <main id="main">
     <section class="research-hero wrap" aria-labelledby="research-title">
@@ -132,7 +131,7 @@
           <p>For HD Hyundai Samho LNGC cargo-hold flatness measurement, deep-learning point-cloud processing and post-processing were applied to detect and separate unnecessary scaffolding systems.</p>
           <span>object detection / segmentation / quality inspection</span>
         </article>
-        <article>
+        <article id="virtual-assembly">
           <time>2021-2022</time>
           <h3>Ship block virtual assembly and GD&amp;T validation</h3>
           <p>Daehan Shipbuilding ship blocks were laser-scanned to build digital models, virtual alignment workflows, assembly deviation checks, and design accuracy reviews.</p>
@@ -144,13 +143,13 @@
           <p>Research expanded into semantic segmentation, FPFH and TDA feature enhancement, large-scale point-cloud reduction, and support installation accuracy checks.</p>
           <span>dataset / semantic segmentation / spatial post-processing</span>
         </article>
-        <article>
+        <article id="cargo-hold">
           <time>2025</time>
           <h3>Deep-learning spatial recognition automation module for container ship cargo holds</h3>
           <p>For HD Hyundai Samho container ship cargo holds, a module concept was applied to recognize structures and working spaces in 3D point clouds, organizing object segmentation, spatial relationships, and inspection or work criteria into automation-ready data.</p>
           <span>container cargo hold / spatial recognition / automation module</span>
         </article>
-        <article>
+        <article id="robot-workability">
           <time>2025-2026</time>
           <h3>Physical AI-based collaborative robot workability and weld-line extraction</h3>
           <p>Ship-block point clouds, 3D vision sensors, and 3D-printed test pieces were connected to validate robot paths, collision checks, and weld-line or surface extraction data.</p>
@@ -270,9 +269,13 @@
     </section>
 </main>
 
-  <footer><div class="footer-inner wrap"><div><a class="brand" href="index.html">Optimize<span>3D</span></a><p>Industrial Point Cloud Intelligence</p></div><div><p>Researching field challenges and connecting them to industrial applications.</p><a class="text-link" href="index.html#contact">Project inquiry&nbsp;<span aria-hidden="true">↗</span></a></div></div></footer>
+  <footer class="wrap">
+    <a class="logo" href="./">Optimize<span>3D</span></a>
+    <a href="./#applications">Applications ↗</a>
+    <a href="./#contact">Get in touch ↗</a>
+    <a href="#top">Back to top ↑</a>
+  </footer>
 
   <script src="../assets/js/research-publications.js?v=20261214a"></script>
-  <script src="../assets/js/home.js?v=20261004b" defer></script>
 </body>
 </html>
