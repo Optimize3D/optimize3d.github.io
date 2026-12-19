@@ -60,8 +60,14 @@ details[open] summary:after{content:'–'}
 }
 .suite-demo-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 12px;
+}
+.suite-demo-grid figure {
+  grid-column: span 2;
+}
+.suite-demo-grid .suite-demo-wide {
+  grid-column: span 3;
 }
 .suite-demo-grid a {
   display: block;
@@ -89,6 +95,10 @@ details[open] summary:after{content:'–'}
   .suite-demo-grid {
     grid-template-columns: minmax(0, 1fr);
     gap: 14px;
+  }
+  .suite-demo-grid figure,
+  .suite-demo-grid .suite-demo-wide {
+    grid-column: auto;
   }
 }
 .suite-features {

@@ -19,7 +19,7 @@
   <meta property="og:image:alt" content="선박 블록과 지지대의 AI 분할 결과">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/home.css?v=20261219b">
+  <link rel="stylesheet" href="assets/css/home.css?v=20261219c">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -109,6 +109,18 @@
          </a>
          <figcaption>레이저 스캐너 배치</figcaption>
        </figure>
+       <figure class="suite-demo-wide">
+         <a href="assets/images/suite/go2-mobile-scanning.jpg" aria-label="사족로봇 이동 스캔 화면 확대">
+           <img src="assets/images/suite/go2-mobile-scanning.jpg" loading="lazy" decoding="async" width="1600" height="987" alt="합성 작업장을 이동하는 Go2와 주행 경로, LiDAR·카메라의 예상 관측점을 표시한 Suite 화면">
+         </a>
+         <figcaption>사족로봇 이동 스캔</figcaption>
+       </figure>
+       <figure class="suite-demo-wide">
+         <a href="assets/images/suite/crane-airflow.jpg" aria-label="크레인 인양과 바람 유동 해석 화면 확대">
+           <img src="assets/images/suite/crane-airflow.jpg" loading="lazy" decoding="async" width="1600" height="987" alt="지브 크레인과 인양 경로 옆에 화물 주변의 풍속 단면과 차폐 후 풍속을 표시한 Suite 화면">
+         </a>
+         <figcaption>크레인 인양과 바람 유동 해석</figcaption>
+       </figure>
      </div>
    </div>
    <div class="suite-features">
@@ -124,9 +136,11 @@
        <dt>레이저 스캐너 배치</dt>
        <dd>점군 위에 가상 스캐너를 여러 위치에 놓아 예상 관측 범위, 관측이 겹치는 곳, 구조물에 가리는 곳을 비교합니다.</dd>
        <dt>크레인 인양 및 장비 반입</dt>
-       <dd>장비와 화물의 이동 경로를 주변 구조물의 점군과 대조해 간격과 간섭 후보를 찾습니다. 인양 조건에 따른 화물 흔들림과 슬링 장력 추정값을 비교할 수 있습니다.</dd>
+       <dd>장비와 화물의 이동 경로를 주변 구조물의 점군과 대조해 간격과 간섭 후보를 찾습니다. 바람 유동 해석으로 구조물에 가려진 곳의 예상 풍속을 살피고, 화물의 흔들림과 슬링 장력 추정값을 비교합니다.</dd>
        <dt>UR5e 로봇 용접</dt>
        <dd>스캔한 접합부에서 용접선 후보를 찾고, 로봇 동작과 토치 궤적을 재생합니다. 토치 자세에 따른 관절 하중과 케이블 움직임을 검토합니다.</dd>
+       <dt>사족로봇 이동 스캔</dt>
+       <dd>스캔 장비를 탑재한 Go2의 이동 경로를 계산하고, 경로를 따라 예상 관측 범위와 구조물에 가리는 영역을 비교합니다.</dd>
        <dt>선박 블록 가상 조립</dt>
        <dd>두 블록의 접합부를 투영 도면과 원본 3D 점군에서 비교해 판재 단차, 접합 간격, 배관 위치 차이를 확인합니다.</dd>
      </dl>
