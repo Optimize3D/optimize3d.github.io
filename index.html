@@ -19,7 +19,7 @@
   <meta property="og:image:alt" content="선박 블록과 지지대의 AI 분할 결과">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/home.css?v=20261219d">
+  <link rel="stylesheet" href="assets/css/home.css?v=20261220a">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -84,10 +84,23 @@
  <div><p class="label">Software</p><h2 id="suite-title">분석 결과에서<br>원본의 한 점까지.</h2><p class="description">Optree는 스캔 데이터를 위치와 상세도에 따라 나눕니다. 현장 전체를 살펴보다가 관심 있는 부재를 확대해 분석 결과를 원본 점군과 대조할 수 있습니다.</p></div>
  <div>
  <details open name="sw" id="optree"><summary id="optree-title"><span><small class="product">Optree · LOD Platform</small><span>대용량 스캔을 웹에서 검토합니다</span></span></summary>
- <p>Optree 스트리밍 서버는 E57·PLY 점군을 상세도(LOD)별로 준비해 현재 시야에 필요한 데이터부터 전송합니다. PC와 태블릿, 스마트폰에서 전체 파일을 먼저 내려받지 않고 관심 구역을 확대해 볼 수 있습니다.</p></details>
+ <p>Optree 스트리밍 서버는 E57·PLY 점군을 상세도(LOD)별로 준비해 현재 시야에 필요한 데이터부터 전송합니다. PC와 태블릿, 스마트폰에서 전체 파일을 먼저 내려받지 않고 관심 구역을 확대해 볼 수 있습니다.</p>
+   <figure class="software-demo">
+     <video controls playsinline preload="none" poster="assets/images/software/optree-streaming.jpg" width="1440" height="888" aria-label="Optree 웹 뷰어에서 합성 작업장 전체를 본 뒤 배관 접합부로 확대하는 실제 영상">
+       <source src="assets/videos/software/optree-streaming.mp4" type="video/mp4">
+       <a href="assets/videos/software/optree-streaming.mp4">Optree 스트리밍 영상 열기</a>
+     </video>
+     <figcaption>작업장 전체에서 배관 접합부까지 · 합성 예제</figcaption>
+   </figure>
+ </details>
  <details name="sw" id="suite">
    <summary><span><small class="product">Point Cloud Suite</small><span>AI 점군 편집과 현장 시뮬레이션</span></span></summary>
    <p>데스크톱에서 현장 스캔의 부재를 선택하고 원본 색상과 라벨을 대조합니다. 기준 라벨이 있으면 AI 분류 결과와 비교할 수 있습니다.</p>
+   <div class="suite-ingest">
+     <h3>스캐너에서 받은 데이터를 바로 확인</h3>
+     <p>스캐너 소프트웨어에서 내보낸 E57 파일을 Suite에서 바로 열어 3D로 확인합니다. PLY와 PCD 점군 파일도 열 수 있습니다.</p>
+     <p><strong>Leica RTC360 USB 원본 미리보기 <small>개발 중</small></strong> 스캐너 USB에서 복사한 폴더를 선택하면, E57로 내보내기 전에 한 위치에서 촬영한 점군을 3D로 미리 볼 수 있습니다.</p>
+   </div>
    <div class="suite-opt">
      <h3>OPT (.opt) 무손실 점군 포맷</h3>
      <p>약 3억 6,500만 점의 작업용 PLY를 <strong>43.8 GB에서 4.1 GB로, 약 91% 줄였습니다.</strong> 좌표·속성·라벨·원본 ID를 보존하고, 내장 공간 인덱스로 필요한 영역을 빠르게 읽습니다.</p>
@@ -141,7 +154,7 @@
      <h3>3D 시뮬레이션과 가상 조립</h3>
      <dl>
        <dt>레이저 스캐너 배치</dt>
-       <dd>점군 위에 가상 스캐너를 여러 위치에 놓아 예상 관측 범위, 관측이 겹치는 곳, 구조물에 가리는 곳을 비교합니다.</dd>
+       <dd>Leica RTC360·BLK360, FARO Focus, Trimble X9 등의 장비 설정을 적용해 스캐너 위치별 예상 관측 범위와 중복 구역, 사각지대를 비교합니다.</dd>
        <dt>크레인 인양 및 장비 반입</dt>
        <dd>장비와 화물의 이동 경로를 주변 구조물의 점군과 대조해 간격과 간섭 후보를 찾습니다. 바람 유동 해석으로 구조물에 가려진 곳의 예상 풍속을 살피고, 화물의 흔들림과 슬링 장력 추정값을 비교합니다.</dd>
        <dt>UR5e 로봇 용접</dt>
@@ -154,8 +167,16 @@
      <a href="#contact">Suite 적용 문의 <span aria-hidden="true">↗</span></a>
    </div>
  </details>
- <details name="sw"><summary><span><small class="product">Local Search</small><span>단어나 이미지로 부재 후보를 찾습니다</span></span></summary>
- <p>라벨이 있는 PLY를 색인한 뒤 부재명이나 설계 이미지로 검색합니다. 후보의 위치를 3D로 열어 원본 점을 확인하고, 위치만 파악된 후보는 따로 검토합니다.</p></details>
+ <details name="sw" id="local-search"><summary><span><small class="product">Local Search</small><span>단어나 이미지로 부재 후보를 찾습니다</span></span></summary>
+ <p>점군에서 “바닥 위 기둥”처럼 형상과 위치 관계로 검색하고, 후보가 원본 점군의 어디에 있는지 3D로 확인합니다. 라벨이 있는 PLY를 색인하면 부재명이나 설계 이미지로도 검색할 수 있습니다.</p>
+   <figure class="software-demo">
+     <video controls playsinline preload="none" poster="assets/images/software/local-search.jpg" width="1440" height="888" aria-label="Local Search에서 기둥을 검색한 뒤 원본 합성 점군에서 링으로 표시된 후보 위치를 확인하는 실제 영상">
+       <source src="assets/videos/software/local-search.mp4" type="video/mp4">
+       <a href="assets/videos/software/local-search.mp4">Local Search 영상 열기</a>
+     </video>
+     <figcaption>“바닥 위 기둥” 검색과 3D 위치 확인 · 합성 예제</figcaption>
+   </figure>
+ </details>
  </div></div>
 </section>
 <section class="wrap block" id="applications" aria-labelledby="cases-title">

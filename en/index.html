@@ -19,7 +19,7 @@
   <meta property="og:image:alt" content="AI segmentation of a ship block and its supports">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../assets/css/home.css?v=20261219d">
+  <link rel="stylesheet" href="../assets/css/home.css?v=20261220a">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -84,10 +84,23 @@
  <div><p class="label">Software</p><h2 id="suite-title">Back to the source.<br>Down to the point.</h2><p class="description">Optree organizes scans by location and level of detail. Start with the entire site, zoom in on a component and check the analysis against the original scan.</p></div>
  <div>
  <details open name="sw" id="optree"><summary id="optree-title"><span><small class="product">Optree · LOD Platform</small><span>Review large scans in a browser</span></span></summary>
- <p>The Optree streaming server organizes E57 and PLY point clouds by level of detail (LOD) and sends the data needed for each view. Teams on PCs, tablets and phones can inspect a selected area without first downloading the entire scan.</p></details>
+ <p>The Optree streaming server organizes E57 and PLY point clouds by level of detail (LOD) and sends the data needed for each view. Teams on PCs, tablets and phones can inspect a selected area without first downloading the entire scan.</p>
+   <figure class="software-demo">
+     <video controls playsinline preload="none" poster="../assets/images/software/optree-streaming.jpg" width="1440" height="888" aria-label="Optree browser recording showing a synthetic workshop from an overview to a close-up of its pipes">
+       <source src="../assets/videos/software/optree-streaming.mp4" type="video/mp4">
+       <a href="../assets/videos/software/optree-streaming.mp4">Open the Optree streaming video</a>
+     </video>
+     <figcaption>From a workshop overview to a pipe close-up · Synthetic demo</figcaption>
+   </figure>
+ </details>
  <details name="sw" id="suite">
    <summary><span><small class="product">Point Cloud Suite</small><span>AI-assisted editing and site simulation</span></span></summary>
    <p>Use the desktop suite to select components in a site scan and check labels against the original colors. When reference labels are available, compare them with AI predictions.</p>
+   <div class="suite-ingest">
+     <h3>Open files from your scanner</h3>
+     <p>Open E57 scan files directly in Suite, including files exported from scanner software. Suite also opens PLY and PCD point clouds.</p>
+     <p><strong>Leica RTC360 USB preview <small>In development</small></strong> Select the folder copied from the scanner’s USB drive to preview a scan from one setup in 3D before exporting to E57.</p>
+   </div>
    <div class="suite-opt">
      <h3>OPT (.opt) lossless point cloud format</h3>
      <p>OPT compressed a working PLY with about 365 million points <strong>from 43.8 GB to 4.1 GB, a reduction of about 91%.</strong> It preserves coordinates, attributes, labels and original point IDs, and its built-in spatial index lets Suite read regions directly.</p>
@@ -141,7 +154,7 @@
      <h3>3D simulation and virtual assembly</h3>
      <dl>
        <dt>Laser scanner placement</dt>
-       <dd>Position virtual scanners around a point cloud and compare expected coverage, overlap between stations and areas occluded by structures.</dd>
+       <dd>Apply instrument profiles such as Leica RTC360 and BLK360, FARO Focus, and Trimble X9 to compare expected coverage, overlap and blind spots at different scan positions.</dd>
        <dt>Crane lifting and equipment transport</dt>
        <dd>Check equipment and cargo paths against the site scan for clearances and potential interference. Use airflow analysis to see how structures shelter the load from wind and compare predicted load sway and sling tension.</dd>
        <dt>UR5e robotic welding</dt>
@@ -154,8 +167,16 @@
      <a href="#contact">Discuss a Suite application <span aria-hidden="true">↗</span></a>
    </div>
  </details>
- <details name="sw"><summary><span><small class="product">Local Search</small><span>Find candidate parts from words or images</span></span></summary>
- <p>Search an indexed, labeled PLY using text or a design snapshot. Review the candidate location in 3D and check the supporting source points. A location alone does not confirm the object's identity.</p></details>
+ <details name="sw" id="local-search"><summary><span><small class="product">Local Search</small><span>Find candidate parts from words or images</span></span></summary>
+ <p>Search a point cloud by shape and spatial relationships, such as columns above a floor. Open a candidate in 3D to check its location in the original scan. Indexed, labeled PLY data also supports searches by part name or design image.</p>
+   <figure class="software-demo">
+     <video controls playsinline preload="none" poster="../assets/images/software/local-search.jpg" width="1440" height="888" aria-label="Local Search recording of a column search and a ring marking a candidate in the original synthetic point cloud">
+       <source src="../assets/videos/software/local-search.mp4" type="video/mp4">
+       <a href="../assets/videos/software/local-search.mp4">Open the Local Search video</a>
+     </video>
+     <figcaption>Search for columns above a floor and check their 3D locations · Synthetic demo</figcaption>
+   </figure>
+ </details>
  </div></div>
 </section>
 <section class="wrap block" id="applications" aria-labelledby="cases-title">

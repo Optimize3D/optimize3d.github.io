@@ -70,7 +70,7 @@ details[open] summary:after{content:'–'}
   grid-column: span 3;
 }
 .suite-demo-grid figure > a,
-.suite-demo-grid video {
+:is(.suite-demo-grid, .software-demo) video {
   display: block;
   border: 1px solid #526275;
   border-radius: 6px;
@@ -83,15 +83,15 @@ details[open] summary:after{content:'–'}
   border-color: #aaccff;
 }
 .suite-demo-grid img,
-.suite-demo-grid video {
+:is(.suite-demo-grid, .software-demo) video {
   display: block;
   width: 100%;
   height: auto;
 }
-.suite-demo-grid video {
+:is(.suite-demo-grid, .software-demo) video {
   background: #111a26;
 }
-.suite-demo-grid figcaption {
+:is(.suite-demo-grid, .software-demo) figcaption {
   display: block;
   padding-top: 6px;
   border: 0;
@@ -104,6 +104,24 @@ details[open] summary:after{content:'–'}
   color: #aaccff;
   text-decoration: underline;
   text-underline-offset: 3px;
+}
+.software-demo {
+  margin-bottom: 24px;
+}
+.suite-ingest {
+  max-width: 40em;
+  margin-bottom: 24px;
+}
+.suite-ingest h3 {
+  font-size: 18px;
+  color: #aaccff;
+}
+.software .suite-ingest p {
+  margin: 7px 0 0;
+}
+.suite-ingest strong small {
+  margin-inline-start: 4px;
+  color: #aaccff;
 }
 .suite-opt {
   max-width: 40em;
