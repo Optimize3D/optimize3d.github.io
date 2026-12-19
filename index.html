@@ -19,7 +19,7 @@
   <meta property="og:image:alt" content="선박 블록과 지지대의 AI 분할 결과">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/home.css?v=20261214b">
+  <link rel="stylesheet" href="assets/css/home.css?v=20261219a">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -85,8 +85,31 @@
  <div>
  <details open name="sw" id="optree"><summary id="optree-title"><span><small class="product">Optree · LOD Platform</small><span>대용량 스캔을 웹에서 검토합니다</span></span></summary>
  <p>Optree 스트리밍 서버는 E57·PLY 점군을 상세도(LOD)별로 준비해 현재 시야에 필요한 데이터부터 전송합니다. PC와 태블릿, 스마트폰에서 전체 파일을 먼저 내려받지 않고 관심 구역을 확대해 볼 수 있습니다.</p></details>
- <details name="sw"><summary><span><small class="product">Point Cloud Suite</small><span>부재별로 나누고 원본과 대조합니다</span></span></summary>
- <p>데스크톱에서 부재를 분리하고 원본 색상과 라벨을 대조합니다. 기준 라벨이 있으면 AI가 잘못 분류한 위치를 살펴보고, 부재를 원래 위치에서 다시 검토할 수 있습니다.</p></details>
+ <details name="sw" id="suite">
+   <summary><span><small class="product">Point Cloud Suite</small><span>AI 점군 편집과 현장 시뮬레이션</span></span></summary>
+   <p>데스크톱에서 현장 스캔의 부재를 선택하고 원본 색상과 라벨을 대조합니다. 기준 라벨이 있으면 AI 분류 결과와 비교할 수 있습니다.</p>
+   <div class="suite-features">
+     <h3>AI 기반 점군 편집</h3>
+     <dl>
+       <dt>반응형 3D 분할</dt>
+       <dd>RGB가 있는 PLY·E57에서 포함하거나 제외할 위치를 찍어 부재의 선택 후보를 만듭니다. 필요한 경우 SAM 3 후보와 비교한 뒤 확인한 점을 편집에 사용합니다.</dd>
+       <dt>AI 라벨 제안 <small>실험실</small></dt>
+       <dd>라벨이 지정되지 않은 PLY 점에 AI가 라벨을 제안합니다. 여러 시점에서 부재의 경계와 원본 점을 대조한 뒤 검토자가 선택한 제안을 적용합니다.</dd>
+     </dl>
+     <h3>3D 시뮬레이션과 가상 조립</h3>
+     <dl>
+       <dt>레이저 스캐너 배치</dt>
+       <dd>점군 위에 가상 스캐너를 여러 위치에 놓아 예상 관측 범위, 관측이 겹치는 곳, 구조물에 가리는 곳을 비교합니다.</dd>
+       <dt>크레인 인양 및 장비 반입</dt>
+       <dd>장비와 화물의 이동 경로를 주변 구조물의 점군과 대조해 간격과 간섭 후보를 찾습니다. 인양 조건에 따른 화물 흔들림과 슬링 장력 추정값을 비교할 수 있습니다.</dd>
+       <dt>UR5e 로봇 용접</dt>
+       <dd>스캔한 접합부에서 용접선 후보를 찾고, 로봇 동작과 토치 궤적을 재생합니다. 토치 자세에 따른 관절 하중과 케이블 움직임을 검토합니다.</dd>
+       <dt>선박 블록 가상 조립</dt>
+       <dd>두 블록의 접합부를 투영 도면과 원본 3D 점군에서 비교해 판재 단차, 접합 간격, 배관 위치 차이를 확인합니다.</dd>
+     </dl>
+     <a href="#contact">Suite 적용 문의 <span aria-hidden="true">↗</span></a>
+   </div>
+ </details>
  <details name="sw"><summary><span><small class="product">Local Search</small><span>단어나 이미지로 부재 후보를 찾습니다</span></span></summary>
  <p>라벨이 있는 PLY를 색인한 뒤 부재명이나 설계 이미지로 검색합니다. 후보의 위치를 3D로 열어 원본 점을 확인하고, 위치만 파악된 후보는 따로 검토합니다.</p></details>
  </div></div>

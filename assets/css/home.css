@@ -50,6 +50,39 @@ details[open] summary:after{content:'–'}
 .software summary:hover,.software details[open] summary{color:#aaccff}
 .software details p{font-size:16px;line-height:1.85;max-width:40em;margin:0 0 24px;color:#cdd6e2}
 .product{color:#90a1ba;letter-spacing:.06em;text-transform:uppercase;font-size:11px;font-weight:600;display:block;margin-bottom:4px}
+.suite-features {
+  max-width: 40em;
+  padding-bottom: 26px;
+}
+.suite-features h3 {
+  border-top: 1px solid #384455;
+  padding-top: 18px;
+  font-size: 18px;
+  color: #aaccff;
+}
+.suite-features dl {
+  margin: 14px 0 22px;
+}
+.suite-features dt {
+  font-weight: 650;
+}
+.suite-features dt small {
+  display: inline-block;
+  margin-inline-start: 6px;
+  color: #b6c3d4;
+  font-weight: 500;
+}
+.suite-features dd {
+  margin: 4px 0 13px;
+  color: #cdd6e2;
+  font-size: 15px;
+  line-height: 1.7;
+}
+.suite-features a {
+  color: #aaccff;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
 .tabs{display:flex;gap:clamp(15px,3.2vw,64px);margin-top:38px;border-bottom:1px solid var(--line);flex-wrap:wrap}
 .tabs button{padding:13px 0 15px;color:var(--fog);font-size:16px;font-weight:600;position:relative}
 .tabs button[aria-pressed=true]{color:var(--blue)}
