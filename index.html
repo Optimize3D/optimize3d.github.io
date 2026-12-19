@@ -19,7 +19,7 @@
   <meta property="og:image:alt" content="선박 블록과 지지대의 AI 분할 결과">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/home.css?v=20261219c">
+  <link rel="stylesheet" href="assets/css/home.css?v=20261219d">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -88,8 +88,13 @@
  <details name="sw" id="suite">
    <summary><span><small class="product">Point Cloud Suite</small><span>AI 점군 편집과 현장 시뮬레이션</span></span></summary>
    <p>데스크톱에서 현장 스캔의 부재를 선택하고 원본 색상과 라벨을 대조합니다. 기준 라벨이 있으면 AI 분류 결과와 비교할 수 있습니다.</p>
+   <div class="suite-opt">
+     <h3>OPT (.opt) 무손실 점군 포맷</h3>
+     <p>약 3억 6,500만 점의 작업용 PLY를 <strong>43.8 GB에서 4.1 GB로, 약 91% 줄였습니다.</strong> 좌표·속성·라벨·원본 ID를 보존하고, 내장 공간 인덱스로 필요한 영역을 빠르게 읽습니다.</p>
+     <small>Suite의 Mac 검증 사례에서 작업용 PLY 전체를 바이트 단위로 동일하게 복원했습니다.</small>
+   </div>
    <div class="suite-demo">
-     <h3>합성 예제로 실행한 Suite 화면</h3>
+     <h3>합성 예제로 실행한 Suite 화면과 영상</h3>
      <div class="suite-demo-grid">
        <figure>
          <a href="assets/images/suite/interactive-segmentation.jpg" aria-label="반응형 3D 분할 화면 확대">
@@ -110,16 +115,18 @@
          <figcaption>레이저 스캐너 배치</figcaption>
        </figure>
        <figure class="suite-demo-wide">
-         <a href="assets/images/suite/go2-mobile-scanning.jpg" aria-label="사족로봇 이동 스캔 화면 확대">
-           <img src="assets/images/suite/go2-mobile-scanning.jpg" loading="lazy" decoding="async" width="1600" height="987" alt="합성 작업장을 이동하는 Go2와 주행 경로, LiDAR·카메라의 예상 관측점을 표시한 Suite 화면">
-         </a>
-         <figcaption>사족로봇 이동 스캔</figcaption>
+         <video controls playsinline preload="none" poster="assets/images/suite/go2-mobile-scanning.jpg" width="1440" height="888" aria-label="Go2 사족로봇이 합성 작업장을 이동하며 LiDAR와 카메라의 예상 관측점을 표시하는 Suite 실제 화면">
+           <source src="assets/videos/suite/go2-mobile-scanning.mp4" type="video/mp4">
+           <a href="assets/videos/suite/go2-mobile-scanning.mp4">사족로봇 이동 스캔 영상 열기</a>
+         </video>
+         <figcaption>사족로봇 이동 스캔 <a class="suite-still" href="assets/images/suite/go2-mobile-scanning.jpg" aria-label="사족로봇 이동 스캔 화면 확대">사진 확대 ↗</a></figcaption>
        </figure>
        <figure class="suite-demo-wide">
-         <a href="assets/images/suite/crane-airflow.jpg" aria-label="크레인 인양과 바람 유동 해석 화면 확대">
-           <img src="assets/images/suite/crane-airflow.jpg" loading="lazy" decoding="async" width="1600" height="987" alt="지브 크레인과 인양 경로 옆에 화물 주변의 풍속 단면과 차폐 후 풍속을 표시한 Suite 화면">
-         </a>
-         <figcaption>크레인 인양과 바람 유동 해석</figcaption>
+         <video controls playsinline preload="none" poster="assets/images/suite/crane-airflow.jpg" width="1440" height="888" aria-label="지브 크레인이 합성 작업장에서 화물을 옮길 때 바람 화살표와 풍속 단면이 바뀌는 Suite 실제 화면">
+           <source src="assets/videos/suite/crane-airflow.mp4" type="video/mp4">
+           <a href="assets/videos/suite/crane-airflow.mp4">크레인 인양과 바람 유동 해석 영상 열기</a>
+         </video>
+         <figcaption>크레인 인양과 바람 유동 해석 <a class="suite-still" href="assets/images/suite/crane-airflow.jpg" aria-label="크레인 인양과 바람 유동 해석 화면 확대">사진 확대 ↗</a></figcaption>
        </figure>
      </div>
    </div>

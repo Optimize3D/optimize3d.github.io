@@ -19,7 +19,7 @@
   <meta property="og:image:alt" content="AI segmentation of a ship block and its supports">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="../assets/css/home.css?v=20261219c">
+  <link rel="stylesheet" href="../assets/css/home.css?v=20261219d">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -88,8 +88,13 @@
  <details name="sw" id="suite">
    <summary><span><small class="product">Point Cloud Suite</small><span>AI-assisted editing and site simulation</span></span></summary>
    <p>Use the desktop suite to select components in a site scan and check labels against the original colors. When reference labels are available, compare them with AI predictions.</p>
+   <div class="suite-opt">
+     <h3>OPT (.opt) lossless point cloud format</h3>
+     <p>OPT compressed a working PLY with about 365 million points <strong>from 43.8 GB to 4.1 GB, a reduction of about 91%.</strong> It preserves coordinates, attributes, labels and original point IDs, and its built-in spatial index lets Suite read regions directly.</p>
+     <small>In this Suite test on a Mac, OPT restored the working PLY byte for byte.</small>
+   </div>
    <div class="suite-demo">
-     <h3>Suite screenshots from synthetic examples</h3>
+     <h3>Suite screenshots and videos from synthetic examples</h3>
      <div class="suite-demo-grid">
        <figure>
          <a href="../assets/images/suite/interactive-segmentation.jpg" aria-label="Enlarge the interactive 3D segmentation screenshot">
@@ -110,16 +115,18 @@
          <figcaption>Laser scanner placement</figcaption>
        </figure>
        <figure class="suite-demo-wide">
-         <a href="../assets/images/suite/go2-mobile-scanning.jpg" aria-label="Enlarge the quadruped mobile scanning screenshot">
-           <img src="../assets/images/suite/go2-mobile-scanning.jpg" loading="lazy" decoding="async" width="1600" height="987" alt="Suite shows the Go2 route and predicted LiDAR and camera observations as the robot moves through a synthetic worksite">
-         </a>
-         <figcaption>Quadruped mobile scanning</figcaption>
+         <video controls playsinline preload="none" poster="../assets/images/suite/go2-mobile-scanning.jpg" width="1440" height="888" aria-label="Suite recording of the Go2 walking through a synthetic worksite and showing predicted LiDAR and camera observations">
+           <source src="../assets/videos/suite/go2-mobile-scanning.mp4" type="video/mp4">
+           <a href="../assets/videos/suite/go2-mobile-scanning.mp4">Open the quadruped mobile scanning video</a>
+         </video>
+         <figcaption>Quadruped mobile scanning <a class="suite-still" href="../assets/images/suite/go2-mobile-scanning.jpg" aria-label="Enlarge the quadruped mobile scanning screenshot">Enlarge still ↗</a></figcaption>
        </figure>
        <figure class="suite-demo-wide">
-         <a href="../assets/images/suite/crane-airflow.jpg" aria-label="Enlarge the crane lifting and airflow screenshot">
-           <img src="../assets/images/suite/crane-airflow.jpg" loading="lazy" decoding="async" width="1600" height="987" alt="Suite shows a jib crane and lift path beside a wind speed cross-section and estimated wind speed after shielding">
-         </a>
-         <figcaption>Crane lifting and airflow analysis</figcaption>
+         <video controls playsinline preload="none" poster="../assets/images/suite/crane-airflow.jpg" width="1440" height="888" aria-label="Suite recording of a jib crane moving a load as wind arrows and a wind speed cross-section change in a synthetic worksite">
+           <source src="../assets/videos/suite/crane-airflow.mp4" type="video/mp4">
+           <a href="../assets/videos/suite/crane-airflow.mp4">Open the crane lifting and airflow video</a>
+         </video>
+         <figcaption>Crane lifting and airflow analysis <a class="suite-still" href="../assets/images/suite/crane-airflow.jpg" aria-label="Enlarge the crane lifting and airflow screenshot">Enlarge still ↗</a></figcaption>
        </figure>
      </div>
    </div>

@@ -69,20 +69,27 @@ details[open] summary:after{content:'–'}
 .suite-demo-grid .suite-demo-wide {
   grid-column: span 3;
 }
-.suite-demo-grid a {
+.suite-demo-grid figure > a,
+.suite-demo-grid video {
   display: block;
   border: 1px solid #526275;
   border-radius: 6px;
   overflow: hidden;
+}
+.suite-demo-grid figure > a {
   cursor: zoom-in;
 }
-.suite-demo-grid a:hover {
+.suite-demo-grid figure > a:hover {
   border-color: #aaccff;
 }
-.suite-demo-grid img {
+.suite-demo-grid img,
+.suite-demo-grid video {
   display: block;
   width: 100%;
   height: auto;
+}
+.suite-demo-grid video {
+  background: #111a26;
 }
 .suite-demo-grid figcaption {
   display: block;
@@ -90,6 +97,31 @@ details[open] summary:after{content:'–'}
   border: 0;
   color: #dce6f3;
   font-size: 13px;
+}
+.suite-demo-grid .suite-still {
+  display: inline-block;
+  margin-inline-start: 8px;
+  color: #aaccff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.suite-opt {
+  max-width: 40em;
+  margin-bottom: 24px;
+  padding: 14px 0 14px 16px;
+  border-inline-start: 2px solid #8ebcff;
+}
+.suite-opt h3 {
+  font-size: 17px;
+}
+.software .suite-opt p {
+  margin: 5px 0;
+}
+.suite-opt strong {
+  color: #e5f0ff;
+}
+.suite-opt small {
+  color: #b6c3d4;
 }
 @media (max-width: 620px) {
   .suite-demo-grid {
