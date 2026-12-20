@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Optimize3D | Industrial Point Cloud Software &amp; 3D Scanning</title>
-  <meta name="description" content="Optree streaming for industrial point clouds and a 15-billion-point Suite test.">
+  <title>Point Cloud Software for Shipbuilding &amp; Engineering | Optimize3D</title>
+  <meta name="description" content="Stream 3D scans, segment shipyard point clouds and check ship block fit-up.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://optimize3d.github.io/en/">
   <link rel="alternate" hreflang="ko" href="https://optimize3d.github.io/">
@@ -12,8 +12,8 @@
   <link rel="alternate" hreflang="x-default" href="https://optimize3d.github.io/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
-  <meta property="og:title" content="Optimize3D | Industrial Point Cloud Software &amp; 3D Scanning">
-  <meta property="og:description" content="Optree streaming for industrial point clouds and a 15-billion-point Suite test.">
+  <meta property="og:title" content="Point Cloud Software for Shipbuilding &amp; Engineering | Optimize3D">
+  <meta property="og:description" content="Stream 3D scans, segment shipyard point clouds and check ship block fit-up.">
   <meta property="og:url" content="https://optimize3d.github.io/en/">
   <meta property="og:image" content="https://optimize3d.github.io/assets/images/research/support-2026-segmentation.png">
   <meta property="og:image:alt" content="AI segmentation of a ship block and its supports">
@@ -21,30 +21,28 @@
   <link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/css/home.css?v=20261220d">
   <link rel="stylesheet" href="../assets/css/showcase.css?v=2">
-  <link rel="stylesheet" href="../assets/css/theme.css?v=20261220f">
+  <link rel="stylesheet" href="../assets/css/theme.css?v=20261220g">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Organization",
   "name": "Optimize3D",
   "url": "https://optimize3d.github.io/en/",
-  "description": "Optimize3D connects 3D scanning, point cloud analysis and proprietary Optree LOD streaming to inspection, reverse engineering and AI dataset preparation for shipyards, construction and manufacturing.",
+  "description": "Optimize3D develops point cloud software for shipbuilding and engineering. Our Optree engine streams high-density 3D scans. Teams use AI segmentation and spatial reasoning for ship block inspection and reverse engineering.",
   "email": "optimize3d.xyz@gmail.com",
   "foundingOrganization": {
     "@type": "ResearchOrganization",
     "name": "OPTLab, Mokpo National Maritime University in South Korea"
   },
   "knowsAbout": [
-    "3D scanning",
-    "Point cloud artificial intelligence",
-    "Optree LOD engine",
-    "Industrial point cloud software",
-    "FPFH geometric feature recognition",
-    "TDA topological feature analysis",
+    "3D laser scanning in shipyards",
+    "Ship block dimensional control",
+    "LNG tank flatness measurement",
     "Large-scale point cloud streaming",
-    "3D metrology",
-    "Reverse engineering",
-    "Physical AI"
+    "Optree LOD engine",
+    "3D semantic segmentation and spatial reasoning",
+    "Scan-to-CAD reverse engineering",
+    "Robot motion simulation"
   ]
 }
   </script>
@@ -68,19 +66,19 @@
 <section class="journey" id="explore" aria-labelledby="hero-title">
  <div class="viewport">
   <div class="story-top wrap">
-   <p class="kicker">OPTREE <b>·</b> HIGH-DENSITY POINT CLOUDS</p>
+   <p class="kicker">SHIPBUILDING &amp; ENGINEERING <b>/</b> POINT CLOUDS</p>
    <h1 id="hero-title">Billions of points.<br><em>First view in seconds.</em></h1>
-   <p class="subline">Our Optree engine streams shipyard scans with tens of billions of points, starting with what’s in view.</p>
+   <p class="subline">Our Optree engine streams high-density shipyard scans to your browser, starting with the area in view.</p>
    <div class="jump"><a href="#software">See how it works <span>↓</span></a><small>Preprocessed scans</small></div>
   </div>
   <div class="scene" data-source="../assets/data/golden-gate/">
    <img class="backup" src="../assets/images/software/golden-view.webp" alt="Golden Gate Bridge in public LiDAR data">
    <canvas hidden tabindex="0" aria-label="Golden Gate Bridge point cloud. Use the left and right arrow keys to rotate. Press Enter to pick a point near the center."></canvas>
-   <button class="marker" hidden aria-label="Focus on the north tower"><i></i><span>North tower ↗</span></button>
+   <button class="marker" hidden aria-label="Focus on the north tower"><i></i><span>Zoom in ↗</span></button>
    <div class="pin" hidden></div>
   </div>
   <div class="wrap alternate" hidden>
-   <div data-stage="1"><p class="kicker">02 <b>/</b> LEVEL OF DETAIL</p><h2>More detail <br>as you move in.</h2><p>More points load around the north tower, revealing the cables and columns.</p></div>
+   <div data-stage="1"><p class="kicker">02 <b>/</b> LEVEL OF DETAIL</p><h2>More detail <br>as you move in.</h2><p>Zoom in to load more points and see the edges of narrow components.</p></div>
    <div data-stage="2"><p class="kicker">03 <b>/</b> SOURCE POINT</p><h2>Trace a single point.</h2><p>Select a point to inspect its local coordinates and source.</p></div>
   </div>
   <div class="point-report" hidden>
@@ -89,9 +87,9 @@
    <a href="#local-search">See it in Local Search ↗</a>
   </div>
   <div class="wrap controls">
-   <div class="credit"><strong>Public LiDAR sample</strong><span>Golden Gate Bridge · <a href="https://registry.opendata.aws/usgs-lidar/" target="_blank" rel="noopener">USGS 3DEP ↗</a></span></div>
+   <div class="credit" data-nosnippet><strong>Public LiDAR sample</strong><span>Golden Gate Bridge · <a href="https://registry.opendata.aws/usgs-lidar/" target="_blank" rel="noopener">USGS 3DEP ↗</a></span></div>
    <div class="waypoints" hidden aria-label="Bridge viewpoints" role="group">
-    <button aria-pressed="true">Bridge</button><button aria-pressed="false">Tower</button><button aria-pressed="false">Point</button>
+    <button aria-pressed="true">Overview</button><button aria-pressed="false">Detail</button><button aria-pressed="false">Point</button>
    </div>
    <div class="gesture" hidden><button class="reset" aria-label="Reset view">↺</button><span>Scroll to zoom · Drag to orbit</span></div>
   </div>
@@ -100,7 +98,7 @@
 </section>
 <section id="software" class="wrap block tech" aria-labelledby="suite-title">
  <p class="label">Software</p>
- <h2 id="suite-title">High-density scans at scale.</h2>
+ <h2 id="suite-title">Large-scale point cloud processing</h2>
  <div class="product-switch" role="group" aria-label="Choose software" hidden>
   <button aria-controls="optree" aria-pressed="true">Optree<small>Web streaming</small></button>
   <button aria-controls="suite" aria-pressed="false">Suite<small>15B-point LOD</small></button>
@@ -111,7 +109,7 @@
     <div class="copy">
      <h3>See the big picture <br>first.</h3>
      <p>Open scans containing billions to tens of billions of points on a PC, tablet or phone. Optree streams an overview in seconds, then sends finer detail as you zoom in.</p>
-     <details class="condition"><summary>Streaming conditions</summary><p>Timing starts after E57 or PLY preparation and varies by network and device. The interactive scene loads a subset of public LiDAR in stages. The recording shows the Optree server streaming a bridge sample with 1.27 million points.</p></details>
+     <details class="condition"><summary>Streaming conditions</summary><p>Timing starts after E57 or PLY preparation and varies by network and device. The interactive scene loads a subset of public LiDAR in stages. The recording shows the Optree server streaming 1.27 million points from the public dataset.</p></details>
      <a class="more" hidden href="#explore">Explore the point cloud ↗</a>
     </div><figure class="software-demo">
      <video controls playsinline preload="none" poster="../assets/images/software/golden-optree.jpg" width="1440" height="888" aria-label="Optree viewer recording of the Golden Gate Bridge and its north tower">
@@ -201,7 +199,7 @@
        <source src="../assets/videos/software/golden-search.mp4" type="video/mp4">
        <a href="../assets/videos/software/golden-search.mp4">Open the Local Search video</a>
      </video>
-     <figcaption>Component search and source coordinates · Golden Gate Bridge</figcaption>
+     <figcaption>Component search and source coordinates · Local Search recording</figcaption>
    </figure></div></details>
 </section>
 <section class="intelligence wrap block" id="core-technology" aria-labelledby="intelligence-title">
@@ -216,7 +214,7 @@
       </figure>
       <div class="world-copy">
         <span class="world-model-code">Point Cloud Suite</span>
-        <h3>3D segmentation</h3>
+        <h3>3D point cloud segmentation</h3>
         <p>Separate components in a point cloud using selected positions and geometry. Check each result against the original points before editing or measuring it.</p>
         <a class="more" href="#evidence">Compare the ship block segmentation ↗</a>
       </div>
@@ -272,7 +270,7 @@
 <section class="proof" id="evidence"><div class="wrap block">
   <div><p class="label">OPTLab Research</p><h2>Where are the <br>block supports?</h2>
   <p>Our research separates supports from the ground in ship block scans to estimate the center and height of each support.</p>
-  <a class="more" href="research.html#publications">Explore publications ↗</a></div>
+  <a class="more" href="research.html#publications">Explore shipbuilding research ↗</a></div>
   <figure>
   <div class="figurehead"><span>Original scan</span><span>AI segmentation</span></div>
   <div class="compare">
@@ -286,32 +284,32 @@
 <section class="wrap block" id="applications" aria-labelledby="cases-title">
   <div id="cases">
     <p class="label">Applications</p>
-    <h2 id="cases-title">What needs checking on site?</h2>
+    <h2 id="cases-title">3D scanning for shipbuilding and engineering</h2>
     <div class="tabs" role="group" aria-label="Industries" hidden>
       <button type="button" aria-pressed="true" aria-controls="shipbuilding">Shipbuilding</button>
       <button type="button" aria-pressed="false" aria-controls="plant">Plant engineering</button>
-      <button type="button" aria-pressed="false" aria-controls="architecture">Architecture</button>
+      <button type="button" aria-pressed="false" aria-controls="architecture">Construction</button>
       <button type="button" aria-pressed="false" aria-controls="infrastructure">Civil infrastructure</button>
     </div>
     <div class="ship-cases" id="shipbuilding" role="region" aria-label="Shipbuilding applications">
       <details name="ship-case" id="case-streaming" open>
         <summary><span>Lightweight streaming for large point clouds <small>Optree LOD engine</small></span></summary>
-        <p>Optree organizes high-density ship and shipyard scans by location and level of detail (LOD). Teams see the full scene first. As they zoom in, the server streams finer detail for the area in view.</p>
-        <div class="study-links"><a href="#optree">Explore the Optree LOD engine <span aria-hidden="true">↗</span></a></div>
+        <p>Shipyard teams can review a complete ship block in a browser after 3D laser scanning. When an engineer zooms in on a joint, Optree streams higher-density points for that area.</p>
+        <div class="study-links"><a href="#optree">Explore the Optree LOD engine <span aria-hidden="true">↗</span></a><a href="research.html#paper-tda-2025">Ship block point cloud reduction study <span aria-hidden="true">↗</span></a></div>
       </details>
       <details name="ship-case" id="case-cargo">
-        <summary><span>Cargo hold mapping and object detection</span></summary>
-        <p>AI distinguishes structures from work areas in container ship cargo holds. In LNG carrier tanks, automated detection separates scaffolding from the wall scan so inspectors can measure flatness and locate possible deformation.</p>
+        <summary><span>Cargo hold mapping and LNG tank flatness measurement</span></summary>
+        <p>AI object detection and spatial reasoning distinguish structures from work areas in container ship cargo holds. In LNG carrier tanks, automated detection separates scaffolding from the wall scan so inspectors can measure flatness and locate possible deformation.</p>
         <div class="study-links"><a href="research.html#cargo-hold">Cargo hold research <span aria-hidden="true">↗</span></a><a href="research.html#paper-lng-plane-2026">Tank flatness study <span aria-hidden="true">↗</span></a></div>
       </details>
       <details name="ship-case" id="case-support">
-        <summary><span>Ship block fit-up and support placement</span></summary>
+        <summary><span>Ship block dimensional control and support placement</span></summary>
         <p>We separate supports from the ground beneath a ship block and calculate each support’s center and installed height. We tested the position comparison method against a synthetic reference layout. For fit-up checks, we virtually assemble scanned blocks and check joint deviations against geometric tolerances (GD&amp;T).</p>
         <div class="study-links"><a href="research.html#paper-support-2026">Support inspection study <span aria-hidden="true">↗</span></a><a href="research.html#virtual-assembly">Virtual assembly research <span aria-hidden="true">↗</span></a></div>
       </details>
       <details name="ship-case" id="case-deviation">
-        <summary><span>Deviation analysis and reverse engineering</span></summary>
-        <p>We align 3D scans of small vessels and fiberglass (FRP) molds with their design models. A color deviation map shows where the surfaces differ. For parts without drawings, we reconstruct a 3D CAD model from the scan.</p>
+        <summary><span>Hull deviation analysis and reverse engineering</span></summary>
+        <p>We align 3D scans of small vessels and fiberglass (FRP) molds with their design models. A color deviation map shows where the surfaces differ. For parts without drawings, our scan-to-CAD workflow reconstructs a 3D model from the point cloud.</p>
         <div class="study-links"><a href="research.html#paper-quality-2023">Deviation mapping study <span aria-hidden="true">↗</span></a><a href="research.html#paper-reverse-2025">Reverse engineering study <span aria-hidden="true">↗</span></a></div>
       </details>
       <details name="ship-case" id="case-robotics">
@@ -321,16 +319,16 @@
       </details>
     </div>
     <article class="pilot" id="plant" aria-label="Plant engineering">
-      <div><span class="stage">Proposed pilot · Plant</span><h3>Is there room for a new pipe connection?</h3></div>
-      <div><p>Align the site scan with the reference drawing. Review sections around a proposed tie-in and flag locations for field checks before a retrofit.</p><a class="related" href="#contact">Discuss a plant pilot ↗</a></div>
+      <div><span class="stage">Proposed pilot · Plant engineering</span><h3>Will the new piping clear nearby equipment?</h3></div>
+      <div><p>Align the as-built point cloud from a 3D laser scan with the piping drawing. Check clearances in cross-sections around the proposed tie-in and flag locations for field inspection before the retrofit.</p><a class="related" href="#contact">Discuss a plant pilot ↗</a></div>
     </article>
     <article class="pilot" id="architecture" aria-label="Architecture">
-      <div><span class="stage">Proposed pilot · Buildings</span><h3>Where do built walls differ from the design?</h3></div>
-      <div><p>Compare one floor of a scan with a reference model. Mark wall and opening deviations and distinguish areas needing another scan from items requiring a site check.</p><a class="related" href="#contact">Discuss a building pilot ↗</a></div>
+      <div><span class="stage">Proposed pilot · Architecture and construction</span><h3>Where do built walls differ from the design?</h3></div>
+      <div><p>Compare an as-built 3D scan of one floor with the design model. Measure deviations at walls and openings, and mark gaps in scan coverage separately.</p><a class="related" href="#contact">Discuss a building pilot ↗</a></div>
     </article>
     <article class="pilot" id="infrastructure" aria-label="Civil infrastructure">
-      <div><span class="stage">Proposed pilot · Infrastructure</span><h3>Which tunnel sections need a second look?</h3></div>
-      <div><p>Review tunnel scans by station against a reference cross-section. Flag sections for inspection and return each location with its supporting source points.</p><a class="related" href="#contact">Discuss an infrastructure pilot ↗</a></div>
+      <div><span class="stage">Proposed pilot · Civil engineering</span><h3>Which tunnel sections need a second look?</h3></div>
+      <div><p>Compare tunnel laser scans with the design cross-section at each surveying station. Flag sections for inspection and return each location with its supporting source points.</p><a class="related" href="#contact">Discuss an infrastructure pilot ↗</a></div>
     </article>
   </div>
 </section>
@@ -410,7 +408,7 @@
 <footer class="wrap">
   <a href="#core-technology">Core technology</a>
   <a href="#world-model">Robot simulation</a>
-  <span>© Optimize3D</span><a href="../assets/data/golden-gate/source.json">Golden Gate · USGS 3DEP ↗</a>
+  <span>© Optimize3D</span><a href="../assets/data/golden-gate/source.json">Point cloud source · USGS 3DEP ↗</a>
   <a href="research.html#publications">OPTLab publications ↗</a>
   <a href="research.html#research-activities">Patents and software registrations ↗</a>
   <a href="#top">Back to top ↑</a>

@@ -242,6 +242,7 @@ html:lang(en) .activity-group{word-break:normal}
 }
 
 @media (max-width: 420px) {
+  .research-page .research-hero h1 { font-size: min(9vw, 36px); }
   .research-nav a,
   .paper-filters button { padding-inline: 12px; font-size: 13px; }
   .paper-filters output { flex-basis: 100%; padding-inline-start: 0; }
