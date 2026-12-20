@@ -72,3 +72,178 @@
 html:lang(en) .activity-group{word-break:normal}
 @media(max-width:760px){.paper-meta{flex-wrap:wrap;gap:10px 16px}.paper-meta .paper-status{margin-top:0}.paper-meta p{flex-basis:100%}.activity-grid{grid-template-columns:1fr;gap:32px}.activity-section{padding-bottom:64px}}
 .activity-group li>a,.activity-group li>strong,.paper-title{text-wrap:pretty}
+
+/* Research index and publication cards. The original figures retain their background. */
+.research-page .research-hero {
+  padding-block: clamp(50px, 7vw, 106px) clamp(32px, 4.2vw, 58px);
+}
+
+.research-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 26px;
+}
+
+.research-nav a,
+.paper-filters button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 7px 14px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.research-nav a:hover,
+.paper-filters button:hover {
+  border-color: var(--blue);
+  color: var(--blue);
+}
+
+.research-honors {
+  display: grid;
+  grid-template-columns: minmax(110px, .23fr) minmax(0, 1fr);
+  gap: clamp(14px, 3vw, 42px);
+  align-items: start;
+  margin-top: clamp(22px, 3.4vw, 48px);
+  padding: clamp(20px, 3.4vw, 48px);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--card);
+}
+
+.research-honors h2 {
+  margin: 0 0 9px;
+  font-size: clamp(25px, 3.2vw, 46px);
+}
+
+.research-honors .eyebrow { margin-bottom: 5px; }
+.award-meta time { font: 14px/1.5 var(--mono); color: var(--blue); }
+.research-honors .award-source { margin-top: 8px; font-size: 13px; }
+.research-honors a {
+  display: inline-block;
+  margin-top: 12px;
+  color: var(--blue);
+  font-size: 14px;
+}
+
+.paper-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 20px;
+}
+
+.paper-filters button[aria-pressed=true] {
+  background: #24374b;
+  border-color: #466581;
+  color: var(--ink);
+}
+
+.paper-filters output {
+  margin-inline-start: auto;
+  padding-inline-start: 8px;
+  color: var(--fog);
+  font-size: 13px;
+}
+
+.recent-publications {
+  display: grid;
+  gap: 16px;
+  border: 0;
+  overflow: visible;
+  background: transparent;
+}
+
+.recent-publications .paper-row {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+  grid-template-areas: "figure meta" "figure copy";
+  grid-template-rows: auto 1fr;
+  column-gap: clamp(22px, 3.5vw, 48px);
+  row-gap: 10px;
+  padding: clamp(17px, 2.5vw, 32px);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--card);
+}
+
+.recent-publications .paper-meta {
+  grid-area: meta;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 14px;
+  align-items: baseline;
+}
+
+.recent-publications .paper-meta p,
+.recent-publications .paper-meta time { margin: 0; }
+.recent-publications .paper-visual { grid-area: figure; }
+.recent-publications .paper-copy { grid-area: copy; }
+.recent-publications .paper-copy h3 { font-size: clamp(22px, 2.25vw, 32px); }
+.recent-publications .paper-summary { margin-top: 8px; }
+.recent-publications .paper-title { margin-top: 12px; padding-top: 10px; }
+
+.activity-grid { gap: 18px; }
+
+.activity-group {
+  align-self: start;
+  padding: clamp(16px, 2.8vw, 32px);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--card);
+}
+
+.activity-group li:last-child { padding-bottom: 0; }
+.activity-group h3 { font-size: clamp(20px, 2vw, 27px); }
+
+.research-sources {
+  display: flex;
+  gap: 8px 22px;
+  flex-wrap: wrap;
+  padding-bottom: 32px;
+  font-size: 13px;
+}
+
+.research-sources a,
+.research-honors a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 690px) {
+  .research-honors {
+    grid-template-columns: 1fr;
+  }
+
+  .award-meta {
+    display: flex;
+    gap: 12px;
+    align-items: baseline;
+  }
+
+  .award-meta .eyebrow { margin: 0; }
+
+  .recent-publications .paper-row {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto auto auto;
+    grid-template-areas: "meta" "figure" "copy";
+    row-gap: 14px;
+  }
+
+  .recent-publications .paper-meta p { flex-basis: auto; }
+}
+
+@media (max-width: 420px) {
+  .research-nav a,
+  .paper-filters button { padding-inline: 12px; font-size: 13px; }
+  .paper-filters output { flex-basis: 100%; padding-inline-start: 0; }
+  .research-nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

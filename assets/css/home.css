@@ -254,3 +254,28 @@ header [aria-current=page]{color:var(--blue)}
 .contact-form summary{font-size:16px;padding:14px 0}
 .submit p{color:var(--fog);font-size:14px}
 @media(max-width:660px){.contact-form{grid-template-columns:minmax(0,1fr)}}
+
+/* Shared navigation for the homepage and research archive. */
+:root{--bar:66px;--sky:#81d6ff}
+.mast{position:sticky;top:0;z-index:15;background:#050910;color:#f5f8ff}
+.mast header{height:var(--bar);border:0}
+.mast .logo{font-size:24px;color:white}
+.mast .logo span,.mast [aria-current=page],.mast a:hover,.mast #lang:hover{color:var(--sky)}
+.mast #lang{color:#b1bfd3}
+.mast .action{background:#e8f2ff;color:#071020;border-radius:30px;padding:8px 18px;order:2}
+.mast .action:hover{background:#addefd;color:#071020}
+.mast .right,.mast nav{gap:clamp(16px,2.6vw,46px);font-size:14px}
+.research-page [id]{scroll-margin-top:var(--bar)}
+@media(max-width:850px){
+ :root{--bar:58px}
+ .mast header .action{display:inline-flex}
+ .mast header nav{display:none}
+}
+@media(max-width:540px){
+ .mast .right{gap:13px;font-size:13px}
+ .mast header .action{font-size:13px;padding:7px 13px}
+ .mast .logo{font-size:21px}
+}
+@media(max-width:380px){
+ .mast .logo{font-size:18px}.mast .right{gap:9px;font-size:12px}.mast header .action{padding:6px 10px;font-size:12px}
+}

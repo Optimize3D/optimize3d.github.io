@@ -15,13 +15,14 @@
   <meta property="og:url" content="https://optimize3d.github.io/research.html">
   <meta property="og:image" content="https://optimize3d.github.io/assets/images/research/support-2026-segmentation.png">
   <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/home.css?v=20261214b">
-  <link rel="stylesheet" href="assets/css/research.css?v=20261214b">
+  <link rel="stylesheet" href="assets/css/home.css?v=20261220d">
+  <link rel="stylesheet" href="assets/css/research.css?v=20261220">
+  <link rel="stylesheet" href="assets/css/theme.css?v=20261220f">
 </head>
 <body class="research-page">
   <a class="skip" href="#main">본문으로 이동</a>
 
-  <header class="wrap" id="top">
+  <div id="top"></div><div class="mast"><header class="wrap">
   <a class="logo" href="./">Optimize<span>3D</span></a>
   <nav aria-label="주요 메뉴">
     <a href="./#software">소프트웨어</a>
@@ -29,10 +30,10 @@
   </nav>
   <div class="right">
     <a id="lang" lang="en" hreflang="en" aria-label="English" href="en/research.html">EN</a>
-    <a class="action" href="./#contact">기술 협력 문의 ↗</a>
-    <a href="research.html" aria-current="page">연구실적 ↗</a>
+    <a class="action" href="./#contact">문의하기</a>
+    <a href="research.html" aria-current="page">연구실적</a>
   </div>
-</header>
+</header></div>
 
   <main id="main">
     <section class="research-hero wrap" aria-labelledby="research-title">
@@ -40,7 +41,12 @@
         <p class="eyebrow">OPTLab Research Evidence</p>
         <h1 id="research-title">검증된 3D 데이터<br>연구 기반.</h1>
         <p>국립목포해양대학교 최적선박생산기술연구실은 조선·해양 제조 현장의 3D 스캐닝, 포인트클라우드 처리, 딥러닝 객체인식, 품질검사, 역설계, 피지컬AI·협동로봇 실행 데이터 연구를 장기간 수행해 왔습니다.</p>
-        <div class="actions"><a class="btn" href="#cases">적용 사례 살펴보기 <span aria-hidden="true">↗</span></a><a class="btn secondary" href="#publications">학술논문 보기</a><a class="btn secondary" href="#research-activities">특허·프로그램·학술대회</a></div>
+        <nav class="research-nav" aria-label="연구실적 섹션">
+          <a href="#awards">수상</a>
+          <a href="#publications">논문</a>
+          <a href="#cases">적용 사례</a>
+          <a href="#research-activities">특허·학술대회</a>
+        </nav>
       </div>
     </section>
 
@@ -57,6 +63,19 @@
         <strong>300+</strong>
         <span>연구발표</span>
       </article>
+    </section>
+
+    <section class="wrap research-honors" id="awards" aria-labelledby="award-title">
+      <div class="award-meta">
+        <p class="eyebrow">수상</p>
+        <time datetime="2026-09-10">2026.09.10</time>
+      </div>
+      <div>
+        <h2 id="award-title">산업통상부 장관표창</h2>
+        <p>국립목포해양대학교 OPTLab 이동건 교수 · 제23회 조선해양의 날</p>
+        <p class="award-source">수상자 정보는 연구실 제공 내용에 따릅니다.</p>
+        <a href="https://www.korea.kr/briefing/pressReleaseView.do?newsId=156781085" target="_blank" rel="noopener">기념식 공식 보도자료 ↗</a>
+      </div>
     </section>
 
     <section class="section wrap professor-section" aria-labelledby="lab-title">
@@ -162,64 +181,66 @@
       <div class="section-head compact">
         <div>
         <p class="eyebrow">Academic Papers</p>
-        <h2 id="publications-title">주요 연구실적</h2>
+        <h2 id="publications-title">주요 학술논문</h2>
         </div>
       </div>
-      <p class="publication-intro">최근 5년간 발표한 논문의 주요 결과를 소개합니다. 논문 제목을 선택하면 원문 페이지가 열립니다.</p><div class="recent-publications" role="table" aria-label="최근 5년 학술논문"><div class="paper-table-head" role="row"><div role="columnheader">발표·학술지</div><div role="columnheader">논문 그림</div><div role="columnheader">연구 내용</div></div>
-<div class="paper-row" role="row" id="paper-lng-plane-2026">
- <div role="cell" class="paper-meta"><time datetime="2026-11">2026.11</time><p>Journal of Mechanical Science and Technology<br>40권 11호 · 8019–8026쪽</p></div>
- <div role="cell" class="paper-visual"><a class="paper-figure-link" href="assets/images/research/lng-plane-2026.svg" target="_blank" rel="noopener" aria-label="LNG 운반선 화물창 벽면의 평탄도 검사 — 그림 확대 (새 창)"><img src="assets/images/research/lng-plane-2026.svg" width="1600" height="900" alt="왼쪽은 현장 점군의 평면 검출 결과, 오른쪽은 상용 소프트웨어의 편차 지도입니다." loading="lazy"><span aria-hidden="true">↗</span></a><p class="paper-caption">왼쪽은 현장 점군의 평면 검출 결과, 오른쪽은 상용 소프트웨어의 편차 지도입니다.</p></div>
- <div role="cell" class="paper-copy"><h3>LNG 운반선 화물창 벽면의 평탄도 검사</h3><p class="paper-summary">멤브레인형 화물창 벽면을 레이저로 스캔하고, RANSAC으로 기준 평면을 추정해 표면의 편차를 분석했습니다. 현장 계측에서 찾아낸 변형 구역을 상용 품질검사 소프트웨어의 편차 지도와 비교했습니다.</p><a class="paper-title" href="https://doi.org/10.1007/s12206-026-1029-8" target="_blank" rel="noopener">Plane detection and analysis using 3D point clouds for quality control of LNG carrier cargo containment systems <span aria-hidden="true">↗</span></a><p class="paper-authors">Bon-Yeong Park · Dong-Kun Lee</p></div>
+      <p class="publication-intro">최근 5년간 발표한 논문의 주요 결과를 소개합니다. 논문 제목을 선택하면 원문 페이지가 열립니다.</p>
+      <div class="paper-filters" role="group" aria-label="논문 연도 선택" hidden><button type="button" aria-pressed="true" data-year="all">전체</button> <button type="button" aria-pressed="false" data-year="2026">2026</button> <button type="button" aria-pressed="false" data-year="2025">2025</button> <button type="button" aria-pressed="false" data-year="2023">2023</button> <button type="button" aria-pressed="false" data-year="2022">2022</button><output aria-live="polite"></output></div>
+<div class="recent-publications" role="list" aria-label="최근 5년 학술논문" id="recent-papers">
+<div class="paper-row" role="listitem" id="paper-lng-plane-2026">
+ <div class="paper-meta"><time datetime="2026-11">2026.11</time><p>Journal of Mechanical Science and Technology<br>40권 11호 · 8019–8026쪽</p></div>
+ <div class="paper-visual"><a class="paper-figure-link" href="assets/images/research/lng-plane-2026.svg" target="_blank" rel="noopener" aria-label="LNG 운반선 화물창 벽면의 평탄도 검사 — 그림 확대 (새 창)"><img src="assets/images/research/lng-plane-2026.svg" width="1600" height="900" alt="왼쪽은 현장 점군의 평면 검출 결과, 오른쪽은 상용 소프트웨어의 편차 지도입니다." loading="lazy"><span aria-hidden="true">↗</span></a><p class="paper-caption">왼쪽은 현장 점군의 평면 검출 결과, 오른쪽은 상용 소프트웨어의 편차 지도입니다.</p></div>
+ <div class="paper-copy"><h3>LNG 운반선 화물창 벽면의 평탄도 검사</h3><p class="paper-summary">멤브레인형 화물창 벽면을 레이저로 스캔하고, RANSAC으로 기준 평면을 추정해 표면의 편차를 분석했습니다. 현장 계측에서 찾아낸 변형 구역을 상용 품질검사 소프트웨어의 편차 지도와 비교했습니다.</p><a class="paper-title" href="https://doi.org/10.1007/s12206-026-1029-8" target="_blank" rel="noopener">Plane detection and analysis using 3D point clouds for quality control of LNG carrier cargo containment systems <span aria-hidden="true">↗</span></a><p class="paper-authors">Bon-Yeong Park · Dong-Kun Lee</p></div>
 </div>
-<div class="paper-row" role="row" id="paper-model-comparison-2026">
- <div role="cell" class="paper-meta"><time datetime="2026-10">2026.10</time><p>International Journal of Naval Architecture and Ocean Engineering<br>18권 · 논문번호 100809</p></div>
- <div role="cell" class="paper-visual"><a class="paper-figure-link" href="assets/images/research/model-comparison-2026.svg" target="_blank" rel="noopener" aria-label="조선소 객체에 맞는 3D AI 모델 비교 — 그림 확대 (새 창)"><img src="assets/images/research/model-comparison-2026.svg" width="1600" height="900" alt="사다리와 비계의 학습용 점군입니다. 왼쪽은 정제본, 오른쪽은 형상 특징을 중심으로 점을 고른 결과입니다." loading="lazy"><span aria-hidden="true">↗</span></a><p class="paper-caption">사다리와 비계의 학습용 점군입니다. 왼쪽은 정제본, 오른쪽은 형상 특징을 중심으로 점을 고른 결과입니다.</p></div>
- <div role="cell" class="paper-copy"><h3>조선소 객체에 맞는 3D AI 모델 비교</h3><p class="paper-summary">대형 구조물과 가느다란 사다리가 섞인 조선소 점군에서 PointVector-XL과 Point Transformer v3의 객체 분할 결과를 비교했습니다. 학습용 점군의 밀도를 낮췄을 때 두 모델의 정확도가 다르게 변해, 모델과 학습 데이터 구성을 함께 결정할 필요가 있었습니다.</p><a class="paper-title" href="https://doi.org/10.1016/j.ijnaoe.2026.100809" target="_blank" rel="noopener">Comparative analysis of object-wise recognition characteristics and efficiency of deep learning models with different feature extraction mechanisms for 3D semantic segmentation in shipyard environments <span aria-hidden="true">↗</span></a><p class="paper-authors">Ki-Seok Jung · Dong-Kun Lee</p></div>
+<div class="paper-row" role="listitem" id="paper-model-comparison-2026">
+ <div class="paper-meta"><time datetime="2026-10">2026.10</time><p>International Journal of Naval Architecture and Ocean Engineering<br>18권 · 논문번호 100809</p></div>
+ <div class="paper-visual"><a class="paper-figure-link" href="assets/images/research/model-comparison-2026.svg" target="_blank" rel="noopener" aria-label="조선소 객체에 맞는 3D AI 모델 비교 — 그림 확대 (새 창)"><img src="assets/images/research/model-comparison-2026.svg" width="1600" height="900" alt="사다리와 비계의 학습용 점군입니다. 왼쪽은 정제본, 오른쪽은 형상 특징을 중심으로 점을 고른 결과입니다." loading="lazy"><span aria-hidden="true">↗</span></a><p class="paper-caption">사다리와 비계의 학습용 점군입니다. 왼쪽은 정제본, 오른쪽은 형상 특징을 중심으로 점을 고른 결과입니다.</p></div>
+ <div class="paper-copy"><h3>조선소 객체에 맞는 3D AI 모델 비교</h3><p class="paper-summary">대형 구조물과 가느다란 사다리가 섞인 조선소 점군에서 PointVector-XL과 Point Transformer v3의 객체 분할 결과를 비교했습니다. 학습용 점군의 밀도를 낮췄을 때 두 모델의 정확도가 다르게 변해, 모델과 학습 데이터 구성을 함께 결정할 필요가 있었습니다.</p><a class="paper-title" href="https://doi.org/10.1016/j.ijnaoe.2026.100809" target="_blank" rel="noopener">Comparative analysis of object-wise recognition characteristics and efficiency of deep learning models with different feature extraction mechanisms for 3D semantic segmentation in shipyard environments <span aria-hidden="true">↗</span></a><p class="paper-authors">Ki-Seok Jung · Dong-Kun Lee</p></div>
 </div>
-<div class="paper-row" role="row" id="paper-support-2026">
- <div role="cell" class="paper-meta"><time datetime="2026-06">2026.06</time><p>대한조선학회 논문집</p></div>
- <div role="cell" class="paper-visual"><a class="paper-figure-link" href="assets/images/research/support-2026.svg" target="_blank" rel="noopener" aria-label="AI 객체 분할에서 지지대 검사까지 — 그림 확대 (새 창)"><img src="assets/images/research/support-2026.svg" alt="위: 원본 점군 · 아래: AI 객체 분할 결과" width="1600" height="900" loading="lazy"><span aria-hidden="true">↗</span></a><p class="paper-caption">위: 원본 점군 · 아래: AI 객체 분할 결과</p></div>
- <div role="cell" class="paper-copy"><h3>AI 객체 분할에서 지지대 검사까지</h3><p class="paper-summary">선박 블록 하부 점군에서 지지대와 지면을 AI로 구분한 뒤, 개별 지지대를 분리하고 중심 위치와 설치 높이를 산출하는 방법을 연구했습니다. 위치 비교 방법은 합성 기준 배치로 검증했습니다.</p><a class="paper-title" href="https://doi.org/10.3744/SNAK.2026.63.3.191" target="_blank" rel="noopener">3차원 포인트 클라우드 기반 객체 탐지와 공간 데이터 후처리 알고리즘을 활용한 선박 블록 지지대 설치 정확도 검사 <span aria-hidden="true">↗</span></a></div>
-</div><div class="paper-row" role="row" id="paper-tda-2025">
- <div role="cell" class="paper-meta"><time datetime="2025-12">2025.12</time><p>대한조선학회 논문집</p></div>
- <div role="cell" class="paper-visual"><a class="paper-figure-link" href="assets/images/research/tda-2025.svg" target="_blank" rel="noopener" aria-label="형상 구조를 살리는 점군 경량화 — 그림 확대 (새 창)"><img src="assets/images/research/tda-2025.svg" alt="왼쪽: 원본 점군 · 오른쪽: TDA 경량화 결과" width="1600" height="900" loading="lazy"><span aria-hidden="true">↗</span></a><p class="paper-caption">왼쪽: 원본 점군 · 오른쪽: TDA 경량화 결과</p></div>
- <div role="cell" class="paper-copy"><h3>형상 구조를 살리는 점군 경량화</h3><p class="paper-summary">위상 데이터 분석(TDA)을 활용해 선박 블록 점군을 경량화하고, 표면·기하학적 특징·공간 분포가 얼마나 유지되는지 여러 관점에서 분석했습니다.</p><a class="paper-title" href="https://doi.org/10.3744/SNAK.2025.62.6.373" target="_blank" rel="noopener">위상 데이터 분석 기반 선박 블록의 대용량 3차원 포인트 클라우드 경량화 및 품질 분석 <span aria-hidden="true">↗</span></a></div>
-</div><div class="paper-row" role="row" id="paper-weld-2025">
- <div role="cell" class="paper-meta"><time datetime="2025-12">2025.12</time><p>해양환경안전학회지</p></div>
- <div role="cell" class="paper-visual"><a class="paper-figure-link" href="assets/images/research/weld-2025.svg" target="_blank" rel="noopener" aria-label="점군에서 찾아낸 V-개선 용접선 — 그림 확대 (새 창)"><img src="assets/images/research/weld-2025.svg" alt="왼쪽: 평면 추출 · 오른쪽: 교차선 계산 (일부)" width="1600" height="900" loading="lazy"><span aria-hidden="true">↗</span></a><p class="paper-caption">왼쪽: 평면 추출 · 오른쪽: 교차선 계산 (일부)</p></div>
- <div role="cell" class="paper-copy"><h3>점군에서 찾아낸 V-개선 용접선</h3><p class="paper-summary">V-개선 시편의 점군에서 평면을 분리하고 교차선을 계산해 용접선을 검출하는 기법을 검토했습니다. 실내 실험에서 비전 센서별 계측 특성도 비교했습니다.</p><a class="paper-title" href="https://doi.org/10.7837/kosomes.2025.31.6.1071" target="_blank" rel="noopener">3차원 포인트 클라우드 기반 V-개선 용접선 검출 기법 및 비전 센서 성능 분석 <span aria-hidden="true">↗</span></a></div>
-</div><div class="paper-row" role="row" id="paper-fpfh-2025">
- <div role="cell" class="paper-meta"><time datetime="2025-10">2025.10</time><p>대한조선학회 논문집</p></div>
- <div role="cell" class="paper-visual"><a class="paper-figure-link" href="assets/images/research/fpfh-2025.svg" target="_blank" rel="noopener" aria-label="기하학적 특징을 활용한 AI 학습 데이터 경량화 — 그림 확대 (새 창)"><img src="assets/images/research/fpfh-2025.svg" alt="왼쪽: 무작위 샘플링 · 오른쪽: FPFH 특징점" width="1600" height="900" loading="lazy"><span aria-hidden="true">↗</span></a><p class="paper-caption">왼쪽: 무작위 샘플링 · 오른쪽: FPFH 특징점</p></div>
- <div role="cell" class="paper-copy"><h3>기하학적 특징을 활용한 AI 학습 데이터 경량화</h3><p class="paper-summary">점 주변의 기하학적 특징을 표현하는 FPFH를 다운샘플링 데이터에 결합하고, 조선소 객체 탐지 성능에 미치는 영향을 분석했습니다. 그림의 오른쪽은 추출된 특징점이며 최종 학습 데이터 전체가 아닙니다.</p><a class="paper-title" href="https://doi.org/10.3744/SNAK.2025.62.5.280" target="_blank" rel="noopener">FPFH 기반 기하학적 특징 증강을 이용한 조선소 3D 딥러닝 데이터셋 경량화 및 객체 탐지 성능 분석 <span aria-hidden="true">↗</span></a></div>
-</div><div class="paper-row" role="row" id="paper-tonnage-2025">
- <div role="cell" class="paper-meta"><time datetime="2025-08">2025.08</time><p>International Journal of Naval Architecture and Ocean Engineering</p></div>
- <div role="cell" class="paper-visual"><a class="paper-figure-link" href="assets/images/research/tonnage-2025.svg" target="_blank" rel="noopener" aria-label="선박 스캔에서 체적과 총톤수 계측으로 — 그림 확대 (새 창)"><img src="assets/images/research/tonnage-2025.svg" alt="분리된 선체 점군" width="1600" height="900" loading="lazy"><span aria-hidden="true">↗</span></a><p class="paper-caption">분리된 선체 점군</p></div>
- <div role="cell" class="paper-copy"><h3>선박 스캔에서 체적과 총톤수 계측으로</h3><p class="paper-summary">실제 선박의 스캔 점군을 정리하고 폐위 공간의 체적을 산출해, 기존 총톤수 계측 방법과 비교했습니다. 디지털 선박 검사 방법의 적용 가능성을 사례 중심으로 검토한 연구입니다.</p><a class="paper-title" href="https://doi.org/10.1016/j.ijnaoe.2025.100677" target="_blank" rel="noopener">A case study on the introduction of an advanced ship inspection method: Gross tonnage measurement 3D point clouds <span aria-hidden="true">↗</span></a></div>
-</div><div class="paper-row" role="row" id="paper-reverse-2025">
- <div role="cell" class="paper-meta"><time datetime="2025-08">2025.08</time><p>해양환경안전학회지</p></div>
- <div role="cell" class="paper-visual"><a class="paper-figure-link" href="assets/images/research/reverse-2025.svg" target="_blank" rel="noopener" aria-label="역설계 모델을 지속가능설계에 연결 — 그림 확대 (새 창)"><img src="assets/images/research/reverse-2025.svg" alt="왼쪽: 선체 · 오른쪽: 갑판 역설계 모델" width="1600" height="900" loading="lazy"><span aria-hidden="true">↗</span></a><p class="paper-caption">왼쪽: 선체 · 오른쪽: 갑판 역설계 모델</p></div>
- <div role="cell" class="paper-copy"><h3>역설계 모델을 지속가능설계에 연결</h3><p class="paper-summary">복합재료 소형선박을 스캔해 역설계 모델을 구축하고, 재료와 생산 방식의 대안을 전과정평가로 검토했습니다. 형상 데이터와 환경영향평가를 연결한 연구입니다.</p><a class="paper-title" href="https://doi.org/10.7837/kosomes.2025.31.4.520" target="_blank" rel="noopener">복합재료 소형선박의 3D 스캐닝 기반 역설계 모델을 활용한 환경영향평가 및 지속가능설계 적용 <span aria-hidden="true">↗</span></a></div>
-</div><div class="paper-row" role="row" id="paper-density-2025">
- <div role="cell" class="paper-meta"><time datetime="2025-02">2025.02</time><p>International Journal of Naval Architecture and Ocean Engineering</p></div>
- <div role="cell" class="paper-visual"><a class="paper-figure-link" href="assets/images/research/density-2025.svg" target="_blank" rel="noopener" aria-label="경량 점군으로 조선소 객체 이해하기 — 그림 확대 (새 창)"><img src="assets/images/research/density-2025.svg" alt="왼쪽: 입력 점군 · 오른쪽: AI 예측 결과" width="1600" height="900" loading="lazy"><span aria-hidden="true">↗</span></a><p class="paper-caption">왼쪽: 입력 점군 · 오른쪽: AI 예측 결과</p></div>
- <div role="cell" class="paper-copy"><h3>경량 점군으로 조선소 객체 이해하기</h3><p class="paper-summary">점군 밀도를 조절하며 딥러닝 객체 탐지 성능의 변화를 분석하고, 실제 조선소 점군에 적용했습니다. 데이터 처리 부담과 탐지 성능의 균형을 검토하며 유사 형상 객체의 오분류 한계도 확인했습니다.</p><a class="paper-title" href="https://doi.org/10.1016/j.ijnaoe.2025.100648" target="_blank" rel="noopener">Analysis of Object Detection Accuracy Based on the Density of 3D Point Clouds for Deep Learning-Based Shipyard Datasets <span aria-hidden="true">↗</span></a></div>
-</div><div class="paper-row" role="row" id="paper-postprocess-2025">
- <div role="cell" class="paper-meta"><time datetime="2025-02">2025.02</time><p>대한조선학회 논문집</p></div>
- <div role="cell" class="paper-visual"><a class="paper-figure-link" href="assets/images/research/postprocess-2025.svg" target="_blank" rel="noopener" aria-label="스캔 정합과 평면 인식으로 검사 준비 — 그림 확대 (새 창)"><img src="assets/images/research/postprocess-2025.svg" alt="왼쪽: 점군 정합 · 오른쪽: 평면 인식" width="1600" height="900" loading="lazy"><span aria-hidden="true">↗</span></a><p class="paper-caption">왼쪽: 점군 정합 · 오른쪽: 평면 인식</p></div>
- <div role="cell" class="paper-copy"><h3>스캔 정합과 평면 인식으로 검사 준비</h3><p class="paper-summary">오픈 소스 알고리즘으로 선박 블록 점군의 정리·정합·분할·평면 인식을 검토했습니다. 복잡한 블록에서 객체 분할의 한계와 추가 학습 기반 방법의 필요성도 분석했습니다.</p><a class="paper-title" href="https://doi.org/10.3744/SNAK.2025.62.1.57" target="_blank" rel="noopener">선박블록 3차원 스캐닝 데이터 처리를 위한 오픈 소스 알고리즘 기반 포인트 클라우드 후처리 방법 및 적용 <span aria-hidden="true">↗</span></a></div>
-</div><div class="paper-row" role="row" id="paper-spatial-2023"><div role="cell" class="paper-meta"><time datetime="2023-12">2023.12</time><p>한국해양공학회지</p></div><div role="cell" class="paper-visual"><a class="paper-figure-link" href="assets/images/research/spatial-2023.svg" target="_blank" rel="noopener"><img src="assets/images/research/spatial-2023.svg" width="1600" height="900" alt="논문에 수록된 선박 점군 기반 공간 모델" loading="lazy"><span aria-hidden="true">↗</span></a><p class="paper-caption">논문에 수록된 선박 점군 기반 공간 모델</p></div><div role="cell" class="paper-copy"><h3>현장 스캔을 반영한 탑재 시뮬레이션</h3><p class="paper-summary">선박의 레이저 스캔 점군과 설계 데이터를 결합한 공간 환경을 구축하고, LNG 탱크 탑재 과정의 간섭·충돌을 시뮬레이션했습니다. 설계 데이터만으로 드러나지 않는 현장 구조물을 반영해 탑재 전 검토의 필요성을 확인했습니다.</p><a class="paper-title" href="https://doi.org/10.26748/KSOE.2023.031" target="_blank" rel="noopener">Point Cloud-Based Spatial Environment Development for Near Real-Time Erection Simulation in Shipyards <span aria-hidden="true">↗</span></a></div></div><div class="paper-row" role="row" id="paper-lca-2023">
- <div role="cell" class="paper-meta"><time datetime="2023-10">2023.10</time><p>대한조선학회 논문집</p></div>
- <div role="cell" class="paper-visual"><a class="paper-figure-link" href="assets/images/research/lca-2023.svg" target="_blank" rel="noopener" aria-label="연료와 배치를 함께 고려한 지속가능설계 — 그림 확대 (새 창)"><img src="assets/images/research/lca-2023.svg" alt="위: MGO 추진선 · 아래: LNG-DF 추진선 배치" width="1600" height="900" loading="lazy"><span aria-hidden="true">↗</span></a><p class="paper-caption">위: MGO 추진선 · 아래: LNG-DF 추진선 배치</p></div>
- <div role="cell" class="paper-copy"><h3>연료와 배치를 함께 고려한 지속가능설계</h3><p class="paper-summary">중형선박의 연료와 LNG 탱크 배치 대안을 전과정평가(LCA)로 비교했습니다. 기본설계 단계에서 환경영향을 함께 검토하기 위한 연구입니다.</p><a class="paper-title" href="https://doi.org/10.3744/SNAK.2023.60.5.358" target="_blank" rel="noopener">LNG-DF추진 중형선박의 지속가능한 기본설계 대안을 위한 전과정평가(LCA) 분석 <span aria-hidden="true">↗</span></a></div>
-</div><div class="paper-row" role="row" id="paper-quality-2023">
- <div role="cell" class="paper-meta"><time datetime="2023-06">2023.06</time><p>International Journal of Naval Architecture and Ocean Engineering</p></div>
- <div role="cell" class="paper-visual"><a class="paper-figure-link" href="assets/images/research/quality-2023.svg" target="_blank" rel="noopener" aria-label="목형부터 완성 선체까지 형상 편차 확인 — 그림 확대 (새 창)"><img src="assets/images/research/quality-2023.svg" alt="위부터: 목형 · 제조 몰드 · 성형 선체의 편차 맵 (수치 판독은 원문 참고)" width="1600" height="900" loading="lazy"><span aria-hidden="true">↗</span></a><p class="paper-caption">위부터: 목형 · 제조 몰드 · 성형 선체의 편차 맵 (수치 판독은 원문 참고)</p></div>
- <div role="cell" class="paper-copy"><h3>목형부터 완성 선체까지 형상 편차 확인</h3><p class="paper-summary">복합재료 소형선박의 목형·제조 몰드·성형 선체를 스캔해 설계 형상과 비교했습니다. 생산 단계별 형상 편차를 색상으로 확인하는 디지털 품질관리 방법을 제안했습니다.</p><a class="paper-title" href="https://doi.org/10.1016/j.ijnaoe.2023.100534" target="_blank" rel="noopener">A case study for 3D scanning-based quantitative quality control during key stages of composite small craft production <span aria-hidden="true">↗</span></a></div>
-</div><div class="paper-row" role="row" id="paper-pointnet-2022">
- <div role="cell" class="paper-meta"><time datetime="2022-10">2022.10</time><p>대한조선학회 논문집</p></div>
- <div role="cell" class="paper-visual"><a class="paper-figure-link" href="assets/images/research/pointnet-review-2022.jpg" target="_blank" rel="noopener" aria-label="점군을 직접 학습하는 객체 탐지의 기초 — 그림 확대 (새 창)"><img src="assets/images/research/pointnet-review-2022.jpg" width="1162" height="692" alt="리뷰 논문에 수록된 Qi 외(2017)의 실내 점군 분할 예시입니다. 위는 입력, 아래는 분할 결과입니다." loading="lazy"><span aria-hidden="true">↗</span></a><p class="paper-caption">리뷰 논문에 수록된 Qi 외(2017)의 실내 점군 분할 예시입니다. 위는 입력, 아래는 분할 결과입니다.</p></div>
- <div role="cell" class="paper-copy"><h3>점군을 직접 학습하는 객체 탐지의 기초</h3><p class="paper-summary">PointNet과 RandLA-Net의 점군 학습 원리를 정리한 리뷰 논문입니다. 순서가 없는 점군의 특징 추출과 대규모 데이터 분할을 이해하기 위한 기술적 배경을 제공합니다.</p><a class="paper-title" href="https://doi.org/10.3744/SNAK.2022.59.5.330" target="_blank" rel="noopener">3차원 포인트 클라우드 데이터를 활용한 객체 탐지 기법인 PointNet과 RandLA-Net <span aria-hidden="true">↗</span></a></div>
+<div class="paper-row" role="listitem" id="paper-support-2026">
+ <div class="paper-meta"><time datetime="2026-06">2026.06</time><p>대한조선학회 논문집</p></div>
+ <div class="paper-visual"><a class="paper-figure-link" href="assets/images/research/support-2026.svg" target="_blank" rel="noopener" aria-label="AI 객체 분할에서 지지대 검사까지 — 그림 확대 (새 창)"><img src="assets/images/research/support-2026.svg" alt="위: 원본 점군 · 아래: AI 객체 분할 결과" width="1600" height="900" loading="lazy"><span aria-hidden="true">↗</span></a><p class="paper-caption">위: 원본 점군 · 아래: AI 객체 분할 결과</p></div>
+ <div class="paper-copy"><h3>AI 객체 분할에서 지지대 검사까지</h3><p class="paper-summary">선박 블록 하부 점군에서 지지대와 지면을 AI로 구분한 뒤, 개별 지지대를 분리하고 중심 위치와 설치 높이를 산출하는 방법을 연구했습니다. 위치 비교 방법은 합성 기준 배치로 검증했습니다.</p><a class="paper-title" href="https://doi.org/10.3744/SNAK.2026.63.3.191" target="_blank" rel="noopener">3차원 포인트 클라우드 기반 객체 탐지와 공간 데이터 후처리 알고리즘을 활용한 선박 블록 지지대 설치 정확도 검사 <span aria-hidden="true">↗</span></a></div>
+</div><div class="paper-row" role="listitem" id="paper-tda-2025">
+ <div class="paper-meta"><time datetime="2025-12">2025.12</time><p>대한조선학회 논문집</p></div>
+ <div class="paper-visual"><a class="paper-figure-link" href="assets/images/research/tda-2025.svg" target="_blank" rel="noopener" aria-label="형상 구조를 살리는 점군 경량화 — 그림 확대 (새 창)"><img src="assets/images/research/tda-2025.svg" alt="왼쪽: 원본 점군 · 오른쪽: TDA 경량화 결과" width="1600" height="900" loading="lazy"><span aria-hidden="true">↗</span></a><p class="paper-caption">왼쪽: 원본 점군 · 오른쪽: TDA 경량화 결과</p></div>
+ <div class="paper-copy"><h3>형상 구조를 살리는 점군 경량화</h3><p class="paper-summary">위상 데이터 분석(TDA)을 활용해 선박 블록 점군을 경량화하고, 표면·기하학적 특징·공간 분포가 얼마나 유지되는지 여러 관점에서 분석했습니다.</p><a class="paper-title" href="https://doi.org/10.3744/SNAK.2025.62.6.373" target="_blank" rel="noopener">위상 데이터 분석 기반 선박 블록의 대용량 3차원 포인트 클라우드 경량화 및 품질 분석 <span aria-hidden="true">↗</span></a></div>
+</div><div class="paper-row" role="listitem" id="paper-weld-2025">
+ <div class="paper-meta"><time datetime="2025-12">2025.12</time><p>해양환경안전학회지</p></div>
+ <div class="paper-visual"><a class="paper-figure-link" href="assets/images/research/weld-2025.svg" target="_blank" rel="noopener" aria-label="점군에서 찾아낸 V-개선 용접선 — 그림 확대 (새 창)"><img src="assets/images/research/weld-2025.svg" alt="왼쪽: 평면 추출 · 오른쪽: 교차선 계산 (일부)" width="1600" height="900" loading="lazy"><span aria-hidden="true">↗</span></a><p class="paper-caption">왼쪽: 평면 추출 · 오른쪽: 교차선 계산 (일부)</p></div>
+ <div class="paper-copy"><h3>점군에서 찾아낸 V-개선 용접선</h3><p class="paper-summary">V-개선 시편의 점군에서 평면을 분리하고 교차선을 계산해 용접선을 검출하는 기법을 검토했습니다. 실내 실험에서 비전 센서별 계측 특성도 비교했습니다.</p><a class="paper-title" href="https://doi.org/10.7837/kosomes.2025.31.6.1071" target="_blank" rel="noopener">3차원 포인트 클라우드 기반 V-개선 용접선 검출 기법 및 비전 센서 성능 분석 <span aria-hidden="true">↗</span></a></div>
+</div><div class="paper-row" role="listitem" id="paper-fpfh-2025">
+ <div class="paper-meta"><time datetime="2025-10">2025.10</time><p>대한조선학회 논문집</p></div>
+ <div class="paper-visual"><a class="paper-figure-link" href="assets/images/research/fpfh-2025.svg" target="_blank" rel="noopener" aria-label="기하학적 특징을 활용한 AI 학습 데이터 경량화 — 그림 확대 (새 창)"><img src="assets/images/research/fpfh-2025.svg" alt="왼쪽: 무작위 샘플링 · 오른쪽: FPFH 특징점" width="1600" height="900" loading="lazy"><span aria-hidden="true">↗</span></a><p class="paper-caption">왼쪽: 무작위 샘플링 · 오른쪽: FPFH 특징점</p></div>
+ <div class="paper-copy"><h3>기하학적 특징을 활용한 AI 학습 데이터 경량화</h3><p class="paper-summary">점 주변의 기하학적 특징을 표현하는 FPFH를 다운샘플링 데이터에 결합하고, 조선소 객체 탐지 성능에 미치는 영향을 분석했습니다. 그림의 오른쪽은 추출된 특징점이며 최종 학습 데이터 전체가 아닙니다.</p><a class="paper-title" href="https://doi.org/10.3744/SNAK.2025.62.5.280" target="_blank" rel="noopener">FPFH 기반 기하학적 특징 증강을 이용한 조선소 3D 딥러닝 데이터셋 경량화 및 객체 탐지 성능 분석 <span aria-hidden="true">↗</span></a></div>
+</div><div class="paper-row" role="listitem" id="paper-tonnage-2025">
+ <div class="paper-meta"><time datetime="2025-08">2025.08</time><p>International Journal of Naval Architecture and Ocean Engineering</p></div>
+ <div class="paper-visual"><a class="paper-figure-link" href="assets/images/research/tonnage-2025.svg" target="_blank" rel="noopener" aria-label="선박 스캔에서 체적과 총톤수 계측으로 — 그림 확대 (새 창)"><img src="assets/images/research/tonnage-2025.svg" alt="분리된 선체 점군" width="1600" height="900" loading="lazy"><span aria-hidden="true">↗</span></a><p class="paper-caption">분리된 선체 점군</p></div>
+ <div class="paper-copy"><h3>선박 스캔에서 체적과 총톤수 계측으로</h3><p class="paper-summary">실제 선박의 스캔 점군을 정리하고 폐위 공간의 체적을 산출해, 기존 총톤수 계측 방법과 비교했습니다. 디지털 선박 검사 방법의 적용 가능성을 사례 중심으로 검토한 연구입니다.</p><a class="paper-title" href="https://doi.org/10.1016/j.ijnaoe.2025.100677" target="_blank" rel="noopener">A case study on the introduction of an advanced ship inspection method: Gross tonnage measurement 3D point clouds <span aria-hidden="true">↗</span></a></div>
+</div><div class="paper-row" role="listitem" id="paper-reverse-2025">
+ <div class="paper-meta"><time datetime="2025-08">2025.08</time><p>해양환경안전학회지</p></div>
+ <div class="paper-visual"><a class="paper-figure-link" href="assets/images/research/reverse-2025.svg" target="_blank" rel="noopener" aria-label="역설계 모델을 지속가능설계에 연결 — 그림 확대 (새 창)"><img src="assets/images/research/reverse-2025.svg" alt="왼쪽: 선체 · 오른쪽: 갑판 역설계 모델" width="1600" height="900" loading="lazy"><span aria-hidden="true">↗</span></a><p class="paper-caption">왼쪽: 선체 · 오른쪽: 갑판 역설계 모델</p></div>
+ <div class="paper-copy"><h3>역설계 모델을 지속가능설계에 연결</h3><p class="paper-summary">복합재료 소형선박을 스캔해 역설계 모델을 구축하고, 재료와 생산 방식의 대안을 전과정평가로 검토했습니다. 형상 데이터와 환경영향평가를 연결한 연구입니다.</p><a class="paper-title" href="https://doi.org/10.7837/kosomes.2025.31.4.520" target="_blank" rel="noopener">복합재료 소형선박의 3D 스캐닝 기반 역설계 모델을 활용한 환경영향평가 및 지속가능설계 적용 <span aria-hidden="true">↗</span></a></div>
+</div><div class="paper-row" role="listitem" id="paper-density-2025">
+ <div class="paper-meta"><time datetime="2025-02">2025.02</time><p>International Journal of Naval Architecture and Ocean Engineering</p></div>
+ <div class="paper-visual"><a class="paper-figure-link" href="assets/images/research/density-2025.svg" target="_blank" rel="noopener" aria-label="경량 점군으로 조선소 객체 이해하기 — 그림 확대 (새 창)"><img src="assets/images/research/density-2025.svg" alt="왼쪽: 입력 점군 · 오른쪽: AI 예측 결과" width="1600" height="900" loading="lazy"><span aria-hidden="true">↗</span></a><p class="paper-caption">왼쪽: 입력 점군 · 오른쪽: AI 예측 결과</p></div>
+ <div class="paper-copy"><h3>경량 점군으로 조선소 객체 이해하기</h3><p class="paper-summary">점군 밀도를 조절하며 딥러닝 객체 탐지 성능의 변화를 분석하고, 실제 조선소 점군에 적용했습니다. 데이터 처리 부담과 탐지 성능의 균형을 검토하며 유사 형상 객체의 오분류 한계도 확인했습니다.</p><a class="paper-title" href="https://doi.org/10.1016/j.ijnaoe.2025.100648" target="_blank" rel="noopener">Analysis of Object Detection Accuracy Based on the Density of 3D Point Clouds for Deep Learning-Based Shipyard Datasets <span aria-hidden="true">↗</span></a></div>
+</div><div class="paper-row" role="listitem" id="paper-postprocess-2025">
+ <div class="paper-meta"><time datetime="2025-02">2025.02</time><p>대한조선학회 논문집</p></div>
+ <div class="paper-visual"><a class="paper-figure-link" href="assets/images/research/postprocess-2025.svg" target="_blank" rel="noopener" aria-label="스캔 정합과 평면 인식으로 검사 준비 — 그림 확대 (새 창)"><img src="assets/images/research/postprocess-2025.svg" alt="왼쪽: 점군 정합 · 오른쪽: 평면 인식" width="1600" height="900" loading="lazy"><span aria-hidden="true">↗</span></a><p class="paper-caption">왼쪽: 점군 정합 · 오른쪽: 평면 인식</p></div>
+ <div class="paper-copy"><h3>스캔 정합과 평면 인식으로 검사 준비</h3><p class="paper-summary">오픈 소스 알고리즘으로 선박 블록 점군의 정리·정합·분할·평면 인식을 검토했습니다. 복잡한 블록에서 객체 분할의 한계와 추가 학습 기반 방법의 필요성도 분석했습니다.</p><a class="paper-title" href="https://doi.org/10.3744/SNAK.2025.62.1.57" target="_blank" rel="noopener">선박블록 3차원 스캐닝 데이터 처리를 위한 오픈 소스 알고리즘 기반 포인트 클라우드 후처리 방법 및 적용 <span aria-hidden="true">↗</span></a></div>
+</div><div class="paper-row" role="listitem" id="paper-spatial-2023"><div class="paper-meta"><time datetime="2023-12">2023.12</time><p>한국해양공학회지</p></div><div class="paper-visual"><a class="paper-figure-link" href="assets/images/research/spatial-2023.svg" target="_blank" rel="noopener"><img src="assets/images/research/spatial-2023.svg" width="1600" height="900" alt="논문에 수록된 선박 점군 기반 공간 모델" loading="lazy"><span aria-hidden="true">↗</span></a><p class="paper-caption">논문에 수록된 선박 점군 기반 공간 모델</p></div><div class="paper-copy"><h3>현장 스캔을 반영한 탑재 시뮬레이션</h3><p class="paper-summary">선박의 레이저 스캔 점군과 설계 데이터를 결합한 공간 환경을 구축하고, LNG 탱크 탑재 과정의 간섭·충돌을 시뮬레이션했습니다. 설계 데이터만으로 드러나지 않는 현장 구조물을 반영해 탑재 전 검토의 필요성을 확인했습니다.</p><a class="paper-title" href="https://doi.org/10.26748/KSOE.2023.031" target="_blank" rel="noopener">Point Cloud-Based Spatial Environment Development for Near Real-Time Erection Simulation in Shipyards <span aria-hidden="true">↗</span></a></div></div><div class="paper-row" role="listitem" id="paper-lca-2023">
+ <div class="paper-meta"><time datetime="2023-10">2023.10</time><p>대한조선학회 논문집</p></div>
+ <div class="paper-visual"><a class="paper-figure-link" href="assets/images/research/lca-2023.svg" target="_blank" rel="noopener" aria-label="연료와 배치를 함께 고려한 지속가능설계 — 그림 확대 (새 창)"><img src="assets/images/research/lca-2023.svg" alt="위: MGO 추진선 · 아래: LNG-DF 추진선 배치" width="1600" height="900" loading="lazy"><span aria-hidden="true">↗</span></a><p class="paper-caption">위: MGO 추진선 · 아래: LNG-DF 추진선 배치</p></div>
+ <div class="paper-copy"><h3>연료와 배치를 함께 고려한 지속가능설계</h3><p class="paper-summary">중형선박의 연료와 LNG 탱크 배치 대안을 전과정평가(LCA)로 비교했습니다. 기본설계 단계에서 환경영향을 함께 검토하기 위한 연구입니다.</p><a class="paper-title" href="https://doi.org/10.3744/SNAK.2023.60.5.358" target="_blank" rel="noopener">LNG-DF추진 중형선박의 지속가능한 기본설계 대안을 위한 전과정평가(LCA) 분석 <span aria-hidden="true">↗</span></a></div>
+</div><div class="paper-row" role="listitem" id="paper-quality-2023">
+ <div class="paper-meta"><time datetime="2023-06">2023.06</time><p>International Journal of Naval Architecture and Ocean Engineering</p></div>
+ <div class="paper-visual"><a class="paper-figure-link" href="assets/images/research/quality-2023.svg" target="_blank" rel="noopener" aria-label="목형부터 완성 선체까지 형상 편차 확인 — 그림 확대 (새 창)"><img src="assets/images/research/quality-2023.svg" alt="위부터: 목형 · 제조 몰드 · 성형 선체의 편차 맵 (수치 판독은 원문 참고)" width="1600" height="900" loading="lazy"><span aria-hidden="true">↗</span></a><p class="paper-caption">위부터: 목형 · 제조 몰드 · 성형 선체의 편차 맵 (수치 판독은 원문 참고)</p></div>
+ <div class="paper-copy"><h3>목형부터 완성 선체까지 형상 편차 확인</h3><p class="paper-summary">복합재료 소형선박의 목형·제조 몰드·성형 선체를 스캔해 설계 형상과 비교했습니다. 생산 단계별 형상 편차를 색상으로 확인하는 디지털 품질관리 방법을 제안했습니다.</p><a class="paper-title" href="https://doi.org/10.1016/j.ijnaoe.2023.100534" target="_blank" rel="noopener">A case study for 3D scanning-based quantitative quality control during key stages of composite small craft production <span aria-hidden="true">↗</span></a></div>
+</div><div class="paper-row" role="listitem" id="paper-pointnet-2022">
+ <div class="paper-meta"><time datetime="2022-10">2022.10</time><p>대한조선학회 논문집</p></div>
+ <div class="paper-visual"><a class="paper-figure-link" href="assets/images/research/pointnet-review-2022.jpg" target="_blank" rel="noopener" aria-label="점군을 직접 학습하는 객체 탐지의 기초 — 그림 확대 (새 창)"><img src="assets/images/research/pointnet-review-2022.jpg" width="1162" height="692" alt="리뷰 논문에 수록된 Qi 외(2017)의 실내 점군 분할 예시입니다. 위는 입력, 아래는 분할 결과입니다." loading="lazy"><span aria-hidden="true">↗</span></a><p class="paper-caption">리뷰 논문에 수록된 Qi 외(2017)의 실내 점군 분할 예시입니다. 위는 입력, 아래는 분할 결과입니다.</p></div>
+ <div class="paper-copy"><h3>점군을 직접 학습하는 객체 탐지의 기초</h3><p class="paper-summary">PointNet과 RandLA-Net의 점군 학습 원리를 정리한 리뷰 논문입니다. 순서가 없는 점군의 특징 추출과 대규모 데이터 분할을 이해하기 위한 기술적 배경을 제공합니다.</p><a class="paper-title" href="https://doi.org/10.3744/SNAK.2022.59.5.330" target="_blank" rel="noopener">3차원 포인트 클라우드 데이터를 활용한 객체 탐지 기법인 PointNet과 RandLA-Net <span aria-hidden="true">↗</span></a></div>
 </div></div><details class="publication-archive"><summary>이전 연구실적</summary><div class="publication-table" role="table" aria-label="이전 학술논문" data-publication-table data-locale="ko"></div></details>
     </section>
 
@@ -237,6 +258,9 @@
           <ul>
             <li><p class="activity-date"><time datetime="2026-12-11">2026.12.11</time><span>출원 · 10-2026-0259078</span></p><a href="https://optlab.notion.site/42cfcba8a1a18190ad38da4a2def44f5" target="_blank" rel="noopener">학습데이터 적응형 생성 시스템 및 학습데이터 적응형 생성 방법&nbsp;<span aria-hidden="true">↗</span></a><p class="activity-venue">조선소 3D 점군의 의미 분할을 위해 딥러닝 모델의 특성에 맞춰 학습 데이터를 구성하는 연구입니다.</p></li>
             <li><p class="activity-date"><time datetime="2026-12-11">2026.12.11</time><span>출원 · 10-2026-0259076</span></p><a href="https://optlab.notion.site/42cfcba8a1a181f19615c7a2e3798806" target="_blank" rel="noopener">3차원 포인트 클라우드 기반 용접선 인식 방법 및 시스템&nbsp;<span aria-hidden="true">↗</span></a><p class="activity-venue">스캔한 부재의 3차원 형상에서 용접선의 위치를 찾는 연구입니다.</p></li>
+            <li><p class="activity-date"><time datetime="2025-12">2025.12</time><span>출원</span></p><a href="https://optlab.notion.site/295fcba8a1a180c58bd0db562349581a" target="_blank" rel="noopener">선박 부재 모델링 시스템 및 방법 <span aria-hidden="true">↗</span></a></li>
+            <li><p class="activity-date"><time datetime="2025-12">2025.12</time><span>출원</span></p><a href="https://optlab.notion.site/2affcba8a1a180d0b806d4009bb97cff" target="_blank" rel="noopener">디지털 트윈 기반 운영 대상 영역 관리 방법 및 시스템 <span aria-hidden="true">↗</span></a></li>
+            <li><p class="activity-date"><time datetime="2025-11">2025.11</time><span>출원</span></p><a href="https://optlab.notion.site/295fcba8a1a18061815bfbafd28ef2c1" target="_blank" rel="noopener">컨테이너 운반선의 카고 홀드 검사 시스템 및 방법 <span aria-hidden="true">↗</span></a></li>
           </ul>
         </div>
         <div class="activity-group" id="software-copyrights">
@@ -258,8 +282,8 @@
         <div class="activity-group" id="conferences">
           <h3>학술대회</h3>
           <ul>
-            <li><p class="activity-date"><time datetime="2026-11">2026.11</time></p><a href="https://optlab.notion.site/402fcba8a1a1803097aeed13dc4802c5" target="_blank" rel="noopener">협동로봇 자동 용접을 위한 HDPE 판재 용접선 검출에서 단안 깊이 추정(Depth Anything V2)과 LiDAR의 촬영 거리·시편 색상별 성능 비교&nbsp;<span aria-hidden="true">↗</span></a><p class="activity-venue">해양환경안전학회</p></li>
-            <li><p class="activity-date"><time datetime="2026-11">2026.11</time></p><a href="https://optlab.notion.site/402fcba8a1a1809fb73ecfcc4b12e6f9" target="_blank" rel="noopener">자율 접안 지원을 위한 SLAM 3차원 포인트 클라우드 기반 소형선박 계류장 접안 시설의 의미론적 분할&nbsp;<span aria-hidden="true">↗</span></a><p class="activity-venue">해양환경안전학회</p></li>
+            <li><p class="activity-date"><time datetime="2026-11">2026.11</time><span>2026 해양환경안전학회 추계 · 포스터 프로그램</span></p><a href="https://optlab.notion.site/402fcba8a1a1803097aeed13dc4802c5" target="_blank" rel="noopener">협동로봇 자동 용접을 위한 HDPE 판재 용접선 검출에서 단안 깊이 추정(Depth Anything V2)과 LiDAR의 촬영 거리·시편 색상별 성능 비교&nbsp;<span aria-hidden="true">↗</span></a><p class="activity-venue">해양환경안전학회</p></li>
+            <li><p class="activity-date"><time datetime="2026-11">2026.11</time><span>2026 해양환경안전학회 추계 · 포스터 프로그램</span></p><a href="https://optlab.notion.site/402fcba8a1a1809fb73ecfcc4b12e6f9" target="_blank" rel="noopener">자율 접안 지원을 위한 SLAM 3차원 포인트 클라우드 기반 소형선박 계류장 접안 시설의 의미론적 분할&nbsp;<span aria-hidden="true">↗</span></a><p class="activity-venue">해양환경안전학회</p></li>
             <li><p class="activity-date"><time datetime="2026-06">2026.06</time><span>발표</span></p><a href="https://optlab.notion.site/33afcba8a1a180298b1fde8f0ecdd65d" target="_blank" rel="noopener">파라메트릭 설계와 GPR을 활용한 HDPE 쌍동선의 복원성 예측 모델 개발&nbsp;<span aria-hidden="true">↗</span></a><p class="activity-venue">해양환경안전학회</p></li>
             <li><p class="activity-date"><time datetime="2026-05">2026.05</time><span>발표</span></p><a href="https://optlab.notion.site/325fcba8a1a180d4b657c6153b9530d3" target="_blank" rel="noopener">조선소 외업 블록 조립 환경을 고려한 조명 및 표면 색상별 3차원 스캔 데이터의 신뢰성 지표 분석&nbsp;<span aria-hidden="true">↗</span></a><p class="activity-venue">한국정밀공학회</p></li>
             <li><p class="activity-date"><time datetime="2026-05">2026.05</time><span>발표</span></p><a href="https://optlab.notion.site/32afcba8a1a180f2aec0ec90f8f296de" target="_blank" rel="noopener">협동로봇 기반 용접 자동화를 위한 3차원 포인트 클라우드 표면 추출 및 경로 생성 기술 적용&nbsp;<span aria-hidden="true">↗</span></a><p class="activity-venue">대한조선학회</p></li>
@@ -267,15 +291,20 @@
         </div>
       </div>
     </section>
+    <div class="wrap research-sources">
+      <p>2026년 12월 연구실적 목록 대조</p>
+      <a href="https://optlab.notion.site/5f4ca05b02104017a64d67aecae89e0b?v=336f24433c6d460980af598023769f16" target="_blank" rel="noopener">OPTLab 공개 연구실적 목록 ↗</a>
+      <a href="https://kosomes.jams.or.kr/co/com/EgovMenu.kci?accnId=AC0000000025&amp;s_MenuId=MENU-000000000030000&amp;s_url=%2Facm%2Fconfig%2FaccnConf%2FacAccnInfoCreateList.kci" target="_blank" rel="noopener">해양환경안전학회 학술대회 일정 ↗</a>
+    </div>
 </main>
 
   <footer class="wrap">
     <a class="logo" href="./">Optimize<span>3D</span></a>
     <a href="./#applications">산업 적용 ↗</a>
-    <a href="./#contact">기술 협력 문의 ↗</a>
+    <a href="./#contact">문의하기</a>
     <a href="#top">맨 위로 ↑</a>
   </footer>
 
-  <script src="assets/js/research-publications.js?v=20261214a"></script>
+  <script src="assets/js/research-publications.js?v=20261220e"></script>
 </body>
 </html>

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Optimize3D | 산업용 포인트클라우드 소프트웨어·3D 스캐닝</title>
-  <meta name="description" content="조선소·건설·플랜트의 3D 스캐닝, 포인트클라우드 처리와 Optree LOD 스트리밍, AI 객체 탐지, 형상 검사·역설계를 지원합니다.">
+  <meta name="description" content="조선소·건설·플랜트의 고밀도 3D 스캔을 위한 Optree 포인트클라우드 스트리밍과 Suite의 150억 점 로컬 LOD 검증 사례.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://optimize3d.github.io/">
   <link rel="alternate" hreflang="ko" href="https://optimize3d.github.io/">
@@ -13,13 +13,15 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
   <meta property="og:title" content="Optimize3D | 산업용 포인트클라우드 소프트웨어·3D 스캐닝">
-  <meta property="og:description" content="조선소·건설·플랜트의 3D 스캐닝, 포인트클라우드 처리와 Optree LOD 스트리밍, AI 객체 탐지, 형상 검사·역설계를 지원합니다.">
+  <meta property="og:description" content="조선소·건설·플랜트의 고밀도 3D 스캔을 위한 Optree 포인트클라우드 스트리밍과 Suite의 150억 점 로컬 LOD 검증 사례.">
   <meta property="og:url" content="https://optimize3d.github.io/">
   <meta property="og:image" content="https://optimize3d.github.io/assets/images/research/support-2026-segmentation.png">
   <meta property="og:image:alt" content="선박 블록과 지지대의 AI 분할 결과">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/home.css?v=20261220a">
+  <link rel="stylesheet" href="assets/css/home.css?v=20261220d">
+  <link rel="stylesheet" href="assets/css/showcase.css?v=2">
+  <link rel="stylesheet" href="assets/css/theme.css?v=20261220f">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -47,80 +49,90 @@
 }
   </script>
 </head>
-<body>
+<body class="showcase">
 <a class="skip" href="#main">본문으로 이동</a>
-<header class="wrap" id="top">
+<div id="top"></div><div class="mast"><header class="wrap">
   <a class="logo" href="./">Optimize<span>3D</span></a>
   <nav aria-label="주요 메뉴">
     <a href="#software">소프트웨어</a>
+    <a href="#core-technology">핵심 기술</a>
     <a href="#applications">산업 적용</a>
   </nav>
   <div class="right">
     <a id="lang" lang="en" hreflang="en" aria-label="English" href="en/">EN</a>
-    <a class="action" href="#contact">기술 협력 문의 ↗</a>
-    <a href="research.html">연구실적 ↗</a>
+    <a class="action" href="#contact">문의하기</a>
+    <a href="research.html">연구실적</a>
   </div>
-</header>
+</header></div>
 <main id="main">
-<section class="wrap intro" aria-labelledby="hero-title">
-<div>
-<p class="label">Industrial point cloud software</p>
-<h1 id="hero-title">현장 전체에서<br>하나의 부재까지.</h1>
-<p class="lead">조선소를 비롯한 산업 현장에서 수십억~수백억 개의 점으로 이루어진 스캔 데이터를 다뤄 왔습니다. 이 경험을 바탕으로 고밀도 포인트클라우드 전용 엔진 Optree를 직접 개발했습니다.</p>
-<div class="links"><a class="action" href="#software">기술 살펴보기 ↓</a><a href="#contact">적용 검토 문의 ↗</a></div>
-</div>
-<figure>
-  <div class="figurehead"><span>원본 점군</span><span>AI 분할 결과</span></div>
-  <div class="compare">
-    <img width="945" height="375" fetchpriority="high" alt="선박 블록 하부 원본 점군" src="assets/images/research/support-2026-scan.png">
-    <img width="945" height="375" fetchpriority="high" class="pred" alt="선박 블록과 지지대의 AI 분할 결과" src="assets/images/research/support-2026-segmentation.png">
-    <i class="track" aria-hidden="true"></i><input type="range" aria-label="원본 점군과 AI 분할 결과 비교" min="0" max="100" value="49">
+<section class="journey" id="explore" aria-labelledby="hero-title">
+ <div class="viewport">
+  <div class="story-top wrap">
+   <p class="kicker">OPTREE <b>·</b> 고밀도 포인트클라우드</p>
+   <h1 id="hero-title">수십억~수백억 점.<br><em>첫 화면은 수초 만에.</em></h1>
+   <p class="subline">자체 엔진 Optree가 조선소와 교량의 3D 스캔에서 필요한 영역부터 웹으로 전송합니다.</p>
+   <div class="jump"><a href="#software">기술 살펴보기 <span>↓</span></a><small>서버에서 미리 준비한 데이터 기준</small></div>
   </div>
-  <figcaption><span>선박 블록 지지대 연구 · 좌우로 움직여 비교하세요.</span><a class="paper" href="research.html#paper-support-2026">논문 보기 ↗</a></figcaption>
-</figure>
+  <div class="scene" data-source="assets/data/golden-gate/">
+   <img class="backup" src="assets/images/software/golden-view.webp" alt="금문교 공개 라이다 점군">
+   <canvas hidden tabindex="0" aria-label="금문교 3D 점군. 좌우 방향키로 회전하고 Enter로 중심 부근의 점을 선택합니다."></canvas>
+   <button class="marker" hidden aria-label="북쪽 주탑 확대"><i></i><span>주탑 확대 ↗</span></button>
+   <div class="pin" hidden></div>
+  </div>
+  <div class="wrap alternate" hidden>
+   <div data-stage="1"><p class="kicker">02 <b>/</b> 상세도 제어</p><h2>가까워질수록 <br>더 선명하게.</h2><p>주탑 주변의 점을 추가로 불러와 케이블과 기둥의 윤곽을 드러냅니다.</p></div>
+   <div data-stage="2"><p class="kicker">03 <b>/</b> 원본 추적</p><h2>한 점의 출처까지.</h2><p>점을 눌러 로컬 좌표와 출처를 확인하세요.</p></div>
+  </div>
+  <div class="point-report" hidden>
+   <button class="dismiss" aria-label="선택 닫기">×</button>
+   <div class="pt-origin"></div><output aria-live="polite"></output>
+   <a href="#local-search">Local Search에서 보기 ↗</a>
+  </div>
+  <div class="wrap controls">
+   <div class="credit"><strong>공개 라이다 점군</strong><span>금문교 · <a href="https://registry.opendata.aws/usgs-lidar/" target="_blank" rel="noopener">USGS 3DEP ↗</a></span></div>
+   <div class="waypoints" hidden aria-label="금문교 3D 시점" role="group">
+    <button aria-pressed="true">전경</button><button aria-pressed="false">주탑</button><button aria-pressed="false">한 점</button>
+   </div>
+   <div class="gesture" hidden><button class="reset" aria-label="시점 초기화">↺</button><span>스크롤로 확대 · 드래그로 회전</span></div>
+  </div>
+  <div class="progress"></div>
+ </div>
 </section>
-<section id="software" class="dark" aria-labelledby="suite-title">
- <div class="wrap block software">
- <div><p class="label">Software</p><h2 id="suite-title">분석 결과에서<br>원본의 한 점까지.</h2><p class="description">Optree는 스캔 데이터를 위치와 상세도에 따라 나눕니다. 현장 전체를 살펴보다가 관심 있는 부재를 확대해 분석 결과를 원본 점군과 대조할 수 있습니다.</p></div>
- <div>
- <details open name="sw" id="optree"><summary id="optree-title"><span><small class="product">Optree · LOD Platform</small><span>대용량 스캔을 웹에서 검토합니다</span></span></summary>
- <p>Optree 스트리밍 서버는 E57·PLY 점군을 상세도(LOD)별로 준비해 현재 시야에 필요한 데이터부터 전송합니다. PC와 태블릿, 스마트폰에서 전체 파일을 먼저 내려받지 않고 관심 구역을 확대해 볼 수 있습니다.</p>
-   <figure class="software-demo">
-     <video controls playsinline preload="none" poster="assets/images/software/optree-streaming.jpg" width="1440" height="888" aria-label="Optree 웹 뷰어에서 합성 작업장 전체를 본 뒤 배관 접합부로 확대하는 실제 영상">
-       <source src="assets/videos/software/optree-streaming.mp4" type="video/mp4">
-       <a href="assets/videos/software/optree-streaming.mp4">Optree 스트리밍 영상 열기</a>
+<section id="software" class="wrap block tech" aria-labelledby="suite-title">
+ <p class="label">Software</p>
+ <h2 id="suite-title">초대용량 점군을 다루는 기술.</h2>
+ <div class="product-switch" role="group" aria-label="제품 선택" hidden>
+  <button aria-controls="optree" aria-pressed="true">Optree<small>웹 스트리밍</small></button>
+  <button aria-controls="suite" aria-pressed="false">Suite<small>150억 점 LOD</small></button>
+  <button aria-controls="local-search" aria-pressed="false">Local Search<small>원본 추적</small></button>
+ </div>
+<details open class="sw" id="optree"><summary id="optree-title"><span><small class="product">Optree · LOD Platform</small><span>대용량 스캔을 웹에서 검토합니다</span></span></summary>
+   <div class="product-view">
+    <div class="copy">
+     <h3>필요한 영역부터 <br>웹으로.</h3>
+     <p>수십억~수백억 점의 스캔도 파일 전체를 받을 필요 없이 PC·태블릿·스마트폰에서 수초 안에 전경을 확인합니다. 확대하면 Optree 서버가 그 구역의 세부 데이터를 전송합니다.</p>
+     <details class="condition"><summary>스트리밍 조건</summary><p>E57·PLY 원본의 사전 처리 시간은 제외합니다. 첫 화면이 뜨는 시간은 네트워크와 기기에 따라 달라집니다. 3D 체험은 공개 라이다 데이터 일부를 단계별로 불러오는 예시입니다. 제품 녹화는 같은 교량의 127만 점을 실제 Optree 서버에서 연 장면입니다.</p></details>
+     <a class="more" hidden href="#explore">점군을 3D로 탐색하기 ↗</a>
+    </div><figure class="software-demo">
+     <video controls playsinline preload="none" poster="assets/images/software/golden-optree.jpg" width="1440" height="888" aria-label="Optree로 금문교 전체에서 북쪽 주탑으로 확대하는 화면 녹화">
+       <source src="assets/videos/software/golden-optree.mp4" type="video/mp4">
+       <a href="assets/videos/software/golden-optree.mp4">Optree 스트리밍 영상 열기</a>
      </video>
-     <figcaption>작업장 전체에서 배관 접합부까지 · 합성 예제</figcaption>
-   </figure>
- </details>
- <details name="sw" id="suite">
-   <summary><span><small class="product">Point Cloud Suite</small><span>AI 점군 편집과 현장 시뮬레이션</span></span></summary>
-   <p>데스크톱에서 현장 스캔의 부재를 선택하고 원본 색상과 라벨을 대조합니다. 기준 라벨이 있으면 AI 분류 결과와 비교할 수 있습니다.</p>
-   <div class="suite-ingest">
-     <h3>스캐너에서 받은 데이터를 바로 확인</h3>
-     <p>스캐너 소프트웨어에서 내보낸 E57 파일을 Suite에서 바로 열어 3D로 확인합니다. PLY와 PCD 점군 파일도 열 수 있습니다.</p>
-     <p><strong>Leica RTC360 USB 원본 미리보기 <small>개발 중</small></strong> 스캐너 USB에서 복사한 폴더를 선택하면, E57로 내보내기 전에 한 위치에서 촬영한 점군을 3D로 미리 볼 수 있습니다.</p>
-   </div>
-   <div class="suite-opt">
-     <h3>OPT (.opt) 무손실 점군 포맷</h3>
-     <p>약 3억 6,500만 점의 작업용 PLY를 <strong>43.8 GB에서 4.1 GB로, 약 91% 줄였습니다.</strong> 좌표·속성·라벨·원본 ID를 보존하고, 내장 공간 인덱스로 필요한 영역을 빠르게 읽습니다.</p>
-     <small>Suite의 Mac 검증 사례에서 작업용 PLY 전체를 바이트 단위로 동일하게 복원했습니다.</small>
-   </div>
-   <div class="suite-demo">
-     <h3>합성 예제로 실행한 Suite 화면과 영상</h3>
-     <div class="suite-demo-grid">
-       <figure>
-         <a href="assets/images/suite/interactive-segmentation.jpg" aria-label="반응형 3D 분할 화면 확대">
-           <img src="assets/images/suite/interactive-segmentation.jpg" loading="lazy" decoding="async" width="1600" height="986" alt="지정한 원통형 부재의 분할 후보가 녹색으로 표시된 Suite 화면">
-         </a>
-         <figcaption>반응형 3D 분할</figcaption>
-       </figure>
-       <figure>
-         <a href="assets/images/suite/ur5e-welding.jpg" aria-label="UR5e 용접 시뮬레이션 화면 확대">
-           <img src="assets/images/suite/ur5e-welding.jpg" loading="lazy" decoding="async" width="1600" height="986" alt="합성 블록 접합부를 따라 움직이는 UR5e와 용접선 시작점·끝점이 표시된 Suite 화면">
-         </a>
-         <figcaption>UR5e 용접 시뮬레이션</figcaption>
-       </figure>
+     <figcaption>전경에서 주탑까지 단계별 확대 · 127만 점 · Optree 녹화</figcaption>
+   </figure></div></details>
+<details class="sw" id="suite">
+   <summary><span><small class="product">Point Cloud Suite</small><span>150억 점 규모의 로컬 실시간 LOD</span></span></summary>
+   <div class="product-view">
+    <div class="copy">
+     <h3>150억 점, <br>로컬 실시간 LOD.</h3>
+     <p>도시 전체를 한눈에 보고 도로와 건물까지 확대합니다. Suite는 시야에 맞춰 표시할 점의 밀도를 실시간으로 조절합니다.</p>
+     <details class="condition"><summary>검증 범위</summary><p>Mac용 Suite에서 토론토 광역권의 COPC 타일 543개를 읽기 전용으로 열어 전체 보기와 두 구역의 상세 보기 전환을 확인했습니다. 원본은 총 150억 2천만 점이며, 전체 보기에는 약 2,480만 점을 표시했습니다.</p></details>
+     <a class="more" href="#suite-more">Suite 기능 보기 ↗</a>
+     <a class="more world-link" href="#world-model">로봇 시뮬레이션 보기 ↗</a>
+    </div><div class="showreel">
+      <div class="shots">
+       <figure><a href="assets/images/suite/city-atlas.png" target="_blank" rel="noopener"><img src="assets/images/suite/city-atlas.png" loading="lazy" width="2360" height="1184" alt="토론토 광역권 · 전체 보기"></a><figcaption>도시 전체 보기 · 실시간 LOD</figcaption></figure>
+       <figure><a href="assets/images/suite/city-detail.png" target="_blank" rel="noopener"><img src="assets/images/suite/city-detail.png" loading="lazy" width="1760" height="1266" alt="토론토 광역권 · 관심 구역 상세"></a><figcaption>관심 구역 확대 · 도로와 건물 상세 보기</figcaption></figure>
        <figure>
          <a href="assets/images/suite/scanner-placement.jpg" aria-label="레이저 스캐너 배치 화면 확대">
            <img src="assets/images/suite/scanner-placement.jpg" loading="lazy" decoding="async" width="1600" height="986" alt="합성 작업장에서 두 가상 측점의 예상 관측 범위와 중복 영역을 색으로 표시한 Suite 화면">
@@ -128,57 +140,149 @@
          <figcaption>레이저 스캐너 배치</figcaption>
        </figure>
        <figure class="suite-demo-wide">
-         <video controls playsinline preload="none" poster="assets/images/suite/go2-mobile-scanning.jpg" width="1440" height="888" aria-label="Go2 사족로봇이 합성 작업장을 이동하며 LiDAR와 카메라의 예상 관측점을 표시하는 Suite 실제 화면">
-           <source src="assets/videos/suite/go2-mobile-scanning.mp4" type="video/mp4">
-           <a href="assets/videos/suite/go2-mobile-scanning.mp4">사족로봇 이동 스캔 영상 열기</a>
-         </video>
-         <figcaption>사족로봇 이동 스캔 <a class="suite-still" href="assets/images/suite/go2-mobile-scanning.jpg" aria-label="사족로봇 이동 스캔 화면 확대">사진 확대 ↗</a></figcaption>
-       </figure>
-       <figure class="suite-demo-wide">
          <video controls playsinline preload="none" poster="assets/images/suite/crane-airflow.jpg" width="1440" height="888" aria-label="지브 크레인이 합성 작업장에서 화물을 옮길 때 바람 화살표와 풍속 단면이 바뀌는 Suite 실제 화면">
            <source src="assets/videos/suite/crane-airflow.mp4" type="video/mp4">
            <a href="assets/videos/suite/crane-airflow.mp4">크레인 인양과 바람 유동 해석 영상 열기</a>
          </video>
          <figcaption>크레인 인양과 바람 유동 해석 <a class="suite-still" href="assets/images/suite/crane-airflow.jpg" aria-label="크레인 인양과 바람 유동 해석 화면 확대">사진 확대 ↗</a></figcaption>
-       </figure>
-     </div>
+       </figure></div>
+    <div class="gallery-nav" hidden><button aria-label="이전 화면">←</button><output>1 / 4</output><button aria-label="다음 화면">→</button></div>
+    <small class="gta"><a href="https://open.canada.ca/data/en/dataset/7069387e-9986-4297-9f55-0288e9676947" target="_blank" rel="noopener">토론토 광역권 · CanElevation · GTA 2023 ↗</a><br>Contains information licensed under the <a href="https://open.canada.ca/en/open-government-licence-canada/" target="_blank" rel="noopener">Open Government Licence – Canada.</a></small>
+    <small class="simulation">Suite 실제 화면 · 시뮬레이션용 합성 예제</small></div></div>
+    <div class="suite-focus">
+     <div><b>OPT</b><p>자체 무손실 포맷으로 점의 좌표와 속성, 원본 ID를 보존하면서 저장 용량을 줄입니다.</p></div>
+     <div><b>3D Gaussian Splatting</b><p>여러 각도에서 촬영한 사진으로 3D 가우시안 장면을 생성하고, 시점을 옮겨 공간을 둘러봅니다.</p></div>
+    </div>
+    <details class="suite-more" id="suite-more"><summary>스캐너 입력 · OPT 검증 · AI 편집 · 시뮬레이션</summary>
+    <div><div class="suite-ingest">
+     <h3>스캐너에서 받은 데이터를 바로 확인</h3>
+     <p>스캐너 소프트웨어에서 내보낸 E57 파일을 Suite에서 바로 열어 3D로 확인합니다. PLY와 PCD 점군 파일도 열 수 있습니다.</p>
+     <p><strong>스캐너 USB 원본 미리보기 <small>개발 중</small></strong> 스캐너 USB에서 복사한 폴더를 선택하면, E57로 내보내기 전에 한 위치에서 촬영한 점군을 3D로 미리 볼 수 있습니다.</p>
+     <small class="example-note">원본 미리보기 개발 대상 · Leica RTC360</small>
+   </div>
+   <div class="suite-opt">
+     <h3>OPT (.opt) 무손실 점군 포맷</h3>
+     <p>약 3억 6,500만 점의 작업용 PLY를 <strong>43.8 GB에서 4.1 GB로, 약 91% 줄였습니다.</strong> 좌표·속성·라벨·원본 ID를 보존하고, 내장 공간 인덱스로 필요한 영역을 빠르게 읽습니다.</p>
+     <small>Suite의 Mac 검증 사례에서 작업용 PLY 전체를 바이트 단위로 동일하게 복원했습니다.</small>
    </div>
    <div class="suite-features">
      <h3>AI 기반 점군 편집</h3>
      <dl>
        <dt>반응형 3D 분할</dt>
-       <dd>RGB가 있는 PLY·E57에서 포함하거나 제외할 위치를 찍어 부재의 선택 후보를 만듭니다. 필요한 경우 SAM 3 후보와 비교한 뒤 확인한 점을 편집에 사용합니다.</dd>
+       <dd>RGB가 있는 PLY·E57에서 포함하거나 제외할 위치를 찍어 부재의 선택 후보를 만듭니다. 필요하면 다른 분할 결과와 비교한 뒤 확인한 점만 편집합니다.<small class="example-note">비교 모델 · SAM 3</small></dd>
        <dt>AI 라벨 제안 <small>실험실</small></dt>
        <dd>라벨이 지정되지 않은 PLY 점에 AI가 라벨을 제안합니다. 여러 시점에서 부재의 경계와 원본 점을 대조한 뒤 검토자가 선택한 제안을 적용합니다.</dd>
      </dl>
      <h3>3D 시뮬레이션과 가상 조립</h3>
+     <p><a href="#world-model">물리 엔진 기반 로봇 시뮬레이션 ↗</a></p>
      <dl>
        <dt>레이저 스캐너 배치</dt>
-       <dd>Leica RTC360·BLK360, FARO Focus, Trimble X9 등의 장비 설정을 적용해 스캐너 위치별 예상 관측 범위와 중복 구역, 사각지대를 비교합니다.</dd>
+       <dd>스캐너 위치와 장비 설정을 바꿔 가며 예상 관측 범위와 중복 구역, 사각지대를 비교합니다.<small class="example-note">장비 설정 예시 · Leica RTC360·BLK360, FARO Focus, Trimble X9</small></dd>
        <dt>크레인 인양 및 장비 반입</dt>
        <dd>장비와 화물의 이동 경로를 주변 구조물의 점군과 대조해 간격과 간섭 후보를 찾습니다. 바람 유동 해석으로 구조물에 가려진 곳의 예상 풍속을 살피고, 화물의 흔들림과 슬링 장력 추정값을 비교합니다.</dd>
-       <dt>UR5e 로봇 용접</dt>
+       <dt>협동로봇 용접 경로 검토</dt>
        <dd>스캔한 접합부에서 용접선 후보를 찾고, 로봇 동작과 토치 궤적을 재생합니다. 토치 자세에 따른 관절 하중과 케이블 움직임을 검토합니다.</dd>
-       <dt>사족로봇 이동 스캔</dt>
-       <dd>스캔 장비를 탑재한 Go2의 이동 경로를 계산하고, 경로를 따라 예상 관측 범위와 구조물에 가리는 영역을 비교합니다.</dd>
+       <dt>사족보행 로봇 이동 스캔</dt>
+       <dd>스캐너를 탑재한 로봇의 이동 경로를 계산하고, 경로를 따라 예상 관측 범위와 구조물에 가리는 영역을 비교합니다.</dd>
        <dt>선박 블록 가상 조립</dt>
        <dd>두 블록의 접합부를 투영 도면과 원본 3D 점군에서 비교해 판재 단차, 접합 간격, 배관 위치 차이를 확인합니다.</dd>
      </dl>
      <a href="#contact">Suite 적용 문의 <span aria-hidden="true">↗</span></a>
-   </div>
- </details>
- <details name="sw" id="local-search"><summary><span><small class="product">Local Search</small><span>단어나 이미지로 부재 후보를 찾습니다</span></span></summary>
- <p>점군에서 “바닥 위 기둥”처럼 형상과 위치 관계로 검색하고, 후보가 원본 점군의 어디에 있는지 3D로 확인합니다. 라벨이 있는 PLY를 색인하면 부재명이나 설계 이미지로도 검색할 수 있습니다.</p>
-   <figure class="software-demo">
-     <video controls playsinline preload="none" poster="assets/images/software/local-search.jpg" width="1440" height="888" aria-label="Local Search에서 기둥을 검색한 뒤 원본 합성 점군에서 링으로 표시된 후보 위치를 확인하는 실제 영상">
-       <source src="assets/videos/software/local-search.mp4" type="video/mp4">
-       <a href="assets/videos/software/local-search.mp4">Local Search 영상 열기</a>
+   </div></div></details></details>
+<details class="sw" id="local-search"><summary><span><small class="product">Local Search</small><span>단어나 이미지로 부재 후보를 찾습니다</span></span></summary>
+   <div class="product-view">
+    <div class="copy">
+     <h3>찾은 부재를 <br>원본에서 확인.</h3>
+     <p>단어나 이미지로 부재를 검색하고, 후보 위치를 원본 점군에서 확인합니다. 영상에서는 ‘기둥’을 검색해 찾은 위치를 링으로 표시합니다.</p>
+     <details class="condition"><summary>검색 근거</summary><p>주탑 구역을 추출한 North-Tower.ply의 167993번 행입니다. 링은 후보의 기준점을 표시하며, 부재 전체를 자동 판정한 결과와 구분합니다. 라벨이 있는 PLY는 부재명이나 설계 이미지로도 검색할 수 있습니다.</p></details>
+     <a class="more" hidden href="#point">같은 점을 3D로 보기 ↗</a>
+    </div><figure class="software-demo">
+     <video controls playsinline preload="none" poster="assets/images/software/golden-search.jpg" width="1440" height="888" aria-label="Local Search에서 기둥을 검색한 뒤 금문교 주탑 점군에서 링으로 표시된 후보 위치를 확인하는 실제 영상">
+       <source src="assets/videos/software/golden-search.mp4" type="video/mp4">
+       <a href="assets/videos/software/golden-search.mp4">Local Search 영상 열기</a>
      </video>
-     <figcaption>“바닥 위 기둥” 검색과 3D 위치 확인 · 합성 예제</figcaption>
-   </figure>
- </details>
- </div></div>
+     <figcaption>부재 검색과 원본 좌표 확인 · 금문교 주탑 점군</figcaption>
+   </figure></div></details>
 </section>
+<section class="intelligence wrap block" id="core-technology" aria-labelledby="intelligence-title">
+  <p class="label">핵심 기술</p>
+  <h2 id="intelligence-title">점군에서 부재를 구분하고<br>공간 관계를 파악합니다.</h2>
+  <div class="world-demos">
+    <article>
+      <figure>
+        <a class="world-image" href="assets/images/suite/interactive-segmentation.jpg" aria-label="Suite 3D 세그멘테이션 화면 확대">
+          <img src="assets/images/suite/interactive-segmentation.jpg" loading="lazy" decoding="async" width="1600" height="986" alt="Suite가 합성 예제에서 선택한 원통형 부재의 3D 분할 후보를 녹색으로 표시한 화면">
+        </a>
+      </figure>
+      <div class="world-copy">
+        <span class="world-model-code">Point Cloud Suite</span>
+        <h3>3D 세그멘테이션</h3>
+        <p>지정한 위치와 형상 정보를 바탕으로 점군에서 부재를 분리합니다. 분할 결과를 원본 점군 위에서 확인한 뒤 편집과 계측에 사용합니다.</p>
+        <a class="more" href="#evidence">선박 블록 분할 결과 비교 ↗</a>
+      </div>
+    </article>
+    <article>
+      <figure>
+        <a class="world-image" href="#local-search" aria-label="Local Search 부재 검색 영상 보기">
+          <img src="assets/images/software/golden-search.jpg" loading="lazy" decoding="async" width="1440" height="888" alt="Local Search에서 금문교 점군의 기둥 후보를 찾고 원본 좌표를 표시한 화면">
+        </a>
+      </figure>
+      <div class="world-copy">
+        <span class="world-model-code">Local Search</span>
+        <h3>공간 추론</h3>
+        <p>점군의 좌표와 형상을 바탕으로 부재 후보와 주변 구조물의 위치 관계를 추정합니다. 형상·주변 조건으로 검색하고, 일치 여부를 원본 좌표와 관측 근거에서 확인합니다.</p>
+        <a class="more" href="#local-search">원본 위치를 찾는 영상 보기 ↗</a>
+      </div>
+    </article>
+  </div>
+</section>
+<section class="world wrap block" id="world-model" aria-labelledby="world-title">
+  <div class="world-intro">
+    <p class="label">Suite · 월드 모델 시뮬레이션</p>
+    <h2 id="world-title">스캔한 현장에서<br>로봇의 움직임을 검토합니다.</h2>
+    <p class="world-lead">대용량 포인트클라우드에서 바닥과 구조물의 형상을 추출해 월드 모델을 만듭니다. 물리 엔진으로 로봇의 움직임을 시뮬레이션해 이동 중 주변 구조물과 충돌할 가능성을 미리 검토합니다.</p>
+  </div>
+  <div class="world-demos">
+    <article>
+      <figure>
+        <a class="world-image" href="assets/images/suite/ur5e-welding.jpg" aria-label="협동로봇 용접 시뮬레이션 화면 확대">
+          <img src="assets/images/suite/ur5e-welding.jpg" loading="lazy" decoding="async" width="1600" height="986" alt="합성 선박 블록 접합부와 용접선, UR5e 협동로봇이 표시된 Suite 시뮬레이션 화면">
+        </a>
+      </figure>
+      <div class="world-copy">
+        <h3>협동로봇 용접 경로 검토</h3>
+        <p>스캔한 접합부에서 용접선 후보를 찾고 토치가 이동하는 경로를 재생합니다. 로봇 자세에 따라 관절 하중과 케이블 움직임이 어떻게 달라지는지 확인합니다.</p>
+      </div>
+    </article>
+    <article>
+      <figure>
+        <video controls playsinline preload="none" poster="assets/images/suite/go2-mobile-scanning.jpg" width="1440" height="888" aria-label="Go2 사족보행 로봇의 이동과 예상 센서 관측을 보여주는 Suite 녹화">
+          <source src="assets/videos/suite/go2-mobile-scanning.mp4" type="video/mp4">
+          <a href="assets/videos/suite/go2-mobile-scanning.mp4">사족보행 로봇 이동 스캔 영상 열기</a>
+        </video>
+      </figure>
+      <div class="world-copy">
+        <h3>사족보행 로봇의 이동 스캔</h3>
+        <p>스캐너를 탑재한 로봇의 이동 경로와 보행 자세를 확인합니다. 경로별로 스캔이 가능한 범위와 구조물에 가려지는 사각지대를 예측합니다.</p>
+      </div>
+    </article>
+  </div>
+  <p class="world-note">Suite 합성 예제이며 보행과 하중은 시뮬레이션 결과입니다.<small class="example-note"><span>예시 모델 · 협동로봇 UR5e / 사족보행 로봇 Unitree Go2</span><span>물리 엔진 · MuJoCo</span></small></p>
+</section>
+<section class="proof" id="evidence"><div class="wrap block">
+  <div><p class="label">OPTLab Research</p><h2>블록 아래, <br>지지대는 어디에?</h2>
+  <p>선박 블록 하부의 스캔에서 지면과 지지대를 분리하고, 각 지지대의 중심과 설치 높이를 구하는 방법을 연구했습니다.</p>
+  <a class="more" href="research.html#publications">연구실적 보기 ↗</a></div>
+  <figure>
+  <div class="figurehead"><span>원본 점군</span><span>AI 분할 결과</span></div>
+  <div class="compare">
+    <img width="945" height="375" loading="lazy" alt="선박 블록 하부 원본 점군" src="assets/images/research/support-2026-scan.png">
+    <img width="945" height="375" loading="lazy" class="pred" alt="선박 블록과 지지대의 AI 분할 결과" src="assets/images/research/support-2026-segmentation.png">
+    <i class="track" aria-hidden="true"></i><input type="range" aria-label="원본 점군과 AI 분할 결과 비교" min="0" max="100" value="49">
+  </div>
+  <figcaption><span>선박 블록 지지대 연구 · 좌우로 움직여 비교하세요.</span><a class="paper" href="research.html#paper-support-2026">논문 보기 ↗</a></figcaption>
+</figure>
+ </div></section>
 <section class="wrap block" id="applications" aria-labelledby="cases-title">
   <div id="cases">
     <p class="label">Applications</p>
@@ -192,7 +296,7 @@
     <div class="ship-cases" id="shipbuilding" role="region" aria-label="조선 적용 사례">
       <details name="ship-case" id="case-streaming" open>
         <summary><span>대용량 포인트클라우드 경량 스트리밍 <small>Optree LOD 엔진</small></span></summary>
-        <p>Optree LOD 엔진은 수억 개 이상의 점으로 이루어진 선박·조선소 스캔 데이터를 공간과 상세도에 따라 나눕니다. 전체 형상을 먼저 보여주고, 확대하면 현재 시야에 필요한 부분부터 더 촘촘하게 표시합니다.</p>
+        <p>Optree는 선박과 조선소의 고밀도 스캔을 구역과 상세도(LOD)에 따라 나눕니다. 전체 형상을 먼저 보여주고, 확대하면 현재 시야에 필요한 부분부터 더 촘촘하게 표시합니다.</p>
         <div class="study-links"><a href="#optree">Optree LOD 엔진 살펴보기 <span aria-hidden="true">↗</span></a></div>
       </details>
       <details name="ship-case" id="case-cargo">
@@ -231,8 +335,8 @@
   </div>
 </section>
 <section class="wrap" id="contact" aria-labelledby="contact-title">
- <div><h2 id="contact-title">스캔 데이터로 풀고 싶은 일이 있으신가요?</h2>
- <p>스캔 형식과 확인하고 싶은 항목을 알려주세요. 원본을 보내기 전에 소프트웨어 연동이나 현장 적용 시험의 범위부터 함께 검토합니다.</p></div>
+ <div><h2 id="contact-title">함께 검토할 현장이 있으신가요?</h2>
+ <p>스캐너 연동, 현장 적용 시험, 기술 제휴와 투자 논의를 환영합니다. 원본 데이터 없이도 시작할 수 있습니다.</p></div>
   <div class="links">
     <a class="action" id="contactLink" href="mailto:optimize3d.xyz@gmail.com" aria-controls="inquiry-form" aria-expanded="false">기술 협력 문의 ↗</a>
     <button type="button" id="copy" aria-label="이메일 주소 복사" hidden>optimize3d.xyz@gmail.com ⧉</button>
@@ -244,7 +348,7 @@
     <h3 id="inquiry-title">기술 협력 문의</h3>
     <button type="button" id="close-form">닫기 ×</button>
   </div>
-  <form class="contact-form" data-email-form method="post" action="mailto:optimize3d.xyz@gmail.com">
+  <form class="contact-form" data-email-form data-mailto="mailto:optimize3d.xyz@gmail.com">
           <div class="contact-field">
             <label for="contact-name">이름 <span aria-hidden="true">*</span></label>
             <input id="contact-name" name="name" type="text" autocomplete="name" placeholder="홍길동" required>
@@ -265,6 +369,7 @@
             <label for="inquiry-category">문의 분야 <span aria-hidden="true">*</span></label>
             <select id="inquiry-category" name="category" required>
               <option value="" selected disabled>문의 분야를 선택해 주세요</option>
+              <option>기술 제휴·투자</option>
               <option>소프트웨어 연동</option>
               <option>현장 적용 시험</option>
               <option value="일반 기술상담">일반 기술상담</option>
@@ -281,7 +386,7 @@
       <textarea id="contact-details" name="details" rows="4" placeholder="스캔 형식, 검토할 대상과 필요한 결과를 알려주세요." required></textarea>
     </div>
     <details class="contact-field-wide">
-      <summary>보유 데이터와 해결 과제 선택 (선택 사항)</summary>
+      <summary>보유 데이터와 해결 과제 (선택 사항)</summary>
       <fieldset class="contact-options contact-field-wide">
             <legend>보유 데이터 형태</legend>
             <div class="contact-chips">
@@ -315,12 +420,15 @@
 </section>
 </main>
 <footer class="wrap">
-  <span>© Optimize3D</span>
+  <a href="#core-technology">핵심 기술</a>
+  <a href="#world-model">로봇 시뮬레이션</a>
+  <span>© Optimize3D</span><a href="assets/data/golden-gate/source.json">점군 출처 · 금문교 · USGS 3DEP ↗</a>
   <a href="research.html#publications">OPTLab 연구 논문 ↗</a>
   <a href="research.html#research-activities">특허와 프로그램 등록 내역 ↗</a>
   <a href="#top">맨 위로 ↑</a>
 </footer>
-<script src="assets/js/home.js?v=20261214b" defer></script>
-<script src="assets/js/main.js?v=20261214b" defer></script>
+<script src="assets/js/home.js?v=20261220c" defer></script>
+<script src="assets/js/main.js?v=20261220d" defer></script>
+<script src="assets/js/bridge.js?v=2" defer></script>
 </body>
 </html>

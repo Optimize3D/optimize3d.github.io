@@ -4,7 +4,8 @@
   const form = inquiry.querySelector('form');
   const open = document.getElementById('contactLink');
   const copy = document.getElementById('copy');
-  const address = form.getAttribute('action').slice('mailto:'.length);
+  const recipient = form.dataset.mailto || form.getAttribute('action');
+  const address = recipient.slice('mailto:'.length);
 
   function showInquiry() {
     inquiry.hidden = false;
@@ -63,7 +64,7 @@
     const keys = ['category', 'company', 'name', 'phone', 'email', 'owned-data', 'challenge'];
     const lines = keys.map((key, i) => value(key) ? labels[i] + ': ' + value(key) : '').filter(Boolean);
     lines.push('', value('details'));
-    location.href = form.action + '?subject=' + encodeURIComponent(subject) +
+    location.href = recipient + '?subject=' + encodeURIComponent(subject) +
       '&body=' + encodeURIComponent(lines.join('\r\n'));
   });
 })();
