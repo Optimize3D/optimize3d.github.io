@@ -7,7 +7,7 @@
 
 @font-face {
   font-family: "Noto Sans KR";
-  src: url("../fonts/noto-sans-kr.woff2?v=20261220h") format("woff2");
+  src: url("../fonts/noto-sans-kr.woff2?v=20261220i") format("woff2");
   font-weight: 400 800;
   font-display: swap;
 }
@@ -70,7 +70,6 @@ body.research-page {
 }
 
 .research-page .research-hero h1,
-.research-page .research-honors h2,
 .proof h2 {
   font-family: var(--serif);
   font-weight: 500;
