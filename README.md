@@ -47,7 +47,9 @@ GitHub Pages에서 제공하는 국문·영문 정적 홈페이지입니다. 실
 
 메인에서는 논문 그림과 적용 사례를 연구실적의 해당 항목으로 연결합니다. 그림 출처는 `content/publication-highlights.json`에 기록합니다. 이전 페이지의 `#ai-research` 주소는 연구실적의 논문 목록으로 연결합니다.
 
-2022–2026년 논문은 국문·영문 연구실적 HTML에 그림·요약·발표 정보·DOI 링크를 정적으로 제공합니다. 이전 논문은 접을 수 있는 목록에 그대로 보관하며 `research-publications.js`로 표시합니다. 전체 서지 데이터는 기존 JS 파일, 최근 논문의 요약과 그림 출처는 `content/publication-highlights.json`에 보관합니다. HTML은 이 JSON을 자동으로 읽지 않으므로 수정 시 함께 갱신합니다.
+최근 논문은 `content/publication-highlights.json`, 이전 논문은 `content/publication-archive.json`에서 관리합니다. 발행 연월, 학술지, 권·호, 쪽 범위 또는 논문번호, 제목, 저자 순서, 원문 링크를 확인합니다. 국문 논문은 `authors_ko`와 `authors`에 같은 순서로 한글·영문 이름을 입력합니다.
+
+`python3 scripts/sync-publications.py`로 한·영 연구실적 페이지를 함께 생성하고 `python3 scripts/sync-publications.py --check`로 누락과 미반영 변경을 확인합니다. 논문 목록은 HTML에 포함되고 `research-publications.js`는 연도 필터와 언어 전환을 처리합니다.
 
 `assets/images/research/*-202*.svg`는 공개된 논문의 그림 패널을 추출해 배치한 SVG입니다. 원본 점군·분석 픽셀을 생성하거나 변형하지 않으며, 캡션·표 제목·수치 홍보를 제외하고 선택 패널 설명과 출처를 이미지 바깥에 표시합니다. 이미지 클릭 시 새 탭으로 확대됩니다. FPFH 패널은 특징점만을 표시하고, 편차 맵의 정량 해석은 원문을 안내합니다. 원본 논문 PDF와 내부 연구 자료는 배포하지 않습니다.
 

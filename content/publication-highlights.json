@@ -78,7 +78,28 @@
     "caption": {
       "ko": "위: 원본 점군 · 아래: AI 객체 분할 결과",
       "en": "Top: input point cloud · Bottom: AI segmentation"
-    }
+    },
+    "year": "2026",
+    "status": "published",
+    "record_date": "2026.06",
+    "journal": "대한조선학회 논문집",
+    "journal_en": "Journal of the Society of Naval Architects of Korea",
+    "title": "3차원 포인트 클라우드 기반 객체 탐지와 공간 데이터 후처리 알고리즘을 활용한 선박 블록 지지대 설치 정확도 검사",
+    "title_en": "Inspection of Ship Block Support Installation Accuracy using Object Detection and Spatial Data Post-processing Algorithms based on 3D Point Cloud",
+    "authors": [
+      "Ki-Seok Jung",
+      "Bon-Yeong Park",
+      "Dong-Kun Lee"
+    ],
+    "authors_ko": [
+      "정기석",
+      "박본영",
+      "이동건"
+    ],
+    "volume": "63",
+    "issue": "3",
+    "pages": "191-199",
+    "source": "https://doi.org/10.3744/SNAK.2026.63.3.191"
   },
   {
     "id": "paper-tda-2025",
@@ -96,7 +117,28 @@
     "caption": {
       "ko": "왼쪽: 원본 점군 · 오른쪽: TDA 경량화 결과",
       "en": "Left: original point cloud · Right: TDA reduction"
-    }
+    },
+    "year": "2025",
+    "status": "published",
+    "record_date": "2025.12",
+    "journal": "대한조선학회 논문집",
+    "journal_en": "Journal of the Society of Naval Architects of Korea",
+    "title": "위상 데이터 분석 기반 선박 블록의 대용량 3차원 포인트 클라우드 경량화 및 품질 분석",
+    "title_en": "A Topological Data Analysis(TDA) Based Lightweighting and Quality Analysis of Large-Scale 3D Point Cloud for Ship Blocks",
+    "authors": [
+      "Joon-Soo Kim",
+      "Ki-Seok Jung",
+      "Dong-Kun Lee"
+    ],
+    "authors_ko": [
+      "김준수",
+      "정기석",
+      "이동건"
+    ],
+    "volume": "62",
+    "issue": "6",
+    "pages": "373-383",
+    "source": "https://doi.org/10.3744/SNAK.2025.62.6.373"
   },
   {
     "id": "paper-weld-2025",
@@ -114,7 +156,28 @@
     "caption": {
       "ko": "왼쪽: 평면 추출 · 오른쪽: 교차선 계산 (일부)",
       "en": "Left: plane extraction · Right: intersection line (detail)"
-    }
+    },
+    "year": "2025",
+    "status": "published",
+    "record_date": "2025.12",
+    "journal": "해양환경안전학회지",
+    "journal_en": "Journal of the Korean Society of Marine Environment & Safety",
+    "title": "3차원 포인트 클라우드 기반 V-개선 용접선 검출 기법 및 비전 센서 성능 분석",
+    "title_en": "3D Point Cloud-based V-Groove Weld Line Detection Method and Comparative Analysis of Vision Sensor Performance",
+    "authors": [
+      "Ki-Seok Jung",
+      "Bon-Yeong Park",
+      "Dong-Kun Lee"
+    ],
+    "authors_ko": [
+      "정기석",
+      "박본영",
+      "이동건"
+    ],
+    "volume": "31",
+    "issue": "6",
+    "pages": "1071-1079",
+    "source": "https://doi.org/10.7837/kosomes.2025.31.6.1071"
   },
   {
     "id": "paper-fpfh-2025",
@@ -132,7 +195,26 @@
     "caption": {
       "ko": "왼쪽: 무작위 샘플링 · 오른쪽: FPFH 특징점",
       "en": "Left: random sampling · Right: FPFH feature points"
-    }
+    },
+    "year": "2025",
+    "status": "published",
+    "record_date": "2025.10",
+    "journal": "대한조선학회 논문집",
+    "journal_en": "Journal of the Society of Naval Architects of Korea",
+    "title": "FPFH 기반 기하학적 특징 증강을 이용한 조선소 3D 딥러닝 데이터셋 경량화 및 객체 탐지 성능 분석",
+    "title_en": "Lightweighting Shipyard 3D Deep Learning Dataset and Object Detection Performance Analysis Using FPFH-Based Geometric Feature Augmentation",
+    "authors": [
+      "Ki-Seok Jung",
+      "Dong-Kun Lee"
+    ],
+    "authors_ko": [
+      "정기석",
+      "이동건"
+    ],
+    "volume": "62",
+    "issue": "5",
+    "pages": "280-289",
+    "source": "https://doi.org/10.3744/SNAK.2025.62.5.280"
   },
   {
     "id": "paper-tonnage-2025",
@@ -150,7 +232,20 @@
     "caption": {
       "ko": "분리된 선체 점군",
       "en": "Separated hull point cloud"
-    }
+    },
+    "year": "2025",
+    "status": "published",
+    "record_date": "2025.08",
+    "journal": "International Journal of Naval Architecture and Ocean Engineering",
+    "title": "A case study on the introduction of an advanced ship inspection method: Gross tonnage measurement 3D point clouds",
+    "authors": [
+      "Byung-Hwa Song",
+      "Bon-Yeong Park",
+      "Dong-Kun Lee"
+    ],
+    "volume": "17",
+    "article_number": "100677",
+    "source": "https://doi.org/10.1016/j.ijnaoe.2025.100677"
   },
   {
     "id": "paper-reverse-2025",
@@ -168,7 +263,30 @@
     "caption": {
       "ko": "왼쪽: 선체 · 오른쪽: 갑판 역설계 모델",
       "en": "Left: hull · Right: deck reverse-engineering model"
-    }
+    },
+    "year": "2025",
+    "status": "published",
+    "record_date": "2025.08",
+    "journal": "해양환경안전학회지",
+    "journal_en": "Journal of the Korean Society of Marine Environment & Safety",
+    "title": "복합재료 소형선박의 3D 스캐닝 기반 역설계 모델을 활용한 환경영향평가 및 지속가능설계 적용",
+    "title_en": "Environmental Impact Assessment and Sustainable Design Method for a Composite Small Craft using 3D Scanning-based Reverse-Engineered Model",
+    "authors": [
+      "Eun-Chae Gim",
+      "Ki-Seok Jung",
+      "Bon-Yeong Park",
+      "Dong-Kun Lee"
+    ],
+    "authors_ko": [
+      "김은채",
+      "정기석",
+      "박본영",
+      "이동건"
+    ],
+    "volume": "31",
+    "issue": "4",
+    "pages": "520-529",
+    "source": "https://doi.org/10.7837/kosomes.2025.31.4.520"
   },
   {
     "id": "paper-density-2025",
@@ -186,7 +304,19 @@
     "caption": {
       "ko": "왼쪽: 입력 점군 · 오른쪽: AI 예측 결과",
       "en": "Left: input point cloud · Right: AI prediction"
-    }
+    },
+    "year": "2025",
+    "status": "published",
+    "record_date": "2025.02",
+    "journal": "International Journal of Naval Architecture and Ocean Engineering",
+    "title": "Analysis of Object Detection Accuracy Based on the Density of 3D Point Clouds for Deep Learning-Based Shipyard Datasets",
+    "authors": [
+      "Ki-Seok Jung",
+      "Dong-Kun Lee"
+    ],
+    "volume": "17",
+    "article_number": "100648",
+    "source": "https://doi.org/10.1016/j.ijnaoe.2025.100648"
   },
   {
     "id": "paper-postprocess-2025",
@@ -204,11 +334,34 @@
     "caption": {
       "ko": "왼쪽: 점군 정합 · 오른쪽: 평면 인식",
       "en": "Left: scan registration · Right: plane recognition"
-    }
+    },
+    "year": "2025",
+    "status": "published",
+    "record_date": "2025.02",
+    "journal": "대한조선학회 논문집",
+    "journal_en": "Journal of the Society of Naval Architects of Korea",
+    "title": "선박블록 3차원 스캐닝 데이터 처리를 위한 오픈 소스 알고리즘 기반 포인트 클라우드 후처리 방법 및 적용",
+    "title_en": "Post-Processing Methods and Applications for Ship Block 3D Scanning Data Based on Open-Source Point Cloud Algorithms",
+    "authors": [
+      "Ki-Seok Jung",
+      "Joon-Soo Kim",
+      "Bon-Yeong Park",
+      "Dong-Kun Lee"
+    ],
+    "authors_ko": [
+      "정기석",
+      "김준수",
+      "박본영",
+      "이동건"
+    ],
+    "volume": "62",
+    "issue": "1",
+    "pages": "57-66",
+    "source": "https://doi.org/10.3744/SNAK.2025.62.1.57"
   },
   {
     "id": "paper-spatial-2023",
-    "year": "2023.12",
+    "year": "2023",
     "status": "published",
     "journal": "한국해양공학회지",
     "journal_en": "Journal of Ocean Engineering and Technology",
@@ -229,7 +382,19 @@
     "caption": {
       "ko": "논문에 수록된 선박 점군 기반 공간 모델",
       "en": "Published vessel spatial model derived from point-cloud data"
-    }
+    },
+    "record_date": "2023.12",
+    "authors": [
+      "Yeon-Jun Kim",
+      "SeungYeol Wang",
+      "Jaewon Jang",
+      "Bon-Yeong Park",
+      "Dong-Kun Lee",
+      "Daekyun Oh"
+    ],
+    "volume": "37",
+    "issue": "6",
+    "pages": "247-255"
   },
   {
     "id": "paper-lca-2023",
@@ -247,7 +412,26 @@
     "caption": {
       "ko": "위: MGO 추진선 · 아래: LNG-DF 추진선 배치",
       "en": "Top: MGO arrangement · Bottom: LNG dual-fuel arrangement"
-    }
+    },
+    "year": "2023",
+    "status": "published",
+    "record_date": "2023.10",
+    "journal": "대한조선학회 논문집",
+    "journal_en": "Journal of the Society of Naval Architects of Korea",
+    "title": "LNG-DF추진 중형선박의 지속가능한 기본설계 대안을 위한 전과정평가(LCA) 분석",
+    "title_en": "Analysis of Life Cycle Assessment (LCA) for Sustainable Basic Design Alternatives for Medium-Sized LNG-DF Propulsion Ship",
+    "authors": [
+      "Ki Seok Jung",
+      "Dong Kun Lee"
+    ],
+    "authors_ko": [
+      "정기석",
+      "이동건"
+    ],
+    "volume": "60",
+    "issue": "5",
+    "pages": "358-366",
+    "source": "https://doi.org/10.3744/SNAK.2023.60.5.358"
   },
   {
     "id": "paper-quality-2023",
@@ -265,7 +449,19 @@
     "caption": {
       "ko": "위부터: 목형 · 제조 몰드 · 성형 선체의 편차 맵 (수치 판독은 원문 참고)",
       "en": "Top to bottom: mock-up, mold and hull deviation maps; consult the paper for quantitative interpretation"
-    }
+    },
+    "year": "2023",
+    "status": "published",
+    "record_date": "2023.06",
+    "journal": "International Journal of Naval Architecture and Ocean Engineering",
+    "title": "A case study for 3D scanning-based quantitative quality control during key stages of composite small craft production",
+    "authors": [
+      "Dong-Kun Lee",
+      "Bon-Yeong Park"
+    ],
+    "volume": "15",
+    "article_number": "100534",
+    "source": "https://doi.org/10.1016/j.ijnaoe.2023.100534"
   },
   {
     "id": "paper-pointnet-2022",
@@ -284,6 +480,31 @@
       "ko": "리뷰 논문에 수록된 Qi 외(2017)의 실내 점군 분할 예시입니다. 위는 입력, 아래는 분할 결과입니다.",
       "en": "Indoor point clouds and segmentation results from Qi et al. (2017), reproduced in the review. Inputs above, predictions below."
     },
-    "image_kind": "published-review-example"
+    "image_kind": "published-review-example",
+    "year": "2022",
+    "status": "published",
+    "record_date": "2022.10",
+    "journal": "대한조선학회 논문집",
+    "journal_en": "Journal of the Society of Naval Architects of Korea",
+    "title": "3차원 포인트 클라우드 데이터를 활용한 객체 탐지 기법인 PointNet과 RandLA-Net",
+    "title_en": "PointNet and RandLA-Net Algorithms for Object Detection using 3D Point Clouds",
+    "authors": [
+      "Dong-Kun Lee",
+      "Seung-Hwan Ji",
+      "Bon-Yeong Park"
+    ],
+    "authors_ko": [
+      "이동건",
+      "지승환",
+      "박본영"
+    ],
+    "volume": "59",
+    "issue": "5",
+    "pages": "330-337",
+    "source": "https://doi.org/10.3744/SNAK.2022.59.5.330",
+    "image_size": [
+      1162,
+      692
+    ]
   }
 ]

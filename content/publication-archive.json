@@ -1,0 +1,879 @@
+[
+  {
+    "record_date": "2021.10",
+    "journal": "대한조선학회 논문집",
+    "journal_en": "Journal of the Society of Naval Architects of Korea",
+    "title": "딥러닝 기반 LNGC 화물창 스캐닝 점군 데이터의 비계 시스템 객체 탐지 및 후처리",
+    "title_en": "Object Detection and Post-processing of LNGC CCS Scaffolding System using 3D Point Cloud Based on Deep Learning",
+    "authors": [
+      "Dong-Kun Lee",
+      "Seung-Hwan Ji",
+      "Bon-Yeong Park"
+    ],
+    "authors_ko": [
+      "이동건",
+      "지승환",
+      "박본영"
+    ],
+    "volume": "58",
+    "issue": "5",
+    "pages": "303-313",
+    "doi": "10.3744/snak.2021.58.5.303",
+    "source": "https://doi.org/10.3744/snak.2021.58.5.303"
+  },
+  {
+    "record_date": "2021.10",
+    "journal": "대한조선학회 논문집",
+    "journal_en": "Journal of the Society of Naval Architects of Korea",
+    "title": "FFF 3D 프린터를 이용한 DfAM 기반 소형선박용 스탠션 지속가능 개발 사례 연구",
+    "title_en": "A Case Study on the Sustainability for a Stanchion of Recreational Crafts based on the Design for Additive Manufacturing Using a FFF-type 3D Printer",
+    "authors": [
+      "Dong-Kun Lee",
+      "Bon-Yeong Park"
+    ],
+    "authors_ko": [
+      "이동건",
+      "박본영"
+    ],
+    "volume": "58",
+    "issue": "5",
+    "pages": "294-302",
+    "doi": "10.3744/snak.2021.58.5.294",
+    "source": "https://doi.org/10.3744/snak.2021.58.5.294"
+  },
+  {
+    "record_date": "2021.09",
+    "journal": "Journal of Composites Science",
+    "title": "Error Analysis of Non-Destructive Ultrasonic Testing of Glass Fiber-Reinforced Polymer Hull Plates",
+    "authors": [
+      "Zhiqiang Han",
+      "Jaewon Jang",
+      "Sang-Gyu Lee",
+      "Dongkun Lee",
+      "Daekyun Oh"
+    ],
+    "volume": "5",
+    "issue": "9",
+    "article_number": "238",
+    "doi": "10.3390/jcs5090238",
+    "source": "https://doi.org/10.3390/jcs5090238"
+  },
+  {
+    "record_date": "2021.02",
+    "journal": "Sustainability",
+    "title": "Assessment Framework of Smart Shipyard Maturity Level via Data Envelopment Analysis",
+    "authors": [
+      "Jong Hun Woo",
+      "Haoyu Zhu",
+      "Dong Kun Lee",
+      "Hyun Chung",
+      "Yongkuk Jeong"
+    ],
+    "volume": "13",
+    "issue": "4",
+    "article_number": "1964",
+    "doi": "10.3390/su13041964",
+    "source": "https://doi.org/10.3390/su13041964"
+  },
+  {
+    "record_date": "2020.10",
+    "journal": "해양환경안전학회지",
+    "journal_en": "Journal of the Korean Society of Marine Environment & Safety",
+    "title": "시스템 다이내믹스 기반 해양구조물 분리시스템의 설계검증 방법에 관한 연구",
+    "title_en": "Design Verification Method of Offshore Separation Systems Based on System Dynamics",
+    "authors": [
+      "John-Kyu Hwang",
+      "Jae-Yong Ko",
+      "Dong-Kun Lee",
+      "Bon-Yeong Park"
+    ],
+    "authors_ko": [
+      "황존규",
+      "고재용",
+      "이동건",
+      "박본영"
+    ],
+    "volume": "26",
+    "issue": "6",
+    "pages": "715-722",
+    "doi": "10.7837/kosomes.2020.26.6.715",
+    "source": "https://doi.org/10.7837/kosomes.2020.26.6.715"
+  },
+  {
+    "record_date": "2020.06",
+    "journal": "한국기계기술학회지",
+    "journal_en": "Journal of the Korean Society of Mechanical Technology",
+    "title": "비접촉식 3D 스캐너를 이용한 복합재료 소형선박의 품질관리 기법",
+    "title_en": "A Method of Geometry and Weight Quality Control for Composite Small Crafts using a Handheld-type 3D Scanner",
+    "authors": [
+      "Dong-Kun Lee",
+      "Bon-Yeong Park"
+    ],
+    "authors_ko": [
+      "이동건",
+      "박본영"
+    ],
+    "volume": "22",
+    "issue": "3",
+    "pages": "545-552",
+    "doi": "10.17958/ksmt.22.3.202006.545",
+    "source": "https://db.koreascholar.com/Article/Detail/396004"
+  },
+  {
+    "record_date": "2020.06",
+    "journal": "대한산업공학회지",
+    "journal_en": "Journal of the Korean Institute of Industrial Engineers",
+    "title": "시스템 다이내믹스를 이용한 수주형 산업에서의 융복합 스마트 기술에 대한 미래가치 분석",
+    "title_en": "Simulation of Future Technology Factors of Convergence Technology in Engineering-to-Order Industries Using System Dynamics",
+    "authors": [
+      "Dong Kun Lee",
+      "Bon Yeong Park"
+    ],
+    "authors_ko": [
+      "이동건",
+      "박본영"
+    ],
+    "volume": "46",
+    "issue": "3",
+    "pages": "200-210",
+    "doi": "10.7232/jkiie.2020.46.3.200",
+    "source": "https://doi.org/10.7232/JKIIE.2020.46.3.200"
+  },
+  {
+    "record_date": "2019.12",
+    "journal": "한국기계기술학회지",
+    "journal_en": "Journal of the Korean Society of Mechanical Technology",
+    "title": "광폭 고속 활주선 선형개발에 관한 연구",
+    "title_en": "A Study on Hull Form Development for a Wide Beam High Speed Planing Boat",
+    "authors": [
+      "Uh-Cheul Jeong",
+      "Dong-Kun Lee",
+      "Bon-Yeong Park"
+    ],
+    "authors_ko": [
+      "정우철",
+      "이동건",
+      "박본영"
+    ],
+    "volume": "21",
+    "issue": "6",
+    "pages": "1065-1070",
+    "source": "https://db.koreascholar.com/Article/Detail/387307"
+  },
+  {
+    "record_date": "2019.09",
+    "journal": "한국정밀공학회지",
+    "journal_en": "Journal of the Korean Society for Precision Engineering",
+    "title": "전과정평가에 의한 복합소재 선체구조 경량화 효과의 환경영향 분석",
+    "title_en": "Environmental Impact Evaluation on Lightweight Structure Design of a Composite Ship by LCA (Life Cycle Assessment)",
+    "authors": [
+      "Daekyun Oh",
+      "Dongkun Lee",
+      "Sookhyun Jeong"
+    ],
+    "authors_ko": [
+      "오대균",
+      "이동건",
+      "정숙현"
+    ],
+    "volume": "36",
+    "issue": "9",
+    "pages": "875-881",
+    "doi": "10.7736/kspe.2019.36.9.875",
+    "source": "https://doi.org/10.7736/kspe.2019.36.9.875"
+  },
+  {
+    "record_date": "2018.04",
+    "journal": "The International Journal of Advanced Manufacturing Technology",
+    "title": "An analysis of shipyard spatial arrangement planning problems and a spatial arrangement algorithm considering free space and unplaced block",
+    "authors": [
+      "Yong-Kuk Jeong",
+      "SuHeon Ju",
+      "Huiqiang Shen",
+      "Dong Kun Lee",
+      "Jong Gye Shin",
+      "Cheolho Ryu"
+    ],
+    "volume": "95",
+    "issue": "9-12",
+    "pages": "4307-4325",
+    "doi": "10.1007/s00170-017-1525-1",
+    "source": "https://doi.org/10.1007/s00170-017-1525-1"
+  },
+  {
+    "record_date": "2017.11",
+    "journal": "한국정밀공학회지",
+    "journal_en": "Journal of the Korean Society for Precision Engineering",
+    "title": "복합재료 소형선박의 지속가능한 설계를 위한 전과정평가 사례 연구",
+    "title_en": "A Study on the Case of Life Cycle Assessment for a Sustainable Design of a Composite Small Craft",
+    "authors": [
+      "Dong Kun Lee",
+      "Ki Seok Jung",
+      "Dae Kyun Oh",
+      "Byeong Il Kim"
+    ],
+    "authors_ko": [
+      "이동건",
+      "정기석",
+      "오대균",
+      "김병일"
+    ],
+    "volume": "34",
+    "issue": "11",
+    "pages": "835-841",
+    "doi": "10.7736/kspe.2017.34.11.835",
+    "source": "https://doi.org/10.7736/kspe.2017.34.11.835"
+  },
+  {
+    "record_date": "2017.06",
+    "journal": "해양환경안전학회지",
+    "journal_en": "Journal of the Korean Society of Marine Environment & Safety",
+    "title": "제품, 공정, 설비 정보 표현 방법을 개선한 공정 중심 시뮬레이션 모델링 방법",
+    "title_en": "A Process-centric Simulation Modeling Method Improving Product, Process, and Facility Information Representation Method",
+    "authors": [
+      "Seon-Jung Baek",
+      "Daekyun Oh",
+      "Dong Kun Lee",
+      "Philippe Lee",
+      "Cheolho Ryu",
+      "Jong Hun Woo",
+      "Yong-Kuk Jeong"
+    ],
+    "authors_ko": [
+      "백선중",
+      "오대균",
+      "이동건",
+      "이필립",
+      "류철호",
+      "우종훈",
+      "정용국"
+    ],
+    "volume": "23",
+    "issue": "4",
+    "pages": "421-431",
+    "doi": "10.7837/kosomes.2017.23.4.421",
+    "source": "https://doi.org/10.7837/kosomes.2017.23.4.421"
+  },
+  {
+    "record_date": "2017.05",
+    "journal": "해양환경안전학회지",
+    "journal_en": "Journal of the Korean Society of Marine Environment & Safety",
+    "title": "A Numerical Study on Dynamic Instability Motion Control of Wave-Piercing High-Speed Planing Craft in Calm Water using Side Appendages",
+    "authors": [
+      "Sang-Won Kim",
+      "Kwang-Cheol Seo",
+      "Dong-Kun Lee",
+      "Gyeong-Woo Lee"
+    ],
+    "volume": "23",
+    "issue": "3",
+    "pages": "320-329",
+    "doi": "10.7837/kosomes.2017.23.3.320",
+    "source": "https://db.koreascholar.com/Article/Detail/336631"
+  },
+  {
+    "record_date": "2016.09",
+    "journal": "International Journal of Naval Architecture and Ocean Engineering",
+    "title": "Model tests on resistance and seakeeping performance of wave-piercing high-speed vessel with spray rails",
+    "authors": [
+      "Jeonghwa Seo",
+      "Hak-Kyu Choi",
+      "Uh-Cheul Jeong",
+      "Dong Kun Lee",
+      "Shin Hyung Rhee",
+      "Chul-Min Jung",
+      "Jaehoon Yoo"
+    ],
+    "volume": "8",
+    "issue": "5",
+    "pages": "442-455",
+    "doi": "10.1016/j.ijnaoe.2016.05.010",
+    "source": "https://doi.org/10.1016/j.ijnaoe.2016.05.010"
+  },
+  {
+    "record_date": "2016.09",
+    "journal": "International Journal of Naval Architecture and Ocean Engineering",
+    "title": "A study for production simulation model generation system based on data model at a shipyard",
+    "authors": [
+      "Myung-Gi Back",
+      "Dong-Kun Lee",
+      "Jong-Gye Shin",
+      "Jong-Hoon Woo"
+    ],
+    "volume": "8",
+    "issue": "5",
+    "pages": "496-510",
+    "doi": "10.1016/j.ijnaoe.2016.05.005",
+    "source": "https://doi.org/10.1016/j.ijnaoe.2016.05.005"
+  },
+  {
+    "record_date": "2016.07",
+    "journal": "International Journal of Precision Engineering and Manufacturing-Green Technology",
+    "title": "Environmental Impact Assessment of Composite Small Craft Manufacturing Using the Generic Work Breakdown Structure",
+    "authors": [
+      "Seunghoon Nam",
+      "Dong Kun Lee",
+      "Yong-Kuk Jeong",
+      "Philippe Lee",
+      "Jong-Gye Shin"
+    ],
+    "volume": "3",
+    "issue": "3",
+    "pages": "261-272",
+    "doi": "10.1007/s40684-016-0034-2",
+    "source": "https://doi.org/10.1007/s40684-016-0034-2"
+  },
+  {
+    "record_date": "2016.04",
+    "journal": "한국해양공학회지",
+    "journal_en": "Journal of Ocean Engineering and Technology",
+    "title": "파랑관통형 고속활주선 선형개발에 관한 연구",
+    "title_en": "Study of Hull Form Development of Wave-Piercing-Type High-Speed Planing Boat",
+    "authors": [
+      "Uh-Cheul Jeong",
+      "Dong-Kun Lee",
+      "Ki-Seok Jung"
+    ],
+    "authors_ko": [
+      "정우철",
+      "이동건",
+      "정기석"
+    ],
+    "volume": "30",
+    "issue": "2",
+    "pages": "69-74",
+    "doi": "10.5574/ksoe.2016.30.2.069",
+    "source": "https://oak.go.kr/central/journallist/journaldetail.do?article_seq=20800"
+  },
+  {
+    "record_date": "2014.12",
+    "journal": "해양환경안전학회지",
+    "journal_en": "Journal of the Korean Society of Marine Environment & Safety",
+    "title": "탄소섬유강화복합재료(CFRP) 레저선박의 횡요저항력 평가에 의한 상부구조물 풍압면적 특성",
+    "title_en": "Characteristics of a CFRP Cruiser’s Windage Area by Stability Assessment",
+    "authors": [
+      "Do-Yun Kim",
+      "Chang-Woo Lee",
+      "Dong-Kun Lee",
+      "Dae-Kyun Oh"
+    ],
+    "authors_ko": [
+      "김도윤",
+      "이창우",
+      "이동건",
+      "오대균"
+    ],
+    "volume": "20",
+    "issue": "6",
+    "pages": "774-780",
+    "doi": "10.7837/kosomes.2014.20.6.774",
+    "source": "https://doi.org/10.7837/kosomes.2014.20.6.774"
+  },
+  {
+    "record_date": "2014.10",
+    "journal": "대한용접접합학회지",
+    "journal_en": "Journal of Welding and Joining",
+    "title": "모바일 기반 스마트 조선소 생산 공정관리 지원 시스템에 관한 연구",
+    "title_en": "A Study on the Production Process Management Support System for Smart Shipyard Based on Mobile",
+    "authors": [
+      "Ju-Yong Park",
+      "Hyoung-Seok Oh",
+      "Dong-Kun Lee"
+    ],
+    "authors_ko": [
+      "박주용",
+      "오형석",
+      "이동건"
+    ],
+    "volume": "32",
+    "issue": "5",
+    "pages": "58-64",
+    "doi": "10.5781/jwj.2014.32.5.58",
+    "source": "https://doi.org/10.5781/jwj.2014.32.5.58"
+  },
+  {
+    "record_date": "2014.08",
+    "journal": "대한기계학회 논문집 A",
+    "journal_en": "Transactions of the Korean Society of Mechanical Engineers A",
+    "title": "제품구성모델을 이용한 쌍동형 레저보트 건조공수 추정 연구",
+    "title_en": "Study of Shipbuilding Cost Estimation for Catamaran-type Leisure Boats Using Product Configuration Model",
+    "authors": [
+      "Dae Kyun Oh",
+      "Woo Jun Oh",
+      "Dong Kun Lee"
+    ],
+    "authors_ko": [
+      "오대균",
+      "오우준",
+      "이동건"
+    ],
+    "volume": "38",
+    "issue": "8",
+    "pages": "911-916",
+    "doi": "10.3795/ksme-a.2014.38.8.911",
+    "source": "https://doi.org/10.3795/ksme-a.2014.38.8.911"
+  },
+  {
+    "record_date": "2014.07",
+    "journal": "International Journal of Precision Engineering and Manufacturing-Green Technology",
+    "title": "Optimized Design of Electric Propulsion System for Small Crafts using the Differential Evolution Algorithm",
+    "authors": [
+      "Dong Kun Lee",
+      "Yong-Kuk Jeong",
+      "Jong Gye Shin",
+      "Dae-Kyun Oh"
+    ],
+    "volume": "1",
+    "issue": "3",
+    "pages": "229-240",
+    "doi": "10.1007/s40684-014-0029-9",
+    "source": "https://doi.org/10.1007/s40684-014-0029-9"
+  },
+  {
+    "record_date": "2014.05",
+    "journal": "Journal of Ship Production and Design",
+    "title": "Simulation-based work plan verification in shipyards",
+    "authors": [
+      "Dong Kun Lee",
+      "Jong Gye Shin",
+      "Youngmin Kim",
+      "Yong Kuk Jeong"
+    ],
+    "volume": "30",
+    "issue": "2",
+    "pages": "49-57",
+    "doi": "10.5957/jspd.30.2.130032",
+    "source": "https://doi.org/10.5957/jspd.30.2.130032"
+  },
+  {
+    "record_date": "2014.03",
+    "journal": "International Journal of Naval Architecture and Ocean Engineering",
+    "title": "Automation of block assignment planning using a diagram-based scenario modeling method",
+    "authors": [
+      "In Hyuck Hwang",
+      "Youngmin Kim",
+      "Dong Kun Lee",
+      "Jong Gye Shin"
+    ],
+    "volume": "6",
+    "issue": "1",
+    "pages": "162-174",
+    "doi": "10.2478/ijnaoe-2013-0170",
+    "source": "https://doi.org/10.2478/ijnaoe-2013-0170"
+  },
+  {
+    "record_date": "2014.03",
+    "journal": "The International Journal of Advanced Manufacturing Technology",
+    "title": "Study on a process-centric modeling methodology for virtual manufacturing of ships and offshore structures in shipyards",
+    "authors": [
+      "Dong Kun Lee",
+      "Youngmin Kim",
+      "In Hyuck Hwang",
+      "Dae Kyun Oh",
+      "Jong Gye Shin"
+    ],
+    "volume": "71",
+    "issue": "1-4",
+    "pages": "621-633",
+    "doi": "10.1007/s00170-013-5498-4",
+    "source": "https://doi.org/10.1007/s00170-013-5498-4"
+  },
+  {
+    "record_date": "2014.02",
+    "journal": "대한조선학회 논문집",
+    "journal_en": "Journal of the Society of Naval Architects of Korea",
+    "title": "세일링 요트 엔지니어링 통합 관리를 위한 Generic-YWBS 개발",
+    "title_en": "Development of a Generic-YWBS for Engineering Integrated Management of Sailing Yacht",
+    "authors": [
+      "Dong Kun Lee",
+      "Seung Hoon Nam",
+      "Yong-Kuk Jeong",
+      "Jong-Gye Shin"
+    ],
+    "authors_ko": [
+      "이동건",
+      "남승훈",
+      "정용국",
+      "신종계"
+    ],
+    "volume": "51",
+    "issue": "1",
+    "pages": "16-25",
+    "doi": "10.3744/snak.2014.51.1.16",
+    "source": "https://doi.org/10.3744/snak.2014.51.1.16"
+  },
+  {
+    "record_date": "2014.02",
+    "journal": "해양환경안전학회지",
+    "journal_en": "Journal of the Korean Society of Marine Environment & Safety",
+    "title": "조선소에서의 시뮬레이션 기반 생산에 관한 연구: 선표 계획 검증을 중심으로",
+    "title_en": "A Study on Simulation based Manufacturing in Shipyards : Focused on a Long-term Plan Verification",
+    "authors": [
+      "Dong-Kun Lee",
+      "Dae-Kyun Oh"
+    ],
+    "authors_ko": [
+      "이동건",
+      "오대균"
+    ],
+    "volume": "20",
+    "issue": "1",
+    "pages": "86-95",
+    "doi": "10.7837/kosomes.2014.20.1.086",
+    "source": "https://doi.org/10.7837/kosomes.2014.20.1.086"
+  },
+  {
+    "record_date": "2014.02",
+    "journal": "해양환경안전학회지",
+    "journal_en": "Journal of the Korean Society of Marine Environment & Safety",
+    "title": "제품데이터품질(PDQ) 평가에 따른 함정 제품모델의 형상 품질검증 자동화 초기 시스템",
+    "title_en": "Initial System for Automation of PDQ-based Shape Quality Verification of Naval Ship Product Model",
+    "authors": [
+      "Dae-Kyun Oh",
+      "In-Hyuck Hwang",
+      "Cheol-Ho Ryu",
+      "Dong-Kun Lee"
+    ],
+    "authors_ko": [
+      "오대균",
+      "황인혁",
+      "류철호",
+      "이동건"
+    ],
+    "volume": "20",
+    "issue": "1",
+    "pages": "113-119",
+    "doi": "10.7837/kosomes.2014.20.1.113",
+    "source": "https://doi.org/10.7837/kosomes.2014.20.1.113"
+  },
+  {
+    "record_date": "2014.02",
+    "journal": "한국해양공학회지",
+    "journal_en": "Journal of Ocean Engineering and Technology",
+    "title": "탄소섬유강화복합재료(CFRP) 레저선박 선체설계를 위한 ISO 12215와 국제선급규정 비교분석",
+    "title_en": "Comparative Study of Rules of ISO 12215 and International Classification Society for Structural Design of CFRP Cruise Boat",
+    "authors": [
+      "Dae-Kyun Oh",
+      "Dong-Kun Lee",
+      "Gi-Moon Kang",
+      "Cheol-Ho Ryu",
+      "Jackyou Noh"
+    ],
+    "authors_ko": [
+      "오대균",
+      "이동건",
+      "강기문",
+      "류철호",
+      "노재규"
+    ],
+    "volume": "28",
+    "issue": "1",
+    "pages": "77-84",
+    "doi": "10.5574/ksoe.2014.28.1.077",
+    "source": "https://doi.org/10.5574/ksoe.2014.28.1.077"
+  },
+  {
+    "record_date": "2013.10",
+    "journal": "대한조선학회 논문집",
+    "journal_en": "Journal of the Society of Naval Architects of Korea",
+    "title": "생산 정보의 중립 데이터 포맷을 이용한 조선소 판넬 공장의 시뮬레이션 모델 생성에 관한 연구",
+    "title_en": "Study on Simulation Model Generation of a Shipyard Panel Block Shop using a Neutral Data Format for Production Information",
+    "authors": [
+      "Dong Kun Lee",
+      "Myung Gi Back",
+      "Kwangkook Lee",
+      "Jun Soo Park",
+      "Jong Gye Shin"
+    ],
+    "authors_ko": [
+      "이동건",
+      "백명기",
+      "이광국",
+      "박준수",
+      "신종계"
+    ],
+    "volume": "50",
+    "issue": "5",
+    "pages": "314-323",
+    "doi": "10.3744/snak.2013.50.5.314",
+    "source": "https://doi.org/10.3744/snak.2013.50.5.314"
+  },
+  {
+    "record_date": "2013.10",
+    "journal": "한국해양공학회지",
+    "journal_en": "Journal of Ocean Engineering and Technology",
+    "title": "쌍동형 배수량 2.5톤 급 어선의 전기 추진 시스템 운항성능 추정 프로세스 연구",
+    "title_en": "Study on Operating Performance Estimation Process of Electric Propulsion Systems for 2.5 Displacement Ton Class Catamaran Fishing Boat",
+    "authors": [
+      "Yong-Kuk Jeong",
+      "Dong-Kun Lee",
+      "Uh-Cheul Jeong",
+      "Cheol-Ho Ryu",
+      "Dae-Kyun Oh",
+      "Jong-Gye Shin"
+    ],
+    "authors_ko": [
+      "정용국",
+      "이동건",
+      "정우철",
+      "류철호",
+      "오대균",
+      "신종계"
+    ],
+    "volume": "27",
+    "issue": "5",
+    "pages": "1-9",
+    "doi": "10.5574/ksoe.2013.27.5.001",
+    "source": "https://doi.org/10.5574/ksoe.2013.27.5.001"
+  },
+  {
+    "record_date": "2013.06",
+    "journal": "해양환경안전학회지",
+    "journal_en": "Journal of the Korean Society of Marine Environment & Safety",
+    "title": "Study on a Layout Design Method for Leisure Ship Production Factories using a Heuristic Location-Allocation Algorithm",
+    "authors": [
+      "Dong-Kun Lee",
+      "Yong-Kuk Jeong",
+      "Jong-Gye Shin"
+    ],
+    "volume": "19",
+    "issue": "3",
+    "pages": "277-284",
+    "doi": "10.7837/kosomes.2013.19.3.277",
+    "source": "https://doi.org/10.7837/kosomes.2013.19.3.277"
+  },
+  {
+    "record_date": "2013.02",
+    "journal": "대한산업공학회지",
+    "journal_en": "Journal of the Korean Institute of Industrial Engineers",
+    "title": "세일요트 통합관리 시스템을 위한 웹기반 YWBS 설계 프로그램",
+    "title_en": "Development of a Web-Based Application for YWBS in Integrated Management Systems",
+    "authors": [
+      "Dong Kun Lee",
+      "Seung Hoon Nam",
+      "Yong Kuk Jeong",
+      "Jong Gye Shin"
+    ],
+    "authors_ko": [
+      "이동건",
+      "남승훈",
+      "정용국",
+      "신종계"
+    ],
+    "volume": "39",
+    "issue": "1",
+    "pages": "46-54",
+    "doi": "10.7232/jkiie.2013.39.1.046",
+    "source": "https://doi.org/10.7232/jkiie.2013.39.1.046"
+  },
+  {
+    "record_date": "2013.02",
+    "journal": "대한조선학회 논문집",
+    "journal_en": "Journal of the Society of Naval Architects of Korea",
+    "title": "레저보트 생산공정정보 기반의 공장 레이아웃 설계 시스템 개발",
+    "title_en": "Development of a Factory Layout Design System using Leisure-Boat Building Process",
+    "authors": [
+      "Dong-Kun Lee",
+      "Yong-Kuk Jeong",
+      "Jong-Gye Shin"
+    ],
+    "authors_ko": [
+      "이동건",
+      "정용국",
+      "신종계"
+    ],
+    "volume": "50",
+    "issue": "1",
+    "pages": "14-24",
+    "doi": "10.3744/snak.2013.50.1.14",
+    "source": "https://doi.org/10.3744/snak.2013.50.1.14"
+  },
+  {
+    "record_date": "2013.02",
+    "journal": "한국해양공학회지",
+    "journal_en": "Journal of Ocean Engineering and Technology",
+    "title": "시뮬레이션을 이용한 함정 운용 시나리오 검증 자동화 연구: 승조원을 고려한 Crew Messroom 운용성 검증을 중심으로",
+    "title_en": "Study on Automation for Verification of Naval Ship's Operational Scenarios using Simulation: Focusing on Crew Messroom Case",
+    "authors": [
+      "Dae-Kyun Oh",
+      "Dong-Kun Lee"
+    ],
+    "authors_ko": [
+      "오대균",
+      "이동건"
+    ],
+    "volume": "27",
+    "issue": "1",
+    "pages": "24-30",
+    "doi": "10.5574/ksoe.2013.27.1.024",
+    "source": "https://doi.org/10.5574/ksoe.2013.27.1.024"
+  },
+  {
+    "record_date": "2012.03",
+    "journal": "한국시뮬레이션학회 논문지",
+    "journal_en": "Journal of the Korea Society for Simulation",
+    "title": "이산 사건 시뮬레이션 엔진을 이용한 조선소 레이아웃의 전과정평가 적용 연구",
+    "title_en": "A Study of Life Cycle Assessment in Shipyards Layout using a Discrete Event Simulation Engine",
+    "authors": [
+      "Dong-Kun Lee",
+      "Seung-Hoon Nam",
+      "Jong-Gye Shin"
+    ],
+    "authors_ko": [
+      "이동건",
+      "남승훈",
+      "신종계"
+    ],
+    "volume": "21",
+    "issue": "1",
+    "pages": "1-8",
+    "doi": "10.9709/jkss.2012.21.1.001",
+    "source": "https://doi.org/10.9709/jkss.2012.21.1.001"
+  },
+  {
+    "record_date": "2012.03",
+    "journal": "대한기계학회 논문집 A",
+    "journal_en": "Transactions of the Korean Society of Mechanical Engineers A",
+    "title": "파워보트 협업 생산을 위한 웹기반 컨텐츠 관리 시스템 설계",
+    "title_en": "Design of a Web-Based System for Collaborative Power-Boat Manufacturing",
+    "authors": [
+      "Philippe Lee",
+      "Dong-Kun Lee",
+      "Myung-Gi Back",
+      "Dae-Kyun Oh",
+      "Yang-Ryul Choi"
+    ],
+    "authors_ko": [
+      "이필립",
+      "이동건",
+      "백명기",
+      "오대균",
+      "최양열"
+    ],
+    "volume": "36",
+    "issue": "3",
+    "pages": "265-273",
+    "doi": "10.3795/ksme-a.2012.36.3.265",
+    "source": "https://doi.org/10.3795/ksme-a.2012.36.3.265"
+  },
+  {
+    "record_date": "2010.12",
+    "journal": "한국시뮬레이션학회 논문지",
+    "journal_en": "Journal of the Korea Society for Simulation",
+    "title": "함정 Crew Mess Room 운용성 검증을 위한 혼잡도 평가 시뮬레이션 사례 연구",
+    "title_en": "A Simulation Case Study of Congestion Assessment for Validation of Naval Ship’s Operability Performance in a Crew Mess Room",
+    "authors": [
+      "Dae Kyun Oh",
+      "Dong Kun Lee"
+    ],
+    "authors_ko": [
+      "오대균",
+      "이동건"
+    ],
+    "volume": "19",
+    "issue": "4",
+    "pages": "31-41",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001509814"
+  },
+  {
+    "record_date": "2009.02",
+    "journal": "대한조선학회 논문집",
+    "journal_en": "Journal of the Society of Naval Architects of Korea",
+    "title": "시뮬레이션을 이용한 블록조립 공정 능력 분석",
+    "title_en": "A Simulation-Based Capacity Analysis of a Block-Assembly Process in Ship Production Planning",
+    "authors": [
+      "Young-Joo Song",
+      "Dong-Kun Lee",
+      "Sung-Won Choe",
+      "Jong-Hun Woo",
+      "Jong-Gye Shin"
+    ],
+    "authors_ko": [
+      "송영주",
+      "이동건",
+      "조성원",
+      "우종훈",
+      "신종계"
+    ],
+    "volume": "46",
+    "issue": "1",
+    "pages": "78-86",
+    "doi": "10.3744/snak.2009.46.1.078",
+    "source": "https://doi.org/10.3744/snak.2009.46.1.078"
+  },
+  {
+    "record_date": "2008.08",
+    "journal": "대한조선학회 논문집",
+    "journal_en": "Journal of the Society of Naval Architects of Korea",
+    "title": "시뮬레이션 기반 조선소 레이아웃 설계 시스템 개발",
+    "title_en": "A Shipyard Layout Design System by Simulation",
+    "authors": [
+      "Young-Joo Song",
+      "Dong-Kun Lee",
+      "Jong-Hun Woo",
+      "Jong-Gye Shin"
+    ],
+    "authors_ko": [
+      "송영주",
+      "이동건",
+      "우종훈",
+      "신종계"
+    ],
+    "volume": "45",
+    "issue": "4",
+    "pages": "441-454",
+    "doi": "10.3744/snak.2008.45.4.441",
+    "source": "https://doi.org/10.3744/snak.2008.45.4.441"
+  },
+  {
+    "record_date": "2008.06",
+    "journal": "한국시뮬레이션학회 논문지",
+    "journal_en": "Journal of the Korea Society for Simulation",
+    "title": "흐름생산 공정에서의 작업 대기시간을 고려한 공정 개선 상한선 도출: H사의 공정 개선 계획안 시뮬레이션 사례를 중심으로",
+    "title_en": "A Simulation Study for Evaluation of Alternative Plans and Making the Upper-limit for Improvement in Productivity of Flow-shop with Considering a Work-wait Time",
+    "authors": [
+      "Young-Joo Song",
+      "Jong-Hun Woo",
+      "Dong-Kun Lee",
+      "Jong-Gye Shin"
+    ],
+    "authors_ko": [
+      "송영주",
+      "우종훈",
+      "이동건",
+      "신종계"
+    ],
+    "volume": "17",
+    "issue": "2",
+    "pages": "63-74",
+    "source": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001249377"
+  },
+  {
+    "record_date": "2008.04",
+    "journal": "대한조선학회 논문집",
+    "journal_en": "Journal of the Society of Naval Architects of Korea",
+    "title": "시뮬레이션 기반 조선소 레이아웃 설계 프레임워크 개발",
+    "title_en": "Development of a Design Framework for Simulation Based Shipyard Layout",
+    "authors": [
+      "Young-Joo Song",
+      "Kwang-Kook Lee",
+      "Dong-Kun Lee",
+      "In-Hyuck Hwang",
+      "Jong-Hun Woo",
+      "Jong-Gye Shin"
+    ],
+    "authors_ko": [
+      "송영주",
+      "이광국",
+      "이동건",
+      "황인혁",
+      "우종훈",
+      "신종계"
+    ],
+    "volume": "45",
+    "issue": "2",
+    "pages": "202-212",
+    "doi": "10.3744/snak.2008.45.2.202",
+    "source": "https://doi.org/10.3744/snak.2008.45.2.202"
+  }
+]
