@@ -178,8 +178,8 @@
        <dd>Compare predicted coverage, overlap and blind spots across scanner positions and instrument settings.<small class="example-note">Example profiles · Leica RTC360 and BLK360, FARO Focus, Trimble X9</small></dd>
        <dt>Crane lifting and equipment transport</dt>
        <dd>Check equipment and cargo paths against the site scan for clearances and potential interference. Use airflow analysis to see how structures shelter the load from wind and compare predicted load sway and sling tension.</dd>
-       <dt>Collaborative robot welding simulation</dt>
-       <dd>Find candidate weld seams in scanned joints and review robot posture, estimated joint loads and cable motion. Replay the torch path to see how the weld bead builds up. <a href="#weld-simulation">Watch the welding simulation ↗</a></dd>
+       <dt>Collaborative robot motion planning for welding</dt>
+       <dd>Calculate the torch path and orientation along a weld seam identified from a 3D scan. Recreate the workspace to check potential interference with structures, estimated joint loads, and cable motion. <a href="#weld-simulation">Watch the welding simulation ↗</a></dd>
        <dt>Quadruped mobile scanning</dt>
        <dd>Plan a route for a scanner-equipped robot. Review predicted coverage along the route and see which areas structures obscure.</dd>
        <dt>Virtual ship block assembly</dt>
@@ -249,9 +249,9 @@
         </video>
       </figure>
       <div class="world-copy">
-        <h3 id="weld-title">Collaborative robot welding simulation</h3>
-        <p>Compare predicted weld bead width and height across welding conditions to decide which settings and sections of the joint to check first in trial welds. The simulation uses a scanned joint to show bead formation, cooling, and spatter motion.</p>
-        <small class="example-note">Suite development demo · includes slow motion</small>
+        <h3 id="weld-title">Collaborative robot motion planning for welding</h3>
+        <p>Recreate the weld joint and surrounding structures from 3D scans, then calculate the torch path and orientation within the workspace constraints. Review torch path-tracking error and potential collisions in simulation to refine robot motion before on-site trials.</p>
+        <small class="example-note">Suite development demo · simulated bead formation and spatter · includes slow motion</small>
       </div>
     </article>
     <article>
