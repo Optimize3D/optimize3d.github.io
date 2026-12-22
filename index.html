@@ -21,7 +21,7 @@
   <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/home.css?v=20261220d">
   <link rel="stylesheet" href="assets/css/showcase.css?v=2">
-  <link rel="stylesheet" href="assets/css/theme.css?v=20261220g">
+  <link rel="stylesheet" href="assets/css/theme.css?v=20261222a">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -178,8 +178,8 @@
        <dd>스캐너 위치와 장비 설정을 바꿔 가며 예상 관측 범위와 중복 구역, 사각지대를 비교합니다.<small class="example-note">장비 설정 예시 · Leica RTC360·BLK360, FARO Focus, Trimble X9</small></dd>
        <dt>크레인 인양 및 장비 반입</dt>
        <dd>장비와 화물의 이동 경로를 주변 구조물의 점군과 대조해 간격과 간섭 후보를 찾습니다. 바람 유동 해석으로 구조물에 가려진 곳의 예상 풍속을 살피고, 화물의 흔들림과 슬링 장력 추정값을 비교합니다.</dd>
-       <dt>협동로봇 용접 경로 검토</dt>
-       <dd>스캔한 접합부에서 용접선 후보를 찾고, 로봇 동작과 토치 궤적을 재생합니다. 토치 자세에 따른 관절 하중과 케이블 움직임을 검토합니다.</dd>
+       <dt>협동로봇 용접 모사</dt>
+       <dd>스캔한 접합부에서 용접선 후보를 찾고 로봇의 자세, 관절 하중, 케이블 움직임을 검토합니다. 토치 궤적을 재생하면서 비드가 쌓이는 과정도 확인합니다. <a href="#weld-simulation">용접 모사 영상 보기 ↗</a></dd>
        <dt>사족보행 로봇 이동 스캔</dt>
        <dd>스캐너를 탑재한 로봇의 이동 경로를 계산하고, 경로를 따라 예상 관측 범위와 구조물에 가리는 영역을 비교합니다.</dd>
        <dt>선박 블록 가상 조립</dt>
@@ -241,15 +241,17 @@
     <p class="world-lead">대용량 포인트클라우드에서 바닥과 구조물의 형상을 추출해 월드 모델을 만듭니다. 물리 엔진으로 로봇의 움직임을 시뮬레이션해 이동 중 주변 구조물과 충돌할 가능성을 미리 검토합니다.</p>
   </div>
   <div class="world-demos">
-    <article>
+    <article id="weld-simulation" aria-labelledby="weld-title">
       <figure>
-        <a class="world-image" href="assets/images/suite/ur5e-welding.jpg" aria-label="협동로봇 용접 시뮬레이션 화면 확대">
-          <img src="assets/images/suite/ur5e-welding.jpg" loading="lazy" decoding="async" width="1600" height="986" alt="합성 선박 블록 접합부와 용접선, UR5e 협동로봇이 표시된 Suite 시뮬레이션 화면">
-        </a>
+        <video class="weld-video" controls playsinline preload="none" poster="assets/images/suite/weld-process.jpg" width="1152" height="648" aria-label="Suite 용접 모사에서 비드 형성, 스패터의 반발과 부착, 아크 종료 후 냉각을 보여주는 영상">
+          <source src="assets/videos/suite/weld-process.mp4" type="video/mp4">
+          <a href="assets/videos/suite/weld-process.mp4">용접 모사 영상 열기</a>
+        </video>
       </figure>
       <div class="world-copy">
-        <h3>협동로봇 용접 경로 검토</h3>
-        <p>스캔한 접합부에서 용접선 후보를 찾고 토치가 이동하는 경로를 재생합니다. 로봇 자세에 따라 관절 하중과 케이블 움직임이 어떻게 달라지는지 확인합니다.</p>
+        <h3 id="weld-title">협동로봇 용접 모사</h3>
+        <p>스캔한 이음부를 따라 토치가 이동할 때 용접 비드가 쌓이는 과정과 스패터가 튀어 붙는 모습을 모사합니다. 아크가 꺼진 뒤 냉각되는 모습과 예상 비드 단면도 확인할 수 있습니다.</p>
+        <small class="example-note">Suite 개발 앱 시연 · 일부 장면 느린 재생</small>
       </div>
     </article>
     <article>
@@ -265,7 +267,7 @@
       </div>
     </article>
   </div>
-  <p class="world-note">Suite 합성 예제이며 보행과 하중은 시뮬레이션 결과입니다.<small class="example-note"><span>예시 모델 · 협동로봇 UR5e / 사족보행 로봇 Unitree Go2</span><span>물리 엔진 · MuJoCo</span></small></p>
+  <p class="world-note">사족보행 영상은 합성 환경에서의 주행과 스캔을 보여줍니다.<small class="example-note"><span>예시 모델 · 협동로봇 UR5e / 사족보행 로봇 Unitree Go2</span><span>로봇 동작 물리 엔진 · MuJoCo</span></small></p>
 </section>
 <section class="proof" id="evidence"><div class="wrap block">
   <div><p class="label">OPTLab Research</p><h2>블록 아래, <br>지지대는 어디에?</h2>

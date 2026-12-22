@@ -7,7 +7,7 @@
 
 @font-face {
   font-family: "Noto Sans KR";
-  src: url("../fonts/noto-sans-kr.woff2?v=20261220i") format("woff2");
+  src: url("../fonts/noto-sans-kr.woff2?v=20261222a") format("woff2");
   font-weight: 400 800;
   font-display: swap;
 }
@@ -242,6 +242,8 @@ body.research-page {
   aspect-ratio: 1440 / 888;
   object-fit: cover;
 }
+
+.world-demos .weld-video { object-fit: contain; }
 
 .world-copy { padding: clamp(18px, 2.4vw, 34px); }
 

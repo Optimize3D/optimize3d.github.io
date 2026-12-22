@@ -21,7 +21,7 @@
   <link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/css/home.css?v=20261220d">
   <link rel="stylesheet" href="../assets/css/showcase.css?v=2">
-  <link rel="stylesheet" href="../assets/css/theme.css?v=20261220g">
+  <link rel="stylesheet" href="../assets/css/theme.css?v=20261222a">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -178,8 +178,8 @@
        <dd>Compare predicted coverage, overlap and blind spots across scanner positions and instrument settings.<small class="example-note">Example profiles · Leica RTC360 and BLK360, FARO Focus, Trimble X9</small></dd>
        <dt>Crane lifting and equipment transport</dt>
        <dd>Check equipment and cargo paths against the site scan for clearances and potential interference. Use airflow analysis to see how structures shelter the load from wind and compare predicted load sway and sling tension.</dd>
-       <dt>Collaborative robot weld paths</dt>
-       <dd>Find a candidate weld seam in a scanned joint and replay the robot motion and torch path. Review estimated joint loads and cable motion for different torch orientations.</dd>
+       <dt>Collaborative robot welding simulation</dt>
+       <dd>Find candidate weld seams in scanned joints and review robot posture, estimated joint loads and cable motion. Replay the torch path to see how the weld bead builds up. <a href="#weld-simulation">Watch the welding simulation ↗</a></dd>
        <dt>Quadruped mobile scanning</dt>
        <dd>Plan a route for a scanner-equipped robot. Review predicted coverage along the route and see which areas structures obscure.</dd>
        <dt>Virtual ship block assembly</dt>
@@ -241,15 +241,17 @@
     <p class="world-lead">Build a world model from floors and structures captured in large point clouds. Simulate robot motion with a physics engine to check paths for potential collisions with nearby structures.</p>
   </div>
   <div class="world-demos">
-    <article>
+    <article id="weld-simulation" aria-labelledby="weld-title">
       <figure>
-        <a class="world-image" href="../assets/images/suite/ur5e-welding.jpg" aria-label="Enlarge the collaborative robot welding simulation">
-          <img src="../assets/images/suite/ur5e-welding.jpg" loading="lazy" decoding="async" width="1600" height="986" alt="Suite simulation showing a UR5e collaborative robot, weld seam, and synthetic ship block joint">
-        </a>
+        <video class="weld-video" controls playsinline preload="none" poster="../assets/images/suite/weld-process.jpg" width="1152" height="648" aria-label="Suite welding simulation showing weld bead formation, spatter rebounding and sticking, and cooling after the arc goes out">
+          <source src="../assets/videos/suite/weld-process.mp4" type="video/mp4">
+          <a href="../assets/videos/suite/weld-process.mp4">Open the welding simulation video</a>
+        </video>
       </figure>
       <div class="world-copy">
-        <h3>Collaborative robot weld paths</h3>
-        <p>Identify weld seam candidates from the scanned joint. Replay the torch path and robot posture, then review joint loads and cable motion.</p>
+        <h3 id="weld-title">Collaborative robot welding simulation</h3>
+        <p>As the torch moves along a scanned joint, Suite simulates weld bead buildup and shows how spatter rebounds and sticks. Review cooling after the arc goes out and inspect the predicted bead cross-section.</p>
+        <small class="example-note">Suite development demo · includes slow motion</small>
       </div>
     </article>
     <article>
@@ -265,7 +267,7 @@
       </div>
     </article>
   </div>
-  <p class="world-note">Captured in Suite using synthetic test scenes. Gait and load values are simulated.<small class="example-note"><span>Example models · UR5e collaborative robot / Unitree Go2 quadruped</span><span>Physics engine · MuJoCo</span></small></p>
+  <p class="world-note">The quadruped demo shows simulated movement and scanning in a synthetic environment.<small class="example-note"><span>Example models · UR5e collaborative robot / Unitree Go2 quadruped</span><span>Robot dynamics · MuJoCo</span></small></p>
 </section>
 <section class="proof" id="evidence"><div class="wrap block">
   <div><p class="label">OPTLab Research</p><h2>Where are the <br>block supports?</h2>
