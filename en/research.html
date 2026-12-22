@@ -16,8 +16,8 @@
   <meta property="og:image" content="https://optimize3d.github.io/assets/images/research/support-2026-segmentation.png">
   <link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/css/home.css?v=20261220d">
-  <link rel="stylesheet" href="../assets/css/research.css?v=20261220i">
-  <link rel="stylesheet" href="../assets/css/theme.css?v=20261220i">
+  <link rel="stylesheet" href="../assets/css/research.css?v=20261222b">
+  <link rel="stylesheet" href="../assets/css/theme.css?v=20261222b">
 </head>
 <body class="research-page">
   <a class="skip" href="#main">Skip to content</a>
@@ -38,9 +38,19 @@
   <main id="main">
     <section class="research-hero wrap" aria-labelledby="research-title">
       <div>
-        <p class="eyebrow">OPTLab Research</p>
+        <p class="eyebrow" id="lab-title">OPTLab Research</p>
         <h1 id="research-title">3D scanning and AI<br>for shipbuilding</h1>
-        <p>OPTLab at Mokpo National Maritime University in South Korea uses 3D laser scans for ship block dimensional control and LNG tank flatness measurement. We study how AI can separate structures in shipyard point clouds and identify work areas.</p>
+        <p>OPTLab at Mokpo National Maritime University in South Korea uses field scans to study ship block and cargo hold inspection, point cloud AI, reverse engineering and robotic work planning.</p>
+        <div class="research-summary" aria-label="Research evidence summary">
+          <article>
+            <strong>50+</strong>
+            <span>Academic papers</span>
+          </article>
+          <article>
+            <strong>300+</strong>
+            <span>Research presentations</span>
+          </article>
+        </div>
         <nav class="research-nav" aria-label="Research sections">
           <a href="#publications">Papers</a>
           <a href="#cases">Research cases</a>
@@ -50,120 +60,9 @@
       </div>
     </section>
 
-    <section class="research-summary wrap" aria-label="Research evidence summary">
-      <article>
-        <strong>50+</strong>
-        <span>Academic papers</span>
-      </article>
-      <article>
-        <strong>300+</strong>
-        <span>Research presentations</span>
-      </article>
-    </section>
-
-    <section class="section wrap professor-section" aria-labelledby="lab-title">
-      <div class="professor-card">
-        <div>
-          <p class="eyebrow">Research Lab</p>
-          <h2 id="lab-title">OPTLab at Mokpo National Maritime University in South Korea</h2>
-          <p>The Optimized Ship Production Technology Laboratory combines naval architecture, ocean engineering, and production management to pursue practical research in 3D scanning, point-cloud-based digital quality control, deep-learning-driven smart-yard production automation, eco-friendly small vessels, and electric propulsion platform design.</p>
-        </div>
-        <ul class="professor-list" aria-label="OPTLab research lab overview">
-          <li>Field scan data, CAD references, and inspection criteria are connected to quality decisions, reverse engineering, and process improvement data.</li>
-          <li>Point-cloud AI, production-system simulation, additive manufacturing, collaborative robotics, and Physical AI execution data are treated as one applied research stack.</li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section wrap research-section" aria-labelledby="tracks-title">
-      <div class="section-head compact">
-        <div>
-        <p class="eyebrow">Research Tracks</p>
-        <h2 id="tracks-title">Ship production research</h2>
-        <p class="lead">OPTLab research connects field scanning, point-cloud AI, quality inspection, reverse engineering, and Physical AI execution data.</p>
-        </div>
-      </div>
-      <div class="research-track-grid">
-        <article>
-          <span>01</span>
-          <h3>3D Scan &amp; Quality Control</h3>
-          <p>Deviation analysis, flatness measurement, GD&amp;T validation, and process improvement for small vessels, FRP molds, ship blocks, and LNGC cargo holds.</p>
-        </article>
-        <article>
-          <span>02</span>
-          <h3>Point Cloud AI</h3>
-          <p>Scaffolding detection in LNGC cargo holds, semantic segmentation of shipyard datasets, 3D object recognition accuracy analysis, and large-scale point-cloud reduction.</p>
-        </article>
-        <article>
-          <span>03</span>
-          <h3>Reverse Engineering &amp; DfM</h3>
-          <p>Scan-based CAD reconstruction, DfM for eco-friendly small vessels, topology optimization, and additive manufacturing for outfitting parts and jigs.</p>
-        </article>
-        <article>
-          <span>04</span>
-          <h3>Robot &amp; Physical AI</h3>
-          <p>Collaborative robot paths, collision checks, 3D vision conditions, weld-line extraction, and transport workability in point-cloud ship block environments.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="cases" class="section wrap achievement-section" aria-labelledby="cases-title">
-      <div class="section-head compact">
-        <div>
-        <p class="eyebrow">Representative Cases</p>
-        <h2 id="cases-title">Shipyard applications</h2>
-        </div>
-      </div>
-      <div class="case-list">
-        <article class="case-verification" id="ship-block-verification">
-          <time datetime="2026">2026</time>
-          <h3>Applicability verification of object detection and segmentation for large ship blocks</h3>
-          <p>Research commissioned by Samsung Heavy Industries to verify the field applicability of object detection and segmentation in large ship-block point clouds, connecting dataset preparation, AI model application, and result visualization.</p>
-          <span>ship block / object detection / semantic segmentation</span>
-        </article>
-        <article>
-          <time>2016-2021</time>
-          <h3>3D scanning and deviation analysis for small vessels and FRP molds</h3>
-          <p>Field data from small vessel builders and mold manufacturers was used to validate dimensional control and process improvement opportunities.</p>
-          <span>3D scanning / deviation map / mold quality</span>
-        </article>
-        <article>
-          <time>2020-2021</time>
-          <h3>3D point-cloud object detection for LNGC cargo holds</h3>
-          <p>For HD Hyundai Samho LNGC cargo-hold flatness measurement, deep-learning point-cloud processing and post-processing were applied to detect and separate unnecessary scaffolding systems.</p>
-          <span>object detection / segmentation / quality inspection</span>
-        </article>
-        <article id="virtual-assembly">
-          <time>2021-2022</time>
-          <h3>Ship block virtual assembly and GD&amp;T validation</h3>
-          <p>Daehan Shipbuilding ship blocks were laser-scanned to build digital models, virtual alignment workflows, assembly deviation checks, and design accuracy reviews.</p>
-          <span>block scanning / virtual assembly / GD&amp;T</span>
-        </article>
-        <article>
-          <time>2024-2026</time>
-          <h3>Shipyard 3D deep-learning datasets and spatial post-processing</h3>
-          <p>Research expanded into semantic segmentation, FPFH and TDA feature enhancement, large-scale point-cloud reduction, and support installation accuracy checks.</p>
-          <span>dataset / semantic segmentation / spatial post-processing</span>
-        </article>
-        <article id="cargo-hold">
-          <time>2025</time>
-          <h3>Deep-learning spatial recognition automation module for container ship cargo holds</h3>
-          <p>For HD Hyundai Samho container ship cargo holds, a module concept was applied to recognize structures and working spaces in 3D point clouds, organizing object segmentation, spatial relationships, and inspection or work criteria into automation-ready data.</p>
-          <span>container cargo hold / spatial recognition / automation module</span>
-        </article>
-        <article id="robot-workability">
-          <time>2025-2026</time>
-          <h3>Physical AI-based collaborative robot workability and weld-line extraction</h3>
-          <p>Ship-block point clouds, 3D vision sensors, and 3D-printed test pieces were connected to validate robot paths, collision checks, and weld-line or surface extraction data.</p>
-          <span>physical AI / robot path / 3D vision / weld-line extraction</span>
-        </article>
-      </div>
-    </section>
-
     <section id="publications" class="section wrap publication-section" aria-labelledby="publications-title">
       <div class="section-head compact">
         <div>
-        <p class="eyebrow">Academic Papers</p>
         <h2 id="publications-title">Selected Publications</h2>
         </div>
       </div>
@@ -388,6 +287,51 @@
         </div>
       </details>
       <!-- End publications -->
+    </section>
+
+    <section id="cases" class="section wrap achievement-section" aria-labelledby="cases-title">
+      <div class="section-head compact">
+        <div>
+        <h2 id="cases-title">Shipyard applications</h2>
+        </div>
+      </div>
+      <div class="case-list">
+        <article class="case-verification" id="ship-block-verification">
+          <time datetime="2026">2026</time>
+          <h3>Applicability verification of object detection and segmentation for large ship blocks</h3>
+          <p>Research commissioned by Samsung Heavy Industries to verify the field applicability of object detection and segmentation in large ship-block point clouds, connecting dataset preparation, AI model application, and result visualization.</p>
+        </article>
+        <article>
+          <time>2016-2021</time>
+          <h3>3D scanning and deviation analysis for small vessels and FRP molds</h3>
+          <p>Field data from small vessel builders and mold manufacturers was used to validate dimensional control and process improvement opportunities.</p>
+        </article>
+        <article>
+          <time>2020-2021</time>
+          <h3>3D point-cloud object detection for LNGC cargo holds</h3>
+          <p>For HD Hyundai Samho LNGC cargo-hold flatness measurement, deep-learning point-cloud processing and post-processing were applied to detect and separate unnecessary scaffolding systems.</p>
+        </article>
+        <article id="virtual-assembly">
+          <time>2021-2022</time>
+          <h3>Ship block virtual assembly and GD&amp;T validation</h3>
+          <p>Daehan Shipbuilding ship blocks were laser-scanned to build digital models, virtual alignment workflows, assembly deviation checks, and design accuracy reviews.</p>
+        </article>
+        <article>
+          <time>2024-2026</time>
+          <h3>Shipyard 3D deep-learning datasets and spatial post-processing</h3>
+          <p>Research expanded into semantic segmentation, FPFH and TDA feature enhancement, large-scale point-cloud reduction, and support installation accuracy checks.</p>
+        </article>
+        <article id="cargo-hold">
+          <time>2025</time>
+          <h3>Deep-learning spatial recognition automation module for container ship cargo holds</h3>
+          <p>For HD Hyundai Samho container ship cargo holds, a module concept was applied to recognize structures and working spaces in 3D point clouds, organizing object segmentation, spatial relationships, and inspection or work criteria into automation-ready data.</p>
+        </article>
+        <article id="robot-workability">
+          <time>2025-2026</time>
+          <h3>Physical AI-based collaborative robot workability and weld-line extraction</h3>
+          <p>Ship-block point clouds, 3D vision sensors, and 3D-printed test pieces were connected to validate robot paths, collision checks, and weld-line or surface extraction data.</p>
+        </article>
+      </div>
     </section>
 
     <section class="section wrap activity-section" id="research-activities" aria-labelledby="activities-title">

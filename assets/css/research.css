@@ -85,8 +85,28 @@ html:lang(en) .activity-group{word-break:normal}
 
 /* Research index and publication cards. The original figures retain their background. */
 .research-page .research-hero {
-  padding-block: clamp(50px, 7vw, 106px) clamp(32px, 4.2vw, 58px);
+  padding-block: clamp(34px, 5vw, 72px) clamp(26px, 3.2vw, 44px);
 }
+
+.research-hero .research-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 24px;
+  padding: 16px 0 0;
+}
+
+.research-hero .research-summary article {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  padding: 0;
+  background: transparent;
+}
+
+.research-hero .research-summary strong { font-size: 19px; }
+.research-hero .research-summary span { margin-top: 0; }
+
+.research-page #publications { padding-top: clamp(34px, 5vw, 70px); }
 
 .research-nav {
   display: flex;

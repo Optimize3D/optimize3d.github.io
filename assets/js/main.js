@@ -56,15 +56,17 @@
   form.addEventListener('submit', event => {
     event.preventDefault();
     const fields = new FormData(form);
-    const value = key => fields.getAll(key).map(text => text.trim()).filter(Boolean).join(' / ');
-    const subject = '[Optimize3D] ' + value('category') + ' — ' + value('company');
-    const labels = english
-      ? ['Inquiry', 'Organization', 'Name', 'Phone', 'Email', 'Available data', 'Challenges']
-      : ['문의 분야', '소속', '이름', '연락처', '이메일', '보유 데이터', '해결 과제'];
-    const keys = ['category', 'company', 'name', 'phone', 'email', 'owned-data', 'challenge'];
-    const lines = keys.map((key, i) => value(key) ? labels[i] + ': ' + value(key) : '').filter(Boolean);
-    lines.push('', value('details'));
-    location.href = recipient + '?subject=' + encodeURIComponent(subject) +
-      '&body=' + encodeURIComponent(lines.join('\r\n'));
+    const value = key => fields.get(key).trim();
+    const subject = "[Optimize3D] " + (english ? "Inquiry" : "기술 협력 문의");
+    const sender = english ? "Name and organization" : "이름 및 소속";
+    const email = english ? "Email" : "이메일";
+    const body = [
+      sender + ": " + value("name"),
+      email + ": " + value("email"),
+      "",
+      value("details")
+    ].join("\r\n");
+    location.href = recipient + "?subject=" + encodeURIComponent(subject) +
+      "&body=" + encodeURIComponent(body);
   });
 })();

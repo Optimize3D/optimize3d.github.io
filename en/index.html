@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Point Cloud Software for Shipbuilding &amp; Engineering | Optimize3D</title>
-  <meta name="description" content="Stream large, high-density industrial scans and segment shipyard point clouds.">
+  <meta name="description" content="Software for high-density 3D scans in shipbuilding and engineering. Explore Optree streaming, Suite’s 15 billion-point local LOD, 3D segmentation, spatial reasoning and robot simulation.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://optimize3d.github.io/en/">
   <link rel="alternate" hreflang="ko" href="https://optimize3d.github.io/">
@@ -13,15 +13,15 @@
   <meta property="og:type" content="website">
   <meta property="og:locale" content="en_US">
   <meta property="og:title" content="Point Cloud Software for Shipbuilding &amp; Engineering | Optimize3D">
-  <meta property="og:description" content="Stream large, high-density industrial scans and segment shipyard point clouds.">
+  <meta property="og:description" content="Software for high-density 3D scans in shipbuilding and engineering. Explore Optree streaming, Suite’s 15 billion-point local LOD, 3D segmentation, spatial reasoning and robot simulation.">
   <meta property="og:url" content="https://optimize3d.github.io/en/">
   <meta property="og:image" content="https://optimize3d.github.io/assets/images/research/support-2026-segmentation.png">
   <meta property="og:image:alt" content="AI segmentation of a ship block and its supports">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/css/home.css?v=20261220d">
-  <link rel="stylesheet" href="../assets/css/showcase.css?v=2">
-  <link rel="stylesheet" href="../assets/css/theme.css?v=20261222a">
+  <link rel="stylesheet" href="../assets/css/showcase.css?v=20261222b">
+  <link rel="stylesheet" href="../assets/css/theme.css?v=20261222b">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -68,8 +68,8 @@
   <div class="story-top wrap">
    <p class="kicker">SHIPBUILDING &amp; ENGINEERING <b>/</b> POINT CLOUDS</p>
    <h1 id="hero-title">Billions of points.<br><em>First view in seconds.</em></h1>
-   <p class="subline">Optree streams large, high-density industrial 3D scans to your browser, starting with the area in view.</p>
-   <div class="jump"><a href="#software">See how it works <span>↓</span></a><small>Preprocessed scans</small></div>
+   <p class="subline">Optree, our in-house engine, streams high-density industrial scans to the web, starting with the area in view.</p>
+   <div class="jump"><a href="#software">See how it works <span>↓</span></a><small>Preprocessed scans · timing varies by network and device</small></div>
   </div>
   <div class="scene" data-source="../assets/data/golden-gate/">
    <img class="backup" src="../assets/images/software/golden-view.webp" alt="Golden Gate Bridge in public LiDAR data">
@@ -78,8 +78,8 @@
    <div class="pin" hidden></div>
   </div>
   <div class="wrap alternate" hidden>
-   <div data-stage="1"><p class="kicker">02 <b>/</b> LEVEL OF DETAIL</p><h2>More detail <br>as you move in.</h2><p>Zoom in to load more points and see the edges of narrow components.</p></div>
-   <div data-stage="2"><p class="kicker">03 <b>/</b> SOURCE POINT</p><h2>Trace a single point.</h2><p>Select a point to inspect its local coordinates and source.</p></div>
+   <div data-stage="1"><p class="kicker">Level of detail</p><h2>More detail <br>as you move in.</h2><p>Zoom in to load more points and see the edges of narrow components.</p></div>
+   <div data-stage="2"><p class="kicker">Point provenance</p><h2>Trace a single point.</h2><p>Select a point to inspect its local coordinates and source.</p></div>
   </div>
   <div class="point-report" hidden>
    <button class="dismiss" aria-label="Clear selection">×</button>
@@ -87,7 +87,7 @@
    <a href="#local-search">See it in Local Search ↗</a>
   </div>
   <div class="wrap controls">
-   <div class="credit" data-nosnippet><strong>Public LiDAR sample</strong><span>Golden Gate Bridge · <a href="https://registry.opendata.aws/usgs-lidar/" target="_blank" rel="noopener">USGS 3DEP ↗</a></span></div>
+   <div class="credit" data-nosnippet><strong>Interactive public LiDAR sample</strong><span>Golden Gate Bridge · <a href="https://registry.opendata.aws/usgs-lidar/" target="_blank" rel="noopener">USGS 3DEP ↗</a></span></div>
    <div class="waypoints" hidden aria-label="Bridge viewpoints" role="group">
     <button aria-pressed="true">Overview</button><button aria-pressed="false">Detail</button><button aria-pressed="false">Point</button>
    </div>
@@ -96,196 +96,150 @@
   <div class="progress"></div>
  </div>
 </section>
-<section id="software" class="wrap block tech" aria-labelledby="suite-title">
- <p class="label">Software</p>
- <h2 id="suite-title">Large-scale point cloud processing</h2>
- <div class="product-switch" role="group" aria-label="Choose software" hidden>
-  <button aria-controls="optree" aria-pressed="true">Optree<small>Web streaming</small></button>
-  <button aria-controls="suite" aria-pressed="false">Suite<small>15B-point LOD</small></button>
-  <button aria-controls="local-search" aria-pressed="false">Local Search<small>Source tracing</small></button>
- </div>
-<details open class="sw" id="optree"><summary id="optree-title"><span><small class="product">Optree · LOD Platform</small><span>Review large scans in a browser</span></span></summary>
-   <div class="product-view">
-    <div class="copy">
-     <h3>See the big picture <br>first.</h3>
-     <p>Open scans containing billions to tens of billions of points on a PC, tablet or phone. Optree streams an overview in seconds, then sends finer detail as you zoom in.</p>
-     <details class="condition"><summary>Streaming conditions</summary><p>Timing starts after E57 or PLY preparation and varies by network and device. The interactive scene loads a subset of public LiDAR in stages. The recording shows the Optree server streaming 1.27 million points from the public dataset.</p></details>
-     <a class="more" hidden href="#explore">Explore the point cloud ↗</a>
-    </div><figure class="software-demo">
-     <video controls playsinline preload="none" poster="../assets/images/software/golden-optree.jpg" width="1440" height="888" aria-label="Optree viewer recording of the Golden Gate Bridge and its north tower">
-       <source src="../assets/videos/software/golden-optree.mp4" type="video/mp4">
-       <a href="../assets/videos/software/golden-optree.mp4">Open the Optree streaming video</a>
-     </video>
-     <figcaption>Progressive zoom · 1.27 million points · Optree recording</figcaption>
-   </figure></div></details>
-<details class="sw" id="suite">
-   <summary><span><small class="product">Point Cloud Suite</small><span>Real-time local LOD for 15 billion points</span></span></summary>
-   <div class="product-view">
-    <div class="copy">
-     <h3>Local LOD for <br>15 billion points.</h3>
-     <p>Zoom from a citywide view to individual streets and buildings. Suite adjusts point density in real time as you move.</p>
-     <details class="condition"><summary>Test scope</summary><p>In a read-only Mac test, Suite switched between an overview and two detailed areas of a Greater Toronto Area survey with 15.02 billion points across 543 COPC tiles. The overview displayed 24.8 million points.</p></details>
-     <a class="more" href="#suite-more">Explore Suite ↗</a>
-     <a class="more world-link" href="#world-model">See robot simulations ↗</a>
-    </div><div class="showreel">
-      <div class="shots">
-       <figure><a href="../assets/images/suite/city-atlas.png" target="_blank" rel="noopener"><img src="../assets/images/suite/city-atlas.png" loading="lazy" width="2360" height="1184" alt="Greater Toronto Area · Overview"></a><figcaption>Citywide overview · Real-time LOD</figcaption></figure>
-       <figure><a href="../assets/images/suite/city-detail.png" target="_blank" rel="noopener"><img src="../assets/images/suite/city-detail.png" loading="lazy" width="1760" height="1266" alt="Greater Toronto Area · Detail"></a><figcaption>Zoom in to inspect streets and buildings</figcaption></figure>
-       <figure>
-         <a href="../assets/images/suite/scanner-placement.jpg" aria-label="Enlarge the laser scanner placement screenshot">
-           <img src="../assets/images/suite/scanner-placement.jpg" loading="lazy" decoding="async" width="1600" height="986" alt="Suite shows two virtual scanner stations and their overlapping coverage in a synthetic worksite">
-         </a>
-         <figcaption>Laser scanner placement</figcaption>
-       </figure>
-       <figure class="suite-demo-wide">
-         <video controls playsinline preload="none" poster="../assets/images/suite/crane-airflow.jpg" width="1440" height="888" aria-label="Suite recording of a jib crane moving a load as wind arrows and a wind speed cross-section change in a synthetic worksite">
-           <source src="../assets/videos/suite/crane-airflow.mp4" type="video/mp4">
-           <a href="../assets/videos/suite/crane-airflow.mp4">Open the crane lifting and airflow video</a>
-         </video>
-         <figcaption>Crane lifting and airflow analysis <a class="suite-still" href="../assets/images/suite/crane-airflow.jpg" aria-label="Enlarge the crane lifting and airflow screenshot">Enlarge still ↗</a></figcaption>
-       </figure></div>
-    <div class="gallery-nav" hidden><button aria-label="Previous view">←</button><output>1 / 4</output><button aria-label="Next view">→</button></div>
-    <small class="gta"><a href="https://open.canada.ca/data/en/dataset/7069387e-9986-4297-9f55-0288e9676947" target="_blank" rel="noopener">Greater Toronto Area · CanElevation · GTA 2023 ↗</a><br>Contains information licensed under the <a href="https://open.canada.ca/en/open-government-licence-canada/" target="_blank" rel="noopener">Open Government Licence – Canada.</a></small>
-    <small class="simulation">Suite recordings and screenshots · Synthetic simulation examples</small></div></div>
-    <div class="suite-focus">
-     <div><b>OPT</b><p>Our lossless format reduces storage while retaining coordinates, attributes and source IDs.</p></div>
-     <div><b>3D Gaussian Splatting</b><p>Generate a 3D Gaussian scene from overlapping photos and explore the space from new viewpoints.</p></div>
-    </div>
-    <details class="suite-more" id="suite-more"><summary>Scanner input · OPT test · AI editing · Simulation</summary>
-    <div><div class="suite-ingest">
-     <h3>Open files from your scanner</h3>
-     <p>Open E57 scan files directly in Suite, including files exported from scanner software. Suite also opens PLY and PCD point clouds.</p>
-     <p><strong>Raw scan preview from USB <small>In development</small></strong> Select the folder copied from the scanner’s USB drive to preview a scan from one setup in 3D before exporting to E57.</p>
-     <small class="example-note">Target scanner · Leica RTC360</small>
-   </div>
-   <div class="suite-opt">
-     <h3>OPT (.opt) lossless point cloud format</h3>
-     <p>OPT compressed a working PLY with about 365 million points <strong>from 43.8 GB to 4.1 GB, a reduction of about 91%.</strong> It preserves coordinates, attributes, labels and original point IDs, and its built-in spatial index lets Suite read regions directly.</p>
-     <small>In this Suite test on a Mac, OPT restored the working PLY byte for byte.</small>
-   </div>
-   <div class="suite-features">
-     <h3>AI-assisted point cloud editing</h3>
-     <dl>
-       <dt>Interactive 3D segmentation</dt>
-       <dd>Mark points to include or exclude in an RGB PLY or E57 scan. Review the proposed selection and optionally compare it with a second segmentation mask before editing.<small class="example-note">Comparison model · SAM 3</small></dd>
-       <dt>AI label suggestions <small>Experimental</small></dt>
-       <dd>Generate label suggestions for unassigned points in a PLY scan. Check the component boundaries against the original points from several viewpoints, then apply the suggestions you select.</dd>
-     </dl>
-     <h3>3D simulation and virtual assembly</h3>
-     <p><a href="#world-model">Physics-based robot simulation ↗</a></p>
-     <dl>
-       <dt>Laser scanner placement</dt>
-       <dd>Compare predicted coverage, overlap and blind spots across scanner positions and instrument settings.<small class="example-note">Example profiles · Leica RTC360 and BLK360, FARO Focus, Trimble X9</small></dd>
-       <dt>Crane lifting and equipment transport</dt>
-       <dd>Check equipment and cargo paths against the site scan for clearances and potential interference. Use airflow analysis to see how structures shelter the load from wind and compare predicted load sway and sling tension.</dd>
-       <dt>Collaborative robot motion planning for welding</dt>
-       <dd>Calculate the torch path and orientation along a weld seam identified from a 3D scan. Recreate the workspace to check potential interference with structures, estimated joint loads, and cable motion. <a href="#weld-simulation">Watch the welding simulation ↗</a></dd>
-       <dt>Quadruped mobile scanning</dt>
-       <dd>Plan a route for a scanner-equipped robot. Review predicted coverage along the route and see which areas structures obscure.</dd>
-       <dt>Virtual ship block assembly</dt>
-       <dd>Compare two mating block faces in a projected drawing and the original 3D point cloud. Review plate offsets, joint gaps and differences in pipe position.</dd>
-     </dl>
-     <a href="#contact">Discuss a Suite application <span aria-hidden="true">↗</span></a>
-   </div></div></details></details>
-<details class="sw" id="local-search"><summary><span><small class="product">Local Search</small><span>Find candidate parts from words or images</span></span></summary>
-   <div class="product-view">
-    <div class="copy">
-     <h3>Find a part. <br>Check the source.</h3>
-     <p>Search by word or image and check each match against the original point cloud. In the video, a ring marks a candidate location for “column”.</p>
-     <details class="condition"><summary>Search evidence</summary><p>The ring identifies row 167993 in North-Tower.ply, a reference point for a candidate. The component still needs review. Labeled PLY files also support searches by part name or design image.</p></details>
-     <a class="more" hidden href="#point">Inspect the same point ↗</a>
-    </div><figure class="software-demo">
-     <video controls playsinline preload="none" poster="../assets/images/software/golden-search.jpg" width="1440" height="888" aria-label="Local Search recording of a column search on the north tower with a ring on a candidate location">
-       <source src="../assets/videos/software/golden-search.mp4" type="video/mp4">
-       <a href="../assets/videos/software/golden-search.mp4">Open the Local Search video</a>
-     </video>
-     <figcaption>Component search and source coordinates · Local Search recording</figcaption>
-   </figure></div></details>
+<section id="software" class="wrap block engine" aria-labelledby="suite-title">
+  <h2 id="suite-title">Large-scale point cloud engine</h2>
+  <div class="engine-grid">
+    <article id="optree">
+      <h3 id="optree-title">Optree</h3>
+      <p class="engine-callout">Review large point clouds in a browser</p>
+      <p>Review the full scene on a PC, tablet or phone without downloading the entire scan. Zoom in to load finer detail for the area you need.</p>
+      <details class="media-details">
+        <summary>Streaming demo and conditions</summary>
+        <div class="detail-content">
+          <p>Time to first view starts after E57 or PLY preparation. The interactive scene above loads a subset of public LiDAR in stages. The recording below shows Optree streaming 1.27 million points from the public dataset.</p>
+          <figure class="software-demo">
+            <video controls playsinline preload="none" poster="../assets/images/software/golden-optree.jpg" width="1440" height="888" aria-label="Optree viewer recording of the Golden Gate Bridge and its north tower">
+              <source src="../assets/videos/software/golden-optree.mp4" type="video/mp4">
+              <a href="../assets/videos/software/golden-optree.mp4">Open the Optree streaming video</a>
+            </video>
+            <figcaption>Progressive zoom</figcaption>
+          </figure>
+        </div>
+      </details>
+    </article>
+    <article id="suite">
+      <h3>Point Cloud Suite</h3>
+      <p class="engine-callout">Real-time local LOD for 15 billion points</p>
+      <p>We tested citywide views and detailed zoom on public LiDAR from Greater Toronto. In a separate test, our OPT format compressed a 43.8 GB working PLY to 4.1 GB losslessly.</p>
+      <details class="media-details">
+        <summary>15 billion-point LOD and OPT test</summary>
+        <div class="detail-content">
+          <p>On a Mac, Suite opened 543 COPC tiles containing 15.02 billion points and switched between the overview and two detailed areas. The overview displayed about 24.8 million points.</p>
+          <div class="detail-media">
+            <figure><a href="../assets/images/suite/city-atlas.png" target="_blank" rel="noopener"><img src="../assets/images/suite/city-atlas.png" loading="lazy" width="2360" height="1184" alt="Greater Toronto Area · Overview"></a><figcaption>Citywide overview · Real-time LOD</figcaption></figure>
+            <figure><a href="../assets/images/suite/city-detail.png" target="_blank" rel="noopener"><img src="../assets/images/suite/city-detail.png" loading="lazy" width="1760" height="1266" alt="Greater Toronto Area · Detail"></a><figcaption>Zoom in to inspect streets and buildings</figcaption></figure>
+          </div>
+          <small class="example-note"><a href="https://open.canada.ca/data/en/dataset/7069387e-9986-4297-9f55-0288e9676947" target="_blank" rel="noopener">Greater Toronto Area · CanElevation · GTA 2023 ↗</a><br>Contains information licensed under the <a href="https://open.canada.ca/en/open-government-licence-canada/" target="_blank" rel="noopener">Open Government Licence – Canada.</a></small>
+          <p>The OPT test used roughly 365 million points and restored the source PLY byte for byte. The embedded spatial index supports reads by region.</p>
+        </div>
+      </details>
+      <details class="media-details" id="suite-more">
+        <summary>More Suite features</summary>
+        <div class="detail-content">
+          <ul>
+            <li>E57, PLY and PCD import. Direct preview from Leica RTC360 USB data is in development.</li>
+            <li>Generate 3D Gaussian Splatting scenes from photographs.</li>
+            <li>Interactive 3D segmentation and experimental AI label suggestions.</li>
+            <li>Scanner placement, crane lift and airflow review, and virtual ship block fit-up.</li>
+          </ul>
+          <a class="more" href="#weld-simulation">See weld motion planning ↗</a>
+          <details class="media-details">
+            <summary>Scanner placement and crane demos</summary>
+            <div class="detail-content detail-media">
+              <figure>
+                <a href="../assets/images/suite/scanner-placement.jpg" aria-label="Enlarge the laser scanner placement screenshot">
+                  <img src="../assets/images/suite/scanner-placement.jpg" loading="lazy" decoding="async" width="1600" height="986" alt="Suite shows two virtual scanner stations and their overlapping coverage in a synthetic worksite">
+                </a>
+                <figcaption>Laser scanner placement</figcaption>
+              </figure>
+              <figure class="software-demo">
+                <video controls playsinline preload="none" poster="../assets/images/suite/crane-airflow.jpg" width="1440" height="888" aria-label="Suite recording of a jib crane moving a load as wind arrows and a wind speed cross-section change in a synthetic worksite">
+                  <source src="../assets/videos/suite/crane-airflow.mp4" type="video/mp4">
+                  <a href="../assets/videos/suite/crane-airflow.mp4">Open the crane lifting and airflow video</a>
+                </video>
+                <figcaption>Crane lifting and airflow analysis <a class="suite-still" href="../assets/images/suite/crane-airflow.jpg" aria-label="Enlarge the crane lifting and airflow screenshot">Enlarge still ↗</a></figcaption>
+              </figure>
+              <p class="example-note">Suite recording · synthetic environment</p>
+            </div>
+          </details>
+        </div>
+      </details>
+    </article>
+  </div>
 </section>
-<section class="intelligence wrap block" id="core-technology" aria-labelledby="intelligence-title">
-  <p class="label">Core technology</p>
-  <h2 id="intelligence-title">Separate components and<br>understand their spatial relationships.</h2>
-  <div class="world-demos">
-    <article>
-      <figure>
-        <a class="world-image" href="../assets/images/suite/interactive-segmentation.jpg" aria-label="Enlarge the Suite 3D segmentation screenshot">
-          <img src="../assets/images/suite/interactive-segmentation.jpg" loading="lazy" decoding="async" width="1600" height="986" alt="Suite highlights the proposed 3D segmentation of a cylindrical component in green in a synthetic example">
-        </a>
-      </figure>
-      <div class="world-copy">
-        <span class="world-model-code">Point Cloud Suite</span>
-        <h3>3D point cloud segmentation</h3>
-        <p>Separate components in a point cloud using selected positions and geometry. Check each result against the original points before editing or measuring it.</p>
-        <a class="more" href="#evidence">Compare the ship block segmentation ↗</a>
+<section class="wrap block spatial" id="core-technology" aria-labelledby="intelligence-title">
+  <h2 id="intelligence-title">3D segmentation and spatial reasoning</h2>
+  <div class="spatial-evidence" id="evidence">
+    <div>
+      <h3>Ship block support inspection</h3>
+      <p>Our research separated supports from the ground in a ship block scan to calculate each support’s center and installed height.</p>
+    </div>
+    <figure>
+      <div class="figurehead"><span>Original scan</span><span>AI segmentation</span></div>
+      <div class="compare">
+        <img width="945" height="375" loading="lazy" alt="Original point cloud of a ship block" src="../assets/images/research/support-2026-scan.png">
+        <img width="945" height="375" loading="lazy" class="pred" alt="AI segmentation of a ship block and its supports" src="../assets/images/research/support-2026-segmentation.png">
+        <i class="track" aria-hidden="true"></i><input type="range" aria-label="Compare the scan and AI segmentation" min="0" max="100" value="49">
       </div>
-    </article>
-    <article>
-      <figure>
-        <a class="world-image" href="#local-search" aria-label="Watch the component search video">
-          <img src="../assets/images/software/golden-search.jpg" loading="lazy" decoding="async" width="1440" height="888" alt="Local Search identifies a column candidate in the Golden Gate Bridge scan and shows its source coordinates">
-        </a>
-      </figure>
-      <div class="world-copy">
-        <span class="world-model-code">Local Search</span>
-        <h3>Spatial reasoning</h3>
-        <p>Use point coordinates and geometry to infer component candidates and their relationship to nearby structures. Search by shape and surroundings, then review the source coordinates and observations behind each match.</p>
-        <a class="more" href="#local-search">Watch the source location lookup ↗</a>
+      <figcaption><span>OPTLab ship block support study</span><a class="paper" href="research.html#paper-support-2026">Read the paper ↗</a></figcaption>
+    </figure>
+  </div>
+  <div class="spatial-search" id="local-search">
+    <div>
+      <h3>Local Search</h3>
+      <p>Narrow down component candidates by shape and their spatial relationship to nearby structures. Check each match against its source coordinates.</p>
+    </div>
+    <details class="media-details">
+      <summary>Component search demo</summary>
+      <div class="detail-content">
+        <figure class="software-demo">
+          <video controls playsinline preload="none" poster="../assets/images/software/golden-search.jpg" width="1440" height="888" aria-label="Local Search recording of a column search on the north tower with a ring on a candidate location">
+            <source src="../assets/videos/software/golden-search.mp4" type="video/mp4">
+            <a href="../assets/videos/software/golden-search.mp4">Open the Local Search video</a>
+          </video>
+          <figcaption>Component search and source coordinates · Local Search recording</figcaption>
+        </figure>
+        <p class="example-note">The ring marks a reference point for the candidate. Labeled PLY supports search by component name or image.</p>
+        <a class="more" hidden href="#point">Inspect the same point in 3D ↗</a>
       </div>
-    </article>
+    </details>
   </div>
 </section>
 <section class="world wrap block" id="world-model" aria-labelledby="world-title">
-  <div class="world-intro">
-    <p class="label">Suite · World Model Simulation</p>
-    <h2 id="world-title">Simulate robot motion<br>in a scanned environment.</h2>
-    <p class="world-lead">Build a world model from floors and structures captured in large point clouds. Simulate robot motion with a physics engine to check paths for potential collisions with nearby structures.</p>
-  </div>
-  <div class="world-demos">
-    <article id="weld-simulation" aria-labelledby="weld-title">
-      <figure>
-        <video class="weld-video" controls playsinline preload="none" poster="../assets/images/suite/weld-process.jpg" width="1152" height="648" aria-label="Suite welding simulation showing weld bead formation, spatter rebounding and sticking, and cooling after the arc goes out">
-          <source src="../assets/videos/suite/weld-process.mp4" type="video/mp4">
-          <a href="../assets/videos/suite/weld-process.mp4">Open the welding simulation video</a>
-        </video>
-      </figure>
-      <div class="world-copy">
-        <h3 id="weld-title">Collaborative robot motion planning for welding</h3>
-        <p>Recreate the weld joint and surrounding structures from 3D scans, then calculate the torch path and orientation within the workspace constraints. Review torch path-tracking error and potential collisions in simulation to refine robot motion before on-site trials.</p>
-        <small class="example-note">Suite development demo · simulated bead formation and spatter · includes slow motion</small>
-      </div>
-    </article>
-    <article>
+  <h2 id="world-title">Physics-based robot simulation</h2>
+  <article id="weld-simulation" class="motion-demo" aria-labelledby="weld-title">
+    <div>
+      <h3 id="weld-title">Collaborative robot motion planning for welding</h3>
+      <p>Build a world model of the weld joint and surrounding structures from 3D scans to calculate the torch path and orientation. Check path-tracking error and potential interference in simulation to refine the motion before on-site trials.</p>
+    </div>
+    <figure>
+      <video class="weld-video" controls playsinline preload="none" poster="../assets/images/suite/weld-process.jpg" width="1152" height="648" aria-label="Suite welding simulation showing weld bead formation, spatter rebounding and sticking, and cooling after the arc goes out">
+        <source src="../assets/videos/suite/weld-process.mp4" type="video/mp4">
+        <a href="../assets/videos/suite/weld-process.mp4">Open the welding simulation video</a>
+      </video>
+      <figcaption>Suite development demo · simulated bead formation and spatter</figcaption>
+    </figure>
+  </article>
+  <details class="media-details secondary-demo">
+    <summary>Quadruped mobile scanning</summary>
+    <div class="detail-content">
+      <p>Compare predicted scan coverage and blind spots along the robot’s route.</p>
       <figure>
         <video controls playsinline preload="none" poster="../assets/images/suite/go2-mobile-scanning.jpg" width="1440" height="888" aria-label="Suite recording of the Go2 quadruped walking and showing predicted sensor coverage">
           <source src="../assets/videos/suite/go2-mobile-scanning.mp4" type="video/mp4">
           <a href="../assets/videos/suite/go2-mobile-scanning.mp4">Open the quadruped scanning video</a>
         </video>
+        <figcaption>Suite demo · synthetic environment</figcaption>
       </figure>
-      <div class="world-copy">
-        <h3>Quadruped mobile scanning</h3>
-        <p>Review the route and gait of a scanner-equipped robot. Compare predicted sensor coverage along the route with areas occluded by structures.</p>
-      </div>
-    </article>
-  </div>
-  <p class="world-note">The quadruped demo shows simulated movement and scanning in a synthetic environment.<small class="example-note"><span>Example models · UR5e collaborative robot / Unitree Go2 quadruped</span><span>Robot dynamics · MuJoCo</span></small></p>
+    </div>
+  </details>
+  <details class="media-details technical-note">
+    <summary>Simulation setup</summary>
+    <p class="example-note">Suite · MuJoCo · UR5e and Unitree Go2 models. The welding recording includes slow motion.</p>
+  </details>
 </section>
-<section class="proof" id="evidence"><div class="wrap block">
-  <div><p class="label">OPTLab Research</p><h2>Where are the <br>block supports?</h2>
-  <p>Our research separates supports from the ground in ship block scans to estimate the center and height of each support.</p>
-  <a class="more" href="research.html#publications">Explore shipbuilding research ↗</a></div>
-  <figure>
-  <div class="figurehead"><span>Original scan</span><span>AI segmentation</span></div>
-  <div class="compare">
-    <img width="945" height="375" loading="lazy" alt="Original point cloud of a ship block" src="../assets/images/research/support-2026-scan.png">
-    <img width="945" height="375" loading="lazy" class="pred" alt="AI segmentation of a ship block and its supports" src="../assets/images/research/support-2026-segmentation.png">
-    <i class="track" aria-hidden="true"></i><input type="range" aria-label="Compare the scan and AI segmentation" min="0" max="100" value="49">
-  </div>
-  <figcaption><span>Ship block supports · Drag to compare.</span><a class="paper" href="research.html#paper-support-2026">Study ↗</a></figcaption>
-</figure>
- </div></section>
 <section class="wrap block" id="applications" aria-labelledby="cases-title">
   <div id="cases">
-    <p class="label">Applications</p>
     <h2 id="cases-title">3D scanning for shipbuilding and engineering</h2>
     <div class="tabs" role="group" aria-label="Industries" hidden>
       <button type="button" aria-pressed="true" aria-controls="shipbuilding">Shipbuilding</button>
@@ -294,49 +248,49 @@
       <button type="button" aria-pressed="false" aria-controls="infrastructure">Civil infrastructure</button>
     </div>
     <div class="ship-cases" id="shipbuilding" role="region" aria-label="Shipbuilding applications">
-      <details name="ship-case" id="case-streaming" open>
+      <details name="ship-case" id="case-streaming">
         <summary><span>Lightweight streaming for large point clouds <small>Optree LOD engine</small></span></summary>
-        <p>Shipyard teams can review a complete ship block in a browser after 3D laser scanning. When an engineer zooms in on a joint, Optree streams higher-density points for that area.</p>
+        <p>Review a scanned ship block in the browser and zoom in to inspect high-density points at a joint.</p>
         <div class="study-links"><a href="#optree">Explore the Optree LOD engine <span aria-hidden="true">↗</span></a><a href="research.html#paper-tda-2025">Ship block point cloud reduction study <span aria-hidden="true">↗</span></a></div>
       </details>
       <details name="ship-case" id="case-cargo">
         <summary><span>Cargo hold mapping and LNG tank flatness measurement</span></summary>
-        <p>AI object detection and spatial reasoning distinguish structures from work areas in container ship cargo holds. In LNG carrier tanks, automated detection separates scaffolding from the wall scan so inspectors can measure flatness and locate possible deformation.</p>
+        <p>Use AI to distinguish structures from work areas in container ship holds. In LNG carrier tanks, separate scaffolding from the wall scan to measure flatness.</p>
         <div class="study-links"><a href="research.html#cargo-hold">Cargo hold research <span aria-hidden="true">↗</span></a><a href="research.html#paper-lng-plane-2026">Tank flatness study <span aria-hidden="true">↗</span></a></div>
       </details>
       <details name="ship-case" id="case-support">
         <summary><span>Ship block dimensional control and support placement</span></summary>
-        <p>We separate supports from the ground beneath a ship block and calculate each support’s center and installed height. We tested the position comparison method against a synthetic reference layout. For fit-up checks, we virtually assemble scanned blocks and check joint deviations against geometric tolerances (GD&amp;T).</p>
+        <p>Calculate support centers and heights from scans. In virtual fit-up, compare joint deviations with geometric tolerances (GD&amp;T).</p>
         <div class="study-links"><a href="research.html#paper-support-2026">Support inspection study <span aria-hidden="true">↗</span></a><a href="research.html#virtual-assembly">Virtual assembly research <span aria-hidden="true">↗</span></a></div>
       </details>
       <details name="ship-case" id="case-deviation">
         <summary><span>Hull deviation analysis and reverse engineering</span></summary>
-        <p>We align 3D scans of small vessels and fiberglass (FRP) molds with their design models. A color deviation map shows where the surfaces differ. For parts without drawings, our scan-to-CAD workflow reconstructs a 3D model from the point cloud.</p>
+        <p>Compare scanned hulls and FRP molds with their designs, or reconstruct parts without drawings as 3D CAD models.</p>
         <div class="study-links"><a href="research.html#paper-quality-2023">Deviation mapping study <span aria-hidden="true">↗</span></a><a href="research.html#paper-reverse-2025">Reverse engineering study <span aria-hidden="true">↗</span></a></div>
       </details>
       <details name="ship-case" id="case-robotics">
         <summary><span>Physical AI and robotic weld planning</span></summary>
-        <p>We simulate collaborative robot paths in scans of confined ship blocks to check reach and potential collisions. In a separate study, we extracted a V-groove weld line by finding the intersection of two sloped faces in a scanned test piece.</p>
+        <p>Review collaborative robot paths and potential interference inside confined ship blocks. A separate study extracted V-groove weld lines from a scanned test piece.</p>
         <div class="study-links"><a href="research.html#robot-workability">Robot motion research <span aria-hidden="true">↗</span></a><a href="research.html#paper-weld-2025">Weld line detection study <span aria-hidden="true">↗</span></a></div>
       </details>
     </div>
     <article class="pilot" id="plant" aria-label="Plant engineering">
-      <div><span class="stage">Proposed pilot · Plant engineering</span><h3>Will the new piping clear nearby equipment?</h3></div>
-      <div><p>Align the as-built point cloud from a 3D laser scan with the piping drawing. Check clearances in cross-sections around the proposed tie-in and flag locations for field inspection before the retrofit.</p><a class="related" href="#contact">Discuss a plant pilot ↗</a></div>
+      <div><span class="stage">Proposed pilot · Plant engineering</span><h3>Piping retrofit clearance</h3></div>
+      <div><p>Align the as-built scan with the piping model to check clearance at the new tie-in.</p><a class="related" href="#contact">Discuss a plant pilot ↗</a></div>
     </article>
     <article class="pilot" id="architecture" aria-label="Architecture">
-      <div><span class="stage">Proposed pilot · Architecture and construction</span><h3>Where do built walls differ from the design?</h3></div>
-      <div><p>Compare an as-built 3D scan of one floor with the design model. Measure deviations at walls and openings, and mark gaps in scan coverage separately.</p><a class="related" href="#contact">Discuss a building pilot ↗</a></div>
+      <div><span class="stage">Proposed pilot · Architecture and construction</span><h3>As-built verification</h3></div>
+      <div><p>Compare the building scan with the design to check deviations at walls and openings.</p><a class="related" href="#contact">Discuss a building pilot ↗</a></div>
     </article>
     <article class="pilot" id="infrastructure" aria-label="Civil infrastructure">
-      <div><span class="stage">Proposed pilot · Civil engineering</span><h3>Which tunnel sections need a second look?</h3></div>
-      <div><p>Compare tunnel laser scans with the design cross-section at each surveying station. Flag sections for inspection and return each location with its supporting source points.</p><a class="related" href="#contact">Discuss an infrastructure pilot ↗</a></div>
+      <div><span class="stage">Proposed pilot · Civil engineering</span><h3>Tunnel cross-section review</h3></div>
+      <div><p>Compare a tunnel scan with design cross-sections to flag inspection locations and identify the supporting source points.</p><a class="related" href="#contact">Discuss an infrastructure pilot ↗</a></div>
     </article>
   </div>
 </section>
 <section class="wrap" id="contact" aria-labelledby="contact-title">
- <div><h2 id="contact-title">What do you need to verify?</h2>
- <p>Discuss scanner integration, a field trial, a technology partnership or investment. No scan files needed.</p></div>
+ <div><h2 id="contact-title">Technology partnerships and investment</h2>
+ <p>Contact us about scanner or software integration, field trials, joint research or investment. No scan files are needed for an initial conversation.</p></div>
   <div class="links">
     <a class="action" id="contactLink" href="mailto:optimize3d.xyz@gmail.com" aria-controls="inquiry-form" aria-expanded="false">Discuss a technical pilot ↗</a>
     <button type="button" id="copy" aria-label="Copy email address" hidden>optimize3d.xyz@gmail.com ⧉</button>
@@ -345,78 +299,36 @@
 </section>
 <section class="wrap inquiry" id="inquiry-form" aria-labelledby="inquiry-title" hidden>
   <div class="inquiry-header">
-    <h3 id="inquiry-title">Technical inquiry</h3>
+    <h3 id="inquiry-title">Prepare an inquiry email</h3>
     <button type="button" id="close-form">Close ×</button>
   </div>
   <form class="contact-form" data-email-form data-mailto="mailto:optimize3d.xyz@gmail.com">
-          <div class="contact-field"><label for="contact-name">Name <span aria-hidden="true">*</span></label><input id="contact-name" name="name" type="text" autocomplete="name" placeholder="Your name" required></div>
-          <div class="contact-field"><label for="contact-company">Company / organization <span aria-hidden="true">*</span></label><input id="contact-company" name="company" type="text" autocomplete="organization" placeholder="Company or organization" required></div>
-          <div class="contact-field"><label for="contact-phone">Phone</label><input id="contact-phone" name="phone" type="tel" autocomplete="tel" placeholder="+82 10 0000 0000"></div>
-          <div class="contact-field"><label for="contact-email">Email <span aria-hidden="true">*</span></label><input id="contact-email" name="email" type="email" autocomplete="email" placeholder="name@company.com" required></div>
-          <div class="contact-field contact-field-wide">
-            <label for="inquiry-category">Primary inquiry <span aria-hidden="true">*</span></label>
-            <select id="inquiry-category" name="category" required>
-              <option value="" selected disabled>Select a topic</option>
-              <option>Partnership or investment</option>
-              <option>Software integration</option>
-              <option>Field trial</option>
-              <option value="General Technical Consultation">General technical consultation</option>
-              <option value="3D Scanning &amp; Reverse Engineering">3D scanning &amp; reverse engineering</option>
-              <option value="Spatial AI &amp; Quality Inspection">Spatial AI &amp; quality inspection</option>
-              <option value="Physical AI &amp; Robot Data">Physical AI &amp; robot data</option>
-              <option value="Large-Scale Point Clouds &amp; LOD Streaming">Large-Scale Point Clouds &amp; LOD Streaming</option>
-              <option value="Optree LOD &amp; Point Cloud Suite">Optree LOD &amp; Point Cloud Suite</option>
-              <option value="Industry-Academic Research">Industry-academic research</option>
-            </select>
-          </div>
-    <div class="contact-field contact-field-wide">
-      <label for="contact-details">Project details <span aria-hidden="true">*</span></label>
-      <textarea id="contact-details" name="details" rows="4" placeholder="Describe the scan format, the part or area to review and the result you need." required></textarea>
+    <div class="contact-field">
+      <label for="contact-name">Name and organization</label>
+      <input id="contact-name" name="name" type="text" autocomplete="name" required>
     </div>
-    <details class="contact-field-wide">
-      <summary>Available data and challenges (optional)</summary>
-      <fieldset class="contact-options contact-field-wide">
-            <legend>Available data</legend>
-            <div class="contact-chips">
-              <label><input type="checkbox" name="owned-data" value="3D point cloud"><span>3D point cloud</span></label>
-              <label><input type="checkbox" name="owned-data" value="CAD / 3D model"><span>CAD / 3D model</span></label>
-              <label><input type="checkbox" name="owned-data" value="Drawings"><span>Drawings</span></label>
-              <label><input type="checkbox" name="owned-data" value="Photos / video"><span>Photos / video</span></label>
-              <label><input type="checkbox" name="owned-data" value="Inspection criteria"><span>Inspection criteria</span></label>
-              <label><input type="checkbox" name="owned-data" value="Not available yet"><span>Not available yet</span></label>
-            </div>
-          </fieldset>
-          <fieldset class="contact-options contact-field-wide">
-            <legend>Challenges to solve</legend>
-            <div class="contact-chips">
-              <label><input type="checkbox" name="challenge" value="3D scanning / registration"><span>3D scanning / registration</span></label>
-              <label><input type="checkbox" name="challenge" value="Lightweight point-cloud visualization / streaming"><span>Lightweight point-cloud visualization / streaming</span></label>
-              <label><input type="checkbox" name="challenge" value="Deviation / quality inspection"><span>Deviation / quality inspection</span></label>
-              <label><input type="checkbox" name="challenge" value="Reverse engineering / CAD"><span>Reverse engineering / CAD</span></label>
-              <label><input type="checkbox" name="challenge" value="AI recognition / spatial reasoning"><span>AI recognition / spatial reasoning</span></label>
-              <label><input type="checkbox" name="challenge" value="3D printing / jigs"><span>3D printing / jigs</span></label>
-              <label><input type="checkbox" name="challenge" value="Physical AI / robotics"><span>Physical AI / robotics</span></label>
-            </div>
-          </fieldset>
-    </details>
+    <div class="contact-field">
+      <label for="contact-email">Email</label>
+      <input id="contact-email" name="email" type="email" autocomplete="email" required>
+    </div>
+    <div class="contact-field contact-field-wide">
+      <label for="contact-details">How can we help?</label>
+      <textarea id="contact-details" name="details" rows="4" required></textarea>
+    </div>
     <div class="contact-field-wide submit">
       <button class="action" type="submit">Open email draft ↗</button>
-      <p>Review and send the draft in your email app. No source files are needed at this stage.<br>
-      <a href="mailto:optimize3d.xyz@gmail.com">optimize3d.xyz@gmail.com</a></p>
+      <p>Review and send the draft in your email app.</p>
     </div>
   </form>
 </section>
 </main>
 <footer class="wrap">
-  <a href="#core-technology">Core technology</a>
-  <a href="#world-model">Robot simulation</a>
   <span>© Optimize3D</span><a href="../assets/data/golden-gate/source.json">Point cloud source · USGS 3DEP ↗</a>
   <a href="research.html#publications">OPTLab publications ↗</a>
-  <a href="research.html#research-activities">Patents and software registrations ↗</a>
   <a href="#top">Back to top ↑</a>
 </footer>
-<script src="../assets/js/home.js?v=20261220c" defer></script>
-<script src="../assets/js/main.js?v=20261220d" defer></script>
+<script src="../assets/js/home.js?v=20261222b" defer></script>
+<script src="../assets/js/main.js?v=20261222b" defer></script>
 <script src="../assets/js/bridge.js?v=2" defer></script>
 </body>
 </html>
