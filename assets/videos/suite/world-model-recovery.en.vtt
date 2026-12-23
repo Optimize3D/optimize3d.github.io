@@ -1,0 +1,21 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.500 line:14%
+Same slope, different assumed friction.
+Left: higher friction. Right: lower friction.
+
+00:00:03.500 --> 00:00:05.750 line:14%
+The robot held its position on the left.
+On the right, it slipped and fell.
+
+00:00:05.750 --> 00:00:08.310 line:14%
+Recovery after a missed step.
+Left: recovery off. Right: recovery on.
+
+00:00:08.310 --> 00:00:11.300 line:14%
+Both robots fell and the sensor housing touched
+the ground. The robot on the right tries to stand.
+
+00:00:11.300 --> 00:00:15.150 line:14%
+The recovery run ends with stable support on all four feet.
+The other robot stays down.

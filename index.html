@@ -21,7 +21,7 @@
   <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/home.css?v=20261220d">
   <link rel="stylesheet" href="assets/css/showcase.css?v=20261222b">
-  <link rel="stylesheet" href="assets/css/theme.css?v=20261222b">
+  <link rel="stylesheet" href="assets/css/theme.css?v=20261223a">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -142,7 +142,7 @@
             <li>반응형 3D 분할과 AI 라벨 제안(실험 기능)</li>
             <li>스캐너 배치, 크레인 인양·바람 유동 검토, 선박 블록 가상 조립</li>
           </ul>
-          <a class="more" href="#weld-simulation">협동로봇 용접 동작 계획 ↗</a>
+          <a class="more" href="#world-model">로봇 월드 모델 보기 ↗</a>
           <details class="media-details">
             <summary>스캐너 배치와 크레인 시연</summary>
             <div class="detail-content detail-media">
@@ -206,7 +206,27 @@
   </div>
 </section>
 <section class="world wrap block" id="world-model" aria-labelledby="world-title">
-  <h2 id="world-title">물리 기반 로봇 작업 시뮬레이션</h2>
+  <h2 id="world-title">포인트클라우드 기반 로봇 월드 모델</h2>
+  <p class="world-model-lead">개발 중인 Suite 월드 모델은 포인트클라우드에서 지형과 장애물을 파악해 주행 경로를 계획하고, 관측 이력에서 다음 위치의 센서 관측을 예측합니다. 지면 마찰, 발 접촉, 관절 움직임까지 물리 기반으로 모사해 서로 다른 경로와 전도 후 자세 복귀 동작을 비교할 수 있습니다.</p>
+  <div class="world-model-demos">
+    <figure>
+      <h3 id="world-route">지형을 읽고 경로 선택</h3>
+      <video controls playsinline preload="none" poster="assets/images/suite/world-model-route.jpg" width="1440" height="810" aria-labelledby="world-route" aria-describedby="world-route-caption">
+        <source src="assets/videos/suite/world-model-route.mp4" type="video/mp4">
+        <a href="assets/videos/suite/world-model-route.mp4">영상 열기</a>
+      </video>
+      <figcaption id="world-route-caption">같은 목적지까지 계단과 경사로를 비교합니다. 오른쪽은 지형 분석을 바탕으로 출발 전에 경사로를 선택한 주행입니다.</figcaption>
+    </figure>
+    <figure>
+      <h3 id="world-recovery">전도 후 자세 복귀</h3>
+      <video controls playsinline preload="none" poster="assets/images/suite/world-model-recovery.jpg" width="1440" height="810" aria-labelledby="world-recovery" aria-describedby="world-recovery-caption">
+        <source src="assets/videos/suite/world-model-recovery.mp4" type="video/mp4">
+        <a href="assets/videos/suite/world-model-recovery.mp4">영상 열기</a>
+      </video>
+      <figcaption id="world-recovery-caption">경사면의 마찰에 따른 미끄러짐과 전도를 모사하고, 전도 후 관절을 움직여 네 발로 다시 지지하는 과정까지 재현합니다.</figcaption>
+    </figure>
+  </div>
+  <p class="example-note">Suite 개발 앱 시연 · 합성 점군 환경 · 실물 주행 및 복귀 성능은 별도 검증 대상</p>
   <article id="weld-simulation" class="motion-demo" aria-labelledby="weld-title">
     <div>
       <h3 id="weld-title">협동로봇 용접 동작 계획</h3>
@@ -220,23 +240,6 @@
       <figcaption>Suite 개발 시연 · 용접 비드와 스패터 모사</figcaption>
     </figure>
   </article>
-  <details class="media-details secondary-demo">
-    <summary>사족보행 로봇의 이동 스캔</summary>
-    <div class="detail-content">
-      <p>로봇의 이동 경로에 따라 예상 스캔 범위와 사각지대를 비교합니다.</p>
-      <figure>
-        <video controls playsinline preload="none" poster="assets/images/suite/go2-mobile-scanning.jpg" width="1440" height="888" aria-label="Go2 사족보행 로봇의 이동과 예상 센서 관측을 보여주는 Suite 녹화">
-          <source src="assets/videos/suite/go2-mobile-scanning.mp4" type="video/mp4">
-          <a href="assets/videos/suite/go2-mobile-scanning.mp4">사족보행 로봇 이동 스캔 영상 열기</a>
-        </video>
-        <figcaption>Suite 앱 시연 · 합성 환경</figcaption>
-      </figure>
-    </div>
-  </details>
-  <details class="media-details technical-note">
-    <summary>시뮬레이션 환경</summary>
-    <p class="example-note">Suite · MuJoCo · 협동로봇 UR5e와 사족보행 로봇 Unitree Go2 모델. 용접 영상에는 느린 재생 구간이 있습니다.</p>
-  </details>
 </section>
 <section class="wrap block" id="applications" aria-labelledby="cases-title">
   <div id="cases">

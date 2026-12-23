@@ -1,0 +1,17 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.500 line:14%
+Two routes between the same points.
+Left: stairs specified. Right: ramp selected automatically.
+
+00:00:03.500 --> 00:00:07.000 line:14%
+Blue marks the planned route. The planner compared
+terrain before departure. Playback is at 3× speed.
+
+00:00:07.000 --> 00:00:10.300 line:14%
+The ramp reduced peak tilt. It also increased
+maximum path deviation and time spent slipping.
+
+00:00:10.300 --> 00:00:14.100 line:14%
+The ramp run finishes first and holds its last frame.
+Both runs stayed within the joint torque limit.
