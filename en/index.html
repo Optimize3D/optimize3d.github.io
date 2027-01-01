@@ -21,7 +21,7 @@
   <link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../assets/css/home.css?v=20261220d">
   <link rel="stylesheet" href="../assets/css/showcase.css?v=20261222b">
-  <link rel="stylesheet" href="../assets/css/theme.css?v=20270101d">
+  <link rel="stylesheet" href="../assets/css/theme.css?v=20270101e">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -198,7 +198,13 @@
       <details class="media-details">
         <summary>Compression test and license</summary>
         <div class="detail-content">
-          <p>On a Galaxy Tab S7, the same 104,122,964 RTC360 points took 2.32 GB in OPT 1.2 and 288 MB in OPT 1.3, an 87.6% reduction. All decoded point records matched.</p>
+          <p><strong>For the same point cloud, OPT 1.3 was 92.9% smaller than binary PLY and 91.6% smaller than E57.</strong></p>
+          <dl class="opt-size">
+            <div><dt>Binary PLY</dt><dd>4.06 GB</dd></div>
+            <div><dt>E57</dt><dd>3.42 GB</dd></div>
+            <div><dt>OPT 1.3</dt><dd>288 MB</dd></div>
+          </dl>
+          <p class="example-note">All 104,122,964 RTC360 points matched exactly across formats for 64-bit XYZ, RGB, intensity, station ID, row, column and flags. E57 used extension fields for station ID and flags. File sizes reflect this dataset and these export settings.</p>
           <p>The reference codec is free to use under the <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0 license ↗</a>.</p>
           <a class="more" href="#contact">Discuss OPT integration ↗</a>
         </div>
