@@ -21,7 +21,7 @@
   <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/home.css?v=20261220d">
   <link rel="stylesheet" href="assets/css/showcase.css?v=20261222b">
-  <link rel="stylesheet" href="assets/css/theme.css?v=20261223a">
+  <link rel="stylesheet" href="assets/css/theme.css?v=20270101a">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -120,9 +120,9 @@
     <article id="suite">
       <h3>Point Cloud Suite</h3>
       <p class="engine-callout">150억 점, 로컬 실시간 LOD</p>
-      <p>토론토 광역권 공개 라이다로 전경과 상세 보기 전환을 검증했습니다. 자체 OPT 포맷은 작업용 PLY 43.8 GB를 4.1 GB로 무손실 압축한 검증 사례가 있습니다.</p>
+      <p>토론토 광역권 공개 라이다로 전경과 상세 보기 전환을 검증했습니다.</p>
       <details class="media-details">
-        <summary>150억 점 LOD와 OPT 검증</summary>
+        <summary>150억 점 LOD 검증</summary>
         <div class="detail-content">
           <p>Mac에서 COPC 타일 543개(150억 2천만 점)를 열어 전경과 두 구역의 상세 보기 전환을 확인했습니다. 전경에는 약 2,480만 점을 표시했습니다.</p>
           <div class="detail-media">
@@ -130,7 +130,6 @@
             <figure><a href="assets/images/suite/city-detail.png" target="_blank" rel="noopener"><img src="assets/images/suite/city-detail.png" loading="lazy" width="1760" height="1266" alt="토론토 광역권 · 관심 구역 상세"></a><figcaption>관심 구역 확대 · 도로와 건물 상세 보기</figcaption></figure>
           </div>
           <small class="example-note"><a href="https://open.canada.ca/data/en/dataset/7069387e-9986-4297-9f55-0288e9676947" target="_blank" rel="noopener">토론토 광역권 · CanElevation · GTA 2023 ↗</a><br>Contains information licensed under the <a href="https://open.canada.ca/en/open-government-licence-canada/" target="_blank" rel="noopener">Open Government Licence – Canada.</a></small>
-          <p>OPT 검증에 사용한 PLY는 약 3억 6,500만 점이며, 압축 후 원본과 바이트 단위로 일치하도록 복원했습니다. 내장 공간 인덱스로 관심 영역을 읽을 수 있습니다.</p>
         </div>
       </details>
       <details class="media-details" id="suite-more">
@@ -162,6 +161,19 @@
               <p class="example-note">Suite 앱 시연 · 합성 환경</p>
             </div>
           </details>
+        </div>
+      </details>
+    </article>
+    <article id="opt-format" aria-labelledby="opt-title">
+      <h3 id="opt-title">OPT 1.3</h3>
+      <p class="engine-callout">필요한 영역만 열고, 한 점의 출처까지 추적합니다.</p>
+      <p>화면에 필요한 블록부터 읽습니다. OPT 1.3으로 관심 영역을 잘라 저장해도 각 점의 정합 좌표를 그대로 복원하고, 어느 측점의 어느 격자에서 측정했는지 확인할 수 있습니다.</p>
+      <details class="media-details">
+        <summary>포맷 사양과 검증 결과</summary>
+        <div class="detail-content">
+          <p>한 파일에는 RTC360 또는 RTC700 한 기종의 정합 결과를 담습니다. 무손실 복원 범위는 내보낼 때 선택한 점의 저장 직전 값입니다. 사진과 센서 기록은 원본 프로젝트에 보관합니다.</p>
+          <p>Galaxy Tab S7에서 동일한 RTC360 데이터 104,122,964점을 저장했을 때 파일 크기가 OPT 1.2의 2.32 GB에서 OPT 1.3의 288 MB로 87.6% 줄었습니다. 두 형식에서 복원한 모든 점의 데이터가 일치했습니다. 저장·검사 시간은 3회 측정 중앙값 기준으로 43.78초에서 32.92초로 줄었습니다. 파일 복사 시간은 제외했습니다.</p>
+          <a class="more" href="#contact">OPT 연동 문의 ↗</a>
         </div>
       </details>
     </article>

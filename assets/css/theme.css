@@ -7,7 +7,7 @@
 
 @font-face {
   font-family: "Noto Sans KR";
-  src: url("../fonts/noto-sans-kr.woff2?v=20261223a") format("woff2");
+  src: url("../fonts/noto-sans-kr.woff2?v=20270101a") format("woff2");
   font-weight: 400 800;
   font-display: swap;
 }
@@ -205,6 +205,15 @@ body.research-page {
 }
 
 .engine article > p { max-width: 37em; }
+
+#opt-format {
+  grid-column: 1 / -1;
+  background: linear-gradient(115deg, #102031, var(--surface) 72%);
+  border-color: #344e65;
+}
+
+.engine #opt-format > p, #opt-format .detail-content { max-width: 58em; }
+
 
 .media-details {
   border-top: 1px solid var(--line);
