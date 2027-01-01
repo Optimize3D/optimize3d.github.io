@@ -21,7 +21,7 @@
   <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/css/home.css?v=20261220d">
   <link rel="stylesheet" href="assets/css/showcase.css?v=20261222b">
-  <link rel="stylesheet" href="assets/css/theme.css?v=20270101b">
+  <link rel="stylesheet" href="assets/css/theme.css?v=20270101c">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -165,14 +165,36 @@
       </details>
     </article>
     <article id="opt-format" aria-labelledby="opt-title">
-      <h3 id="opt-title">OPT 1.3 <small>무료 배포 점군 포맷</small></h3>
-      <p class="engine-callout">필요한 영역만 열고, 한 점의 출처까지 추적합니다.</p>
-      <p>화면에 필요한 블록부터 읽습니다. OPT 1.3으로 관심 영역을 잘라 저장해도 각 점의 정합 좌표를 그대로 복원하고, 어느 측점의 어느 격자에서 측정했는지 확인할 수 있습니다.</p>
+      <div class="opt-preview">
+        <div class="opt-copy">
+          <h3 id="opt-title">OPT 1.3 <small>무료 배포 점군 포맷</small></h3>
+          <p class="engine-callout">대용량 점군의 초고속 가시화</p>
+          <p>Optimize3D가 독자 개발한 OPT는 대용량 점군의 전체 형상을 먼저 보여줍니다. 확대하면 필요한 영역만 읽고, 저장한 좌표를 손실 없이 복원합니다.</p>
+          <div class="campus-label">대한민국 · 국립목포해양대학교 캠퍼스</div>
+          <p class="example-note">RTC360 RAW · 6개 측점에서 스캔한 조형물입니다. 드래그로 돌려 보고, 점을 눌러 원본 측점과 행·열을 확인하세요.</p>
+        </div>
+        <figure class="campus" data-file="assets/data/campus-">
+          <div class="campus-scene">
+            <img src="assets/images/software/campus-globe.webp" width="516" height="712" loading="lazy" alt="지구본과 돌고래 조형물 실측 점군">
+            <canvas hidden tabindex="0" aria-label="드래그로 회전, 방향키로 시점 조절, Enter로 중앙 점 선택"></canvas>
+            <div class="campus-hud" hidden>
+              <span>OPT / 1.3</span><output></output>
+            </div>
+            <i hidden></i>
+          </div>
+          <div class="campus-tools" hidden>
+            <button type="button" aria-pressed="true">원색</button>
+            <button type="button" aria-pressed="false">측점별</button>
+            <button type="button" aria-pressed="false">지구본 확대</button>
+            <button type="button" aria-label="초기화">↺</button>
+          </div>
+          <figcaption>OPT 1.3에서 추출한 웹용 표본</figcaption>
+        </figure>
+      </div>
       <details class="media-details">
-        <summary>포맷 사양과 검증 결과</summary>
+        <summary>압축 검증 결과와 라이선스</summary>
         <div class="detail-content">
-          <p>한 파일에는 RTC360 또는 RTC700 한 기종의 정합 결과를 담습니다. 무손실 복원 범위는 내보낼 때 선택한 점의 저장 직전 값입니다. 사진과 센서 기록은 원본 프로젝트에 보관합니다.</p>
-          <p>Galaxy Tab S7에서 동일한 RTC360 데이터 104,122,964점을 저장했을 때 파일 크기가 OPT 1.2의 2.32 GB에서 OPT 1.3의 288 MB로 87.6% 줄었습니다. 두 형식에서 복원한 모든 점의 데이터가 일치했습니다. 저장·검사 시간은 3회 측정 중앙값 기준으로 43.78초에서 32.92초로 줄었습니다. 파일 복사 시간은 제외했습니다.</p>
+          <p>Galaxy Tab S7에서 동일한 RTC360 데이터 104,122,964점을 저장했을 때 파일 크기가 OPT 1.2의 2.32 GB에서 OPT 1.3의 288 MB로 87.6% 줄었습니다. 두 형식에서 복원한 모든 점의 데이터가 일치했습니다.</p>
           <p>참조 코덱은 <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0 라이선스 ↗</a>에 따라 무료로 사용할 수 있습니다.</p>
           <a class="more" href="#contact">OPT 연동 문의 ↗</a>
         </div>
@@ -345,6 +367,7 @@
 </footer>
 <script src="assets/js/home.js?v=20261222b" defer></script>
 <script src="assets/js/main.js?v=20261222b" defer></script>
+<script src="assets/js/campus.js" defer></script>
 <script src="assets/js/bridge.js?v=2" defer></script>
 </body>
 </html>

@@ -362,3 +362,77 @@ body.research-page {
   .showcase .inquiry-header { margin-bottom: 14px; }
   .showcase .contact-form { gap: 14px; }
 }
+
+.opt-preview {
+  display: grid;
+  grid-template-columns: minmax(0, .85fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(20px, 4vw, 68px);
+}
+.opt-copy .engine-callout { text-wrap: balance; }
+.campus-label {
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+  margin-top: 26px;
+  font-size: 15px;
+  font-weight: 600;
+}
+.campus { min-width: 0; }
+.campus-scene {
+  position: relative;
+  height: clamp(360px, 33vw, 510px);
+  background: radial-gradient(ellipse, #102333, #060d16 74%);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+}
+.campus-scene :is(canvas,img) {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+.campus canvas { cursor: grab; touch-action: pan-y pinch-zoom; }
+.campus canvas:active { cursor: grabbing; }
+.campus-hud {
+  position: absolute;
+  inset: 13px 15px auto;
+  display: flex;
+  justify-content: space-between;
+  font: 11px/1.6 var(--mono), var(--sans);
+  color: #a6dcff;
+  pointer-events: none;
+}
+.campus-scene i {
+  position: absolute;
+  border: 2px solid #fff;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 12px #56cdff;
+  pointer-events: none;
+}
+.campus-tools {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  padding-top: 10px;
+}
+.campus-tools button {
+  padding: 0 13px;
+  min-height: 44px;
+  min-width: 44px;
+  color: var(--fog);
+  border: 1px solid var(--line);
+  font-size: 13px;
+  border-radius: 28px;
+  text-align: center;
+}
+.campus-tools button[aria-pressed=true] { background: #203b50; color: #c3eaff; }
+.campus figcaption { justify-content: center; border: 0; padding-top: 10px; text-align: center; }
+@media (max-width: 850px) {
+  .opt-preview { grid-template-columns: minmax(0, 1fr); }
+  .campus-tools button { padding-inline: 8px; font-size: 12px; }
+  .campus-tools { flex-wrap: wrap; }
+}
