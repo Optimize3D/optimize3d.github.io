@@ -370,6 +370,29 @@ body.research-page {
   gap: clamp(20px, 4vw, 68px);
 }
 .opt-copy .engine-callout { text-wrap: balance; }
+.opt-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 20px;
+  margin-top: 14px;
+}
+.opt-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--blue);
+  font-size: 14px;
+  font-weight: 600;
+}
+.opt-links a:first-child {
+  padding-inline: 16px;
+  background: var(--blue);
+  color: var(--night);
+  border-radius: 24px;
+}
+.opt-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
 .campus-label {
   border-top: 1px solid var(--line);
   padding-top: 18px;
